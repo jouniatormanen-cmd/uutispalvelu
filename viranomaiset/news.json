@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T01:38:17.111390+00:00",
+  "updated": "2026-11-29T09:25:13.569017+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72545525/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-11-29T05:02:06+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72545393/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -3160,26 +3170,6 @@
       "description": "Poliisi epäilee rikosta myös työntekijöiden maahantuloon liittyvissä järjestelyissä. Esitutkinta koskee sekä suomalaisen henkilöstövuokrausyrityksen, että kiinalaisen käyttäjäyrityksen toimintaa ja toimijoita. Esitutkinta aloitettiin 10. syyskuuta 2026. Sitä ennen poliisi vastaanotti usealta taholta ilmoituksia epäillystä työperäisestä hyväksikäytöstä. Tekojen epäillään kohdistuneen laajaan joukkoon tehtaalla työskenteleviä kiinalaisia työntekijöitä, jotka eivät puhuneet muuta kieltä kuin kiinaa. Heillä ei ole ollut riittävää tietoa Suomen yhteiskunnasta, omista oikeuksistaan tai työnantajan velvollisuuksista. Poliisi on tehnyt asiaan liittyen kiinniottoja. Yhteensä yhdeksän ihmistä on ollut kiinniotettuina. Näistä neljä on tällä hetkellä tutkintavankeudessa. Esitutkintaa suoritetaan epäiltynä Ihmiskauppana ja törkeänä laittoman maahantulon järjestämisenä. ]]>",
       "municipality": "Kotka",
       "province": "Kymenlaakso"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72460293/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-10-30T08:42:29+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72458900/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-10-30T05:13:24+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3205,7 +3195,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1722,
+  "newly_fetched": 1322,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3227,15 +3217,15 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3257,21 +3247,21 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Länsi-Uudenmaan poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
+      "source": "Länsi-Uudenmaan poliisilaitos",
+      "status": "virhe: HTTP Error 403: Forbidden",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3338,16 +3328,16 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Suomen",
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen",
-      "Oulun",
       "Pohjanmaan"
     ],
     "police_missing": [
+      "Itä-Suomen",
+      "Itä-Uudenmaan",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
+      "Oulun",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3379,7 +3369,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-10-30T01:38:17.111390+00:00",
+  "window_start": "2026-10-30T09:25:13.569017+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 16,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3395,7 +3385,7 @@
     "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 9,
-    "Keski-Suomen pelastuslaitos": 72,
+    "Keski-Suomen pelastuslaitos": 71,
     "Helsingin pelastuslaitos": 1,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
