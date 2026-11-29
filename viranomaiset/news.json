@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-29T09:25:13.569017+00:00",
+  "updated": "2026-11-29T18:01:43.056290+00:00",
   "items": [
+    {
+      "title": "8-vuotias Vilja Eerika murhattiin prinsessa­tiara päässään – äiti­puoli laulaa nyt karaokea ja isä opiskeli uuden ammatin Lapissa",
+      "link": "https://www.is.fi/kotimaa/art-2000012356572.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-11-29T16:01:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mies kuoli liikenne­onnettomuudessa Pieksä­mäellä",
+      "link": "https://www.is.fi/kotimaa/art-2000012445418.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-11-29T15:31:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72545690/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-11-29T15:26:05+00:00",
+      "region": "",
+      "description": "Kannonkoskella varastokäytössä olevan navetan lisälämmittimen poistoputken läpivienti seinässä alkoi kyteä 29.11.2026. Henkilö- tai merkittäviä materiaalivahinkoja ei syntynyt. Pelastuslaitos purki seinää varmistaakseen palon leviämättömyyden. Paikalle hälytettiin 9 yksikköä, joista 3 kävi kohteessa.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72545525/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -10,6 +40,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Rattijuoppoja poliisin haaviin Oulun poliisilaitoksen alueella",
+      "link": "https://poliisi.fi/-/rattijuoppoja-poliisin-haaviin-oulun-poliisilaitoksen-alueella",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-11-29T03:27:00+00:00",
+      "region": "Oulu",
+      "description": "Rattijuoppoja poliisin haaviin Oulun poliisilaitoksen alueella",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
     },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -3042,16 +3082,6 @@
       "province": ""
     },
     {
-      "title": "Seitsemän henkilöä osallisina kahden auton kolarissa Jyväskylässä",
-      "link": "https://www.sttinfo.fi/tiedote/72462163/keski-suomen-pelastuslaitos-onnettomuustiedote?publisherId=69821063#jyvaskyla",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-10-30T19:05:48+02:00",
-      "region": "",
-      "description": "Pelastuslaitoksen 30.10. tehtäväkoosteen mukaan Laukaantiellä sattui kahden henkilöauton peräänajo. Seitsemän osallista selvisi vammoitta.",
-      "municipality": "",
-      "province": ""
-    },
-    {
       "title": "Helsingissä kadonnut 73-vuotias nainen",
       "link": "https://poliisi.fi/-/helsingissa-kadonnut-73-vuotias-nainen",
       "source": "Helsingin poliisilaitos",
@@ -3060,116 +3090,6 @@
       "description": "Kello 21.14. Kadonnut on löytynyt. Poliisi kiittää havainnoistaan ilmoittaneita. Tätä uutista ei enää päivitetä. Kello 20.32: Helsingin poliisi etsii Paloheinän kaupunginosassa kadonnutta 73-vuotiasta naista. Nainen on nähty viimeksi noin kello 17.45 perjantaina. Poliisi pyytää kaikki havainnot kadonneesta yleiseen hätänumeroon 112. ]]>",
       "municipality": "Helsinki",
       "province": "Uusimaa"
-    },
-    {
-      "title": "18-vuotias Kari halusi Cadillacin – murhasi neljä ihmistä ja päätyi maatumaan pihanurmen alle Etelä-Pohjanmaalla",
-      "link": "https://www.is.fi/kotimaa/art-2000012078931.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-10-30T16:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Onnibusin kuljettaja huusi apua kesken matkan – matkustajaa epäillään pahoinpitelystä",
-      "link": "https://www.is.fi/kotimaa/art-2000012378518.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-10-30T15:15:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Huumeratti jäi poliisin haaviin Kontiolahdella.",
-      "link": "https://poliisi.fi/-/huumeratti-jai-poliisin-haaviin-kontiolahdella",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-10-30T15:01:00+00:00",
-      "region": "",
-      "description": "Huumeratti jäi poliisin haaviin Kontiolahdella.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Konnevedellä kadonnut mies on löytynyt",
-      "link": "https://poliisi.fi/-/konnevedella-kadonnut-mies-on-loytynyt-1",
-      "source": "Sisä-Suomen poliisilaitos",
-      "date": "2026-10-30T14:13:00+00:00",
-      "region": "",
-      "description": "Konnevedellä kadonnut mies on löytynyt",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kaupparyöstäjä edelleen karkuteillä – poliisi pyytää havaintoja Kuopiossa",
-      "link": "https://poliisi.fi/-/kaupparyostaja-edelleen-karkuteilla-poliisi-pyytaa-havaintoja-ryostajasta",
-      "date": "2026-10-30T13:51:00+02:00",
-      "region": "Kuopio",
-      "description": "Poliisi pyytää havaintoja Puijonlaakson kaupparyöstöstä 25.10. ja epäillyn liikkeistä.",
-      "source": "Poliisi",
-      "municipality": "Kuopio",
-      "province": "Pohjois-Savo"
-    },
-    {
-      "title": "Lapsiperhe kuoli tulipalossa – 71-vuotiasta miestä epäillään useista rikoksista",
-      "link": "https://www.is.fi/kotimaa/art-2000012378637.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-10-30T13:27:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi etsii Konnevedellä kadonnutta iäkästä miestä",
-      "link": "https://poliisi.fi/-/poliisi-etsii-konnevedella-kadonnutta-iakasta-miesta",
-      "source": "Sisä-Suomen poliisilaitos",
-      "date": "2026-10-30T12:43:00+00:00",
-      "region": "",
-      "description": "Poliisi etsii Konnevedellä kadonnutta iäkästä miestä",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kaakkois-Suomen poliisi selvitti perämoottorivarkauksia ja asuntomurtoja",
-      "link": "https://poliisi.fi/-/kaakkois-suomen-poliisi-selvitti-peramoottorivarkauksia-ja-asuntomurtoja",
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "date": "2026-10-30T12:21:00+00:00",
-      "region": "",
-      "description": "Kaakkois-Suomen poliisi on päässyt omaisuusrikollisten jäljille ja selvittänyt kaksi laajahkoa rikoskokonaisuutta Kaakkois- ja Itä-Suomen alueella. Tutkinnan tuloksena useita henkilöitä on vangittu käräjäoikeuden päätöksellä.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Pikaratikka ja auto törmäsivät Helsingissä",
-      "link": "https://www.is.fi/kotimaa/art-2000012378090.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-10-30T11:28:00+00:00",
-      "region": "Helsinki",
-      "description": "",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Keskusrikospoliisi epäilee: Suomalaismies ylläpiti laitonta materiaalia sisältävää verkkopalvelua",
-      "link": "https://poliisi.fi/-/keskusrikospoliisi-epailee-suomalaismies-yllapiti-laitonta-materiaalia-sisaltavaa-verkkopalvelua",
-      "source": "Keskusrikospoliisi",
-      "date": "2026-10-30T11:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kiinalaisten työntekijöiden epäillään joutuneen työperäisen ihmiskaupan uhriksi Kotkan akkutehtaalla",
-      "link": "https://poliisi.fi/-/kiinalaisten-tyontekijoiden-epaillaan-joutuneen-tyoperaisen-ihmiskaupan-uhriksi-kotkan-akkutehtaalla",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-10-30T10:06:00+00:00",
-      "region": "Kotka",
-      "description": "Poliisi epäilee rikosta myös työntekijöiden maahantuloon liittyvissä järjestelyissä. Esitutkinta koskee sekä suomalaisen henkilöstövuokrausyrityksen, että kiinalaisen käyttäjäyrityksen toimintaa ja toimijoita. Esitutkinta aloitettiin 10. syyskuuta 2026. Sitä ennen poliisi vastaanotti usealta taholta ilmoituksia epäillystä työperäisestä hyväksikäytöstä. Tekojen epäillään kohdistuneen laajaan joukkoon tehtaalla työskenteleviä kiinalaisia työntekijöitä, jotka eivät puhuneet muuta kieltä kuin kiinaa. Heillä ei ole ollut riittävää tietoa Suomen yhteiskunnasta, omista oikeuksistaan tai työnantajan velvollisuuksista. Poliisi on tehnyt asiaan liittyen kiinniottoja. Yhteensä yhdeksän ihmistä on ollut kiinniotettuina. Näistä neljä on tällä hetkellä tutkintavankeudessa. Esitutkintaa suoritetaan epäiltynä Ihmiskauppana ja törkeänä laittoman maahantulon järjestämisenä. ]]>",
-      "municipality": "Kotka",
-      "province": "Kymenlaakso"
     }
   ],
   "sources": [
@@ -3195,7 +3115,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1322,
+  "newly_fetched": 1122,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3235,15 +3155,15 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3253,21 +3173,21 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Oulun poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
-      "source": "Pohjanmaan poliisilaitos",
+      "source": "Oulun poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
+    },
+    {
+      "source": "Pohjanmaan poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Poliisihallitus",
@@ -3329,15 +3249,15 @@
       "Helsingin",
       "Hämeen",
       "Kaakkois-Suomen",
-      "Lapin",
-      "Pohjanmaan"
+      "Oulun"
     ],
     "police_missing": [
       "Itä-Suomen",
       "Itä-Uudenmaan",
+      "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
-      "Oulun",
+      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3369,28 +3289,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-10-30T09:25:13.569017+00:00",
+  "window_start": "2026-10-30T18:01:43.056290+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 16,
+    "Helsingin poliisilaitos": 15,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
-    "Itä-Suomen poliisilaitos": 24,
+    "Itä-Suomen poliisilaitos": 23,
     "Itä-Uudenmaan poliisilaitos": 18,
-    "Kaakkois-Suomen poliisilaitos": 8,
-    "Keskusrikospoliisi": 1,
+    "Kaakkois-Suomen poliisilaitos": 7,
+    "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
     "Lounais-Suomen poliisilaitos": 21,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 21,
+    "Oulun poliisilaitos": 22,
     "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 0,
-    "Sisä-Suomen poliisilaitos": 9,
+    "Sisä-Suomen poliisilaitos": 7,
     "Keski-Suomen pelastuslaitos": 71,
     "Helsingin pelastuslaitos": 1,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 0,
-    "Ilta-Sanomat": 108
+    "Ilta-Sanomat": 106
   }
 }
