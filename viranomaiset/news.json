@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29T18:01:43.056290+00:00",
+  "updated": "2026-11-30T00:04:51.065137+00:00",
   "items": [
+    {
+      "title": "Puukotus Turussa – yksi sairaalaan",
+      "link": "https://www.is.fi/kotimaa/art-2000012445649.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-11-29T18:55:00+00:00",
+      "region": "Turku",
+      "description": "",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
+    },
     {
       "title": "8-vuotias Vilja Eerika murhattiin prinsessa­tiara päässään – äiti­puoli laulaa nyt karaokea ja isä opiskeli uuden ammatin Lapissa",
       "link": "https://www.is.fi/kotimaa/art-2000012356572.html",
@@ -30,6 +40,16 @@
       "description": "Kannonkoskella varastokäytössä olevan navetan lisälämmittimen poistoputken läpivienti seinässä alkoi kyteä 29.11.2026. Henkilö- tai merkittäviä materiaalivahinkoja ei syntynyt. Pelastuslaitos purki seinää varmistaakseen palon leviämättömyyden. Paikalle hälytettiin 9 yksikköä, joista 3 kävi kohteessa.",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Kaupparyöstö Kuopiossa",
+      "link": "https://poliisi.fi/-/kaupparyosto-kuopiossa-3",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-11-29T11:07:00+00:00",
+      "region": "Kuopio",
+      "description": "Kaupparyöstö Kuopiossa",
+      "municipality": "Kuopio",
+      "province": "Pohjois-Savo"
     },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -3080,16 +3100,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Helsingissä kadonnut 73-vuotias nainen",
-      "link": "https://poliisi.fi/-/helsingissa-kadonnut-73-vuotias-nainen",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-10-30T18:33:00+00:00",
-      "region": "Helsinki",
-      "description": "Kello 21.14. Kadonnut on löytynyt. Poliisi kiittää havainnoistaan ilmoittaneita. Tätä uutista ei enää päivitetä. Kello 20.32: Helsingin poliisi etsii Paloheinän kaupunginosassa kadonnutta 73-vuotiasta naista. Nainen on nähty viimeksi noin kello 17.45 perjantaina. Poliisi pyytää kaikki havainnot kadonneesta yleiseen hätänumeroon 112. ]]>",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
     }
   ],
   "sources": [
@@ -3137,27 +3147,27 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Kaakkois-Suomen poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
     },
     {
-      "source": "Keskusrikospoliisi",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
+    },
+    {
+      "source": "Kaakkois-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Keskusrikospoliisi",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3179,9 +3189,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3191,9 +3201,9 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -3248,15 +3258,15 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Kaakkois-Suomen",
-      "Oulun"
+      "Itä-Suomen",
+      "Itä-Uudenmaan"
     ],
     "police_missing": [
-      "Itä-Suomen",
-      "Itä-Uudenmaan",
+      "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
+      "Oulun",
       "Pohjanmaan",
       "Sisä-Suomen"
     ],
@@ -3289,12 +3299,12 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-10-30T18:01:43.056290+00:00",
+  "window_start": "2026-10-31T00:04:51.065137+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 15,
+    "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
-    "Itä-Suomen poliisilaitos": 23,
+    "Itä-Suomen poliisilaitos": 24,
     "Itä-Uudenmaan poliisilaitos": 18,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 0,
@@ -3311,6 +3321,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 0,
-    "Ilta-Sanomat": 106
+    "Ilta-Sanomat": 107
   }
 }
