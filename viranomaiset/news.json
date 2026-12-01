@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-30T21:20:33.617986+00:00",
+  "updated": "2026-12-01T10:02:24.631556+00:00",
   "items": [
+    {
+      "title": "Varo uutta huijausta - rikollinen voi käyttää maksukorttiasi etänä",
+      "link": "https://poliisi.fi/-/varo-uutta-huijausta-rikollinen-voi-kayttaa-maksukorttiasi-etana",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-01T07:49:00+00:00",
+      "region": "",
+      "description": "Varo uutta huijausta - rikollinen voi käyttää maksukorttiasi etänä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72550131/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-01T05:14:14+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72549485/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -22,6 +42,16 @@
       "province": ""
     },
     {
+      "title": "Vakava liikenneonnettomuus KT41 Pöytyä",
+      "link": "https://poliisi.fi/-/vakava-liikenneonnettomuus-kt41-poytya",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-11-30T13:42:00+00:00",
+      "region": "Pöytyä",
+      "description": "Vakava liikenneonnettomuus KT41 Pöytyä",
+      "municipality": "Pöytyä",
+      "province": "Varsinais-Suomi"
+    },
+    {
       "title": "Poliisi otti kiinni kaupparyöstöstä epäillyn Savonlinnassa",
       "link": "https://poliisi.fi/-/poliisi-otti-kiinni-kaupparyostosta-epaillyn-savonlinnassa",
       "source": "Itä-Suomen poliisilaitos",
@@ -32,6 +62,16 @@
       "province": "Etelä-Savo"
     },
     {
+      "title": "Epäillystä väkivallanteosta esitetään yhtä miestä vangittavaksi Raumalla",
+      "link": "https://poliisi.fi/-/epaillysta-vakivallanteosta-esitetaan-yhta-miesta-vangittavaksi-raumalla",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-11-30T13:06:00+00:00",
+      "region": "Rauma",
+      "description": "Epäillystä väkivallanteosta esitetään yhtä miestä vangittavaksi Raumalla",
+      "municipality": "Rauma",
+      "province": "Satakunta"
+    },
+    {
       "title": "Helsingin poliisi tutkii törkeiden varkauksien sarjaa",
       "link": "https://poliisi.fi/-/helsingin-poliisi-tutkii-torkeiden-varkauksien-sarjaa",
       "source": "Helsingin poliisilaitos",
@@ -40,6 +80,16 @@
       "description": "Aliurakoitsijana työskennelleen huoltomiehen epäillään tunkeutuneen yleisavaimilla asuntoihin ja anastaneen asunnoista lähinnä kultakoruja. Mies on myynyt koruja eteenpäin taloudellisen hyödyn saamiseksi. Poliisi on tiedottanut rikossarjaan liittyviä taloyhtiöitä asiasta. Poliisi jatkaa tapauksen esitutkintaa. ]]>",
       "municipality": "Helsinki",
       "province": "Uusimaa"
+    },
+    {
+      "title": "Turun Pernon sunnuntaisen väkivaltarikoksen tutkinta jatkuu",
+      "link": "https://poliisi.fi/-/turun-pernon-sunnuntaisen-vakivaltarikoksen-tutkinta-jatkuu",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-11-30T10:05:00+00:00",
+      "region": "Turku",
+      "description": "Turun Pernon sunnuntaisen väkivaltarikoksen tutkinta jatkuu",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
     },
     {
       "title": "16-vuotias kuoli järkyttävässä kolarissa Tampereella – näin taposta tuomittu turmakuski, 21, reagoi oikeudessa",
@@ -58,6 +108,16 @@
       "date": "2026-11-30T05:16:04+00:00",
       "region": "",
       "description": "Keski-Suomen pelastuslaitoksen tehtävät 29.11.2026 19.00-30.11.2026 07.00",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yhdelle miehelle 2 rattijuopumusepäilyä tunnin sisällä",
+      "link": "https://poliisi.fi/-/yhdelle-miehelle-2-rattijuopumusepailya-tunnin-sisalla",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-11-30T02:47:00+00:00",
+      "region": "",
+      "description": "Yhdelle miehelle 2 rattijuopumusepäilyä tunnin sisällä",
       "municipality": "",
       "province": ""
     },
@@ -98,6 +158,26 @@
       "date": "2026-11-29T15:26:05+00:00",
       "region": "",
       "description": "Kannonkoskella varastokäytössä olevan navetan lisälämmittimen poistoputken läpivienti seinässä alkoi kyteä 29.11.2026. Henkilö- tai merkittäviä materiaalivahinkoja ei syntynyt. Pelastuslaitos purki seinää varmistaakseen palon leviämättömyyden. Paikalle hälytettiin 9 yksikköä, joista 3 kävi kohteessa.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi ihminen kuoli rakennuspalossa Koski TL:ssä",
+      "link": "https://poliisi.fi/-/yksi-ihminen-kuoli-rakennuspalossa-koski-tl-ssa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-11-29T12:37:00+00:00",
+      "region": "Koski Tl",
+      "description": "Yksi ihminen kuoli rakennuspalossa Koski TL:ssä",
+      "municipality": "Koski Tl",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Ojaan ajaneita rattijuoppoja Lapissa",
+      "link": "https://poliisi.fi/-/ojaan-ajaneita-rattijuoppoja-lapissa",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-11-29T11:11:00+00:00",
+      "region": "",
+      "description": "Ojaan ajaneita rattijuoppoja Lapissa",
       "municipality": "",
       "province": ""
     },
@@ -3060,36 +3140,6 @@
       "description": "Rattijuopumuksia viikonlopun aikana Pohjois-Savossa.",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Epäiltyjä rattijuopumuksia lauantaina Outokummussa ja Kiteellä",
-      "link": "https://poliisi.fi/-/epailtyja-rattijuopumuksia-lauantaina-outokummussa-ja-kiteella",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-01T09:36:00+00:00",
-      "region": "Kitee",
-      "description": "Epäiltyjä rattijuopumuksia lauantaina Outokummussa ja Kiteellä",
-      "municipality": "Kitee",
-      "province": "Pohjois-Karjala"
-    },
-    {
-      "title": "Hämeessä viikonloppuna runsaasti rattijuoppoja liikenteessä",
-      "link": "https://poliisi.fi/-/hameessa-viikonloppuna-runsaasti-rattijuoppoja-liikenteessa",
-      "source": "Hämeen poliisilaitos",
-      "date": "2026-11-01T06:44:00+00:00",
-      "region": "",
-      "description": "Hämeessä viikonloppuna runsaasti rattijuoppoja liikenteessä",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitoksen mediatiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72463025/keski-suomen-pelastuslaitoksen-mediatiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-01T04:54:39+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3115,7 +3165,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 923,
+  "newly_fetched": 1624,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3143,33 +3193,33 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3179,9 +3229,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3197,9 +3247,9 @@
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3228,7 +3278,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 370,
+      "fetched": 371,
       "feeds_checked": 1
     },
     {
@@ -3248,17 +3298,17 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Suomen"
-    ],
-    "police_missing": [
+      "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
-      "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan",
       "Sisä-Suomen"
+    ],
+    "police_missing": [
+      "Länsi-Uudenmaan",
+      "Pohjanmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3289,19 +3339,19 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-10-31T21:20:33.617986+00:00",
+  "window_start": "2026-11-01T10:02:24.631556+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
-    "Hämeen poliisilaitos": 2,
+    "Hämeen poliisilaitos": 1,
     "Itä-Suomen poliisilaitos": 24,
     "Itä-Uudenmaan poliisilaitos": 17,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 0,
-    "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 21,
+    "Lapin poliisilaitos": 6,
+    "Lounais-Suomen poliisilaitos": 25,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 22,
+    "Oulun poliisilaitos": 23,
     "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 7,

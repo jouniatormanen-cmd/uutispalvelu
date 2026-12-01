@@ -1,63 +1,56 @@
 {
-  "updated": "2026-11-30T21:20:26.437443+00:00",
+  "updated": "2026-12-01T10:02:18.601880+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen liikennesää: Keski-Lappi ja Pohjois-Lappi, ke 0.00 - to 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.141308370513621089817104216954278601895.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % tiistain ja keskiviikon välisestä yöstä keskiviikon ja torstain väliseen yöhön jäätävän vesisateen ja lumi- tai räntäsateen vuoksi.",
+      "title": "Keltainen liikennesää: Kainuu sekä paikoin maan keskiosa, to 0.00 - pe 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.142403599371923118262526330398655768507.xml",
+      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen vuoksi.",
       "starts": null,
-      "expires": "2026-12-02T22:00:00+00:00"
+      "expires": "2026-12-03T22:00:00+00:00"
     },
     {
-      "title": "Keltainen jalankulkusää: Pohjois-Pohjanmaa sekä paikoin maan keskiosa, ti 23.00 - ke 23.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.73363894201529044661927186571678697102.xml",
-      "description": "Jalankulkusää: Jalkakäytävät ovat tiistain ja keskiviikon välisestä yöstä keskiviikon ja torstain väliseen yöhön 30 % todennäköisyydellä erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+      "title": "Keltainen jalankulkusää: Pohjois-Pohjanmaa sekä paikoin maan keskiosa, ke 0.00 - 23.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.73363894201529044661927186571678697102.xml",
+      "description": "Jalankulkusää: Jalkakäytävät ovat keskiyöstä alkaen erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
       "starts": null,
       "expires": "2026-12-02T21:00:00+00:00"
     },
     {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ke 0.00 - to 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.110344692490443175719493934515706935590.xml",
-      "description": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % tiistain ja keskiviikon välisestä yöstä keskiviikon ja torstain väliseen yöhön.",
-      "starts": null,
-      "expires": "2026-12-02T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahti, ma 20.00 - ti 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.25367165715708909389858985024712288300.xml",
-      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 14 m/s.",
-      "starts": null,
-      "expires": "2026-11-30T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Kainuu sekä paikoin maan keskiosa, ti 10.00 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.172664482480615784334469715708746660772.xml",
-      "description": "Liikennesää: Ajokeli muuttuu huonoksi aamupäivästä alkaen lumi- tai räntäsateen vuoksi.",
+      "title": "Keltainen liikennesää: Paikoin maan keskiosa, ti 11.05 - ke 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.172664482480615784334469715708746660772.xml",
+      "description": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
       "starts": null,
       "expires": "2026-12-01T22:00:00+00:00"
     },
     {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 0.00 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.166671188855768887966805970679395427644.xml",
+      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ke 0.00 - to 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.110344692490443175719493934515706935590.xml",
+      "description": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 14 m/s.",
+      "starts": null,
+      "expires": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Keski-Lappi sekä paikoin Pohjois-Lappi, ke 0.00 - to 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.141308370513621089817104216954278601895.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi keskiyöstä alkaen jäätävän vesisateen ja lumi- tai räntäsateen vuoksi.",
+      "starts": null,
+      "expires": "2026-12-02T22:00:00+00:00"
+    },
+    {
+      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 11.05 - ke 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.166671188855768887966805970679395427644.xml",
       "description": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
       "starts": null,
       "expires": "2026-12-01T22:00:00+00:00"
     },
     {
-      "title": "Keltainen liikennesää: Paikoin maan pohjoisosa, ma 20.00 - ti 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.83480686128127175403166976318345305900.xml",
-      "description": "Liikennesää: Ajokeli on huono aluksi lumisateen vuoksi.",
+      "title": "Oranssi liikennesää: Enontekiö, ke 0.00 - to 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-01/09-05-53Z/2.49.0.1.246.0.0.2026.28890353.213114350296403143799124418395615289582.xml",
+      "description": "Liikennesää: Ajokeli muuttuu erittäin huonoksi keskiyöstä alkaen jäätävän vesisateen ja lumisateen vuoksi.",
       "starts": null,
-      "expires": "2026-11-30T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Kainuu sekä paikoin maan keskiosa, to 0.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/11-30/18-00-43Z/2.49.0.1.246.0.0.2026.28836043.142403599371923118262526330398655768507.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-03T22:00:00+00:00"
+      "expires": "2026-12-02T22:00:00+00:00"
     }
   ]
 }
