@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-01T10:02:24.631556+00:00",
+  "updated": "2026-12-02T07:56:54.837438+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72554645/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-02T05:22:34+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72554171/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-01T17:02:59+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Sdp ja vihreät ajautuivat törmäyskurssille – Sofia Virta täräytti tiukan hallitusehdon",
+      "link": "https://www.is.fi/politiikka/art-2000012449485.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-01T15:19:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Ilmoitus tuli kello 16.48 – uutta tietoa Edenin, 21, kuolon­kolarista",
+      "link": "https://www.is.fi/kotimaa/art-2000012449948.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-01T13:11:00+00:00",
+      "region": "Kolari",
+      "description": "",
+      "municipality": "Kolari",
+      "province": "Lappi"
+    },
+    {
+      "title": "Poliisi epäilee varkautelaista miestä kolmesta huumausainerikoksesta – tapaus siirtyy syyttäjälle",
+      "link": "https://poliisi.fi/-/poliisi-epailee-varkautelaista-miesta-kolmesta-huumausainerikoksesta-tapaus-siirtyy-syyttajalle",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-01T12:11:00+00:00",
+      "region": "",
+      "description": "Poliisi epäilee varkautelaista miestä kolmesta huumausainerikoksesta – tapaus siirtyy syyttäjälle",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi tutkii törkeää huumausainerikosta Varkaudessa",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-torkeaa-huumausainerikosta-varkaudessa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-01T11:23:00+00:00",
+      "region": "",
+      "description": "Poliisi tutkii törkeää huumausainerikosta Varkaudessa",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi tutkii epäiltyä tuhotyötä Annankadulla",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-epailtya-tuhotyota-annankadulla",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-01T10:55:00+00:00",
+      "region": "Helsinki",
+      "description": "Liiketilassa ei ole ollut henkilöitä epäillyn tuhotyön aikana. Poliisi sai ilmoituksen paikalle saapuneelta työntekijältä kello 11.19. Työntekijä oli huomannut oven lasin rikkoutuneen ja sisätiloissa palaneen jälkiä sekä käryä. Asian esitutkinta on alkuvaiheessa ja asiasta tiedotetaan tarvittaessa lisää tutkinnan edetessä. Poliisi pyytää havaintoja tapauksesta. Havaintoja ja vihjeitä voi lähettää osoitteeseen vakivaltavihjeet.helsinki@poliisi.fi tai vihjepuhelimeen (myös WhatsApp) 046 922 4651. ]]>",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Näin Europolin etsimä Vantaan epäilty murhaaja, 24, käyttäytyy oikeudessa – kylmänviileä reaktio",
+      "link": "https://www.is.fi/kotimaa/art-2000012447786.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-01T10:33:00+00:00",
+      "region": "Vantaa",
+      "description": "",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
     {
       "title": "Varo uutta huijausta - rikollinen voi käyttää maksukorttiasi etänä",
       "link": "https://poliisi.fi/-/varo-uutta-huijausta-rikollinen-voi-kayttaa-maksukorttiasi-etana",
