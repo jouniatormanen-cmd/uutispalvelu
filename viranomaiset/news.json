@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-02T07:56:54.837438+00:00",
+  "updated": "2026-12-03T09:42:01.213055+00:00",
   "items": [
+    {
+      "title": "Espanjalaiset törmäsivät bussiin Rukalla – vuokra-auto hajalle",
+      "link": "https://www.is.fi/kotimaa/art-2000012453957.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-03T09:10:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi sana Finnairin mustikkamehutölkissä sai aikaan somemyrskyn",
+      "link": "https://www.is.fi/kotimaa/art-2000012452284.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-03T06:00:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72559266/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-03T05:02:40+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi loukkaantui tulipalossa Lahdessa",
+      "link": "https://www.is.fi/kotimaa/art-2000012453621.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-03T00:11:00+00:00",
+      "region": "Lahti",
+      "description": "",
+      "municipality": "Lahti",
+      "province": "Päijät-Häme"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72558766/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-02T17:22:19+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "LVV: Epäkohdat Pirkanmaan pelastuspalvelujen työvuorovahvuuksissa ovat korjaantuneet",
+      "link": "https://www.sttinfo.fi/tiedote/72558270/lvv-epakohdat-pirkanmaan-pelastuspalvelujen-tyovuorovahvuuksissa-ovat-korjaantuneet?lang=fi",
+      "source": "Pirkanmaan pelastuslaitos",
+      "date": "2026-12-02T14:15:58+00:00",
+      "region": "",
+      "description": "Lupa- ja valvontavirasto päätti 1.12.2026 Pirkanmaan pelastustoimen työvuorovahvuuksia koskeneen valvonta-asian. Viraston mukaan palvelutaso täyttää työvuorovahvuuksien näkökulmasta lain vaatimukset.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi kuoli nokkakolarissa Oravaisissa – kaksi loukkaantui",
+      "link": "https://www.is.fi/kotimaa/art-2000012451665.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-02T08:33:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72554645/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -3070,66 +3140,6 @@
       "description": "Epäiltyjä liikennejuopumuksia Kokemäellä ja Harjavallassa",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Varkaudessa pahoinpideltiin nainen",
-      "link": "https://poliisi.fi/-/varkaudessa-pahoinpideltiin-nainen",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-03T07:51:00+00:00",
-      "region": "",
-      "description": "Varkaudessa pahoinpideltiin nainen",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72423404/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-02T16:59:29+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Auto törmäsi pysähtyneeseen kaivinkoneeseen Kittilässä – matkustaja kuoli",
-      "link": "https://www.is.fi/kotimaa/art-2000012383562.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-02T15:13:00+00:00",
-      "region": "Kittilä",
-      "description": "",
-      "municipality": "Kittilä",
-      "province": "Lappi"
-    },
-    {
-      "title": "Tulipalo Porvoossa – syyksi epäillään oikosulkua sähköjohdossa",
-      "link": "https://poliisi.fi/-/tulipalo-porvoossa-syyksi-epaillaan-oikosulkua-sahkojohdossa",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-02T10:43:00+00:00",
-      "region": "Porvoo",
-      "description": "Porvoossa Kevätlaaksontiellä sijaitsevassa omakotitalossa syttyi tulipalo 1.11 sunnuntaina aamulla. Poliisi ja pelastus saivat tehtävän kohteeseen aamukymmeneltä. Tehtävälle osallistui useita pelastuslaitoksen yksiköitä.",
-      "municipality": "Porvoo",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Poliisioperaatio koulussa Seinäjoella",
-      "link": "https://poliisi.fi/-/poliisioperaatio-koulussa-seinajoella",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-11-02T10:04:00+00:00",
-      "region": "",
-      "description": "Poliisioperaatio koulussa Seinäjoella",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Törkeän varkauden yritys ja rattijuopumuksia Vakka-Suomessa",
-      "link": "https://poliisi.fi/-/torkean-varkauden-yritys-ja-rattijuopumuksia-vakka-suomessa",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-02T08:45:00+00:00",
-      "region": "",
-      "description": "Törkeän varkauden yritys ja rattijuopumuksia Vakka-Suomessa",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3155,7 +3165,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1024,
+  "newly_fetched": 1225,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3183,9 +3193,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3195,9 +3205,9 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3213,7 +3223,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3268,7 +3278,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 371,
+      "fetched": 372,
       "feeds_checked": 1
     },
     {
@@ -3289,10 +3299,10 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
+      "Itä-Uudenmaan",
       "Lapin"
     ],
     "police_missing": [
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
@@ -3329,28 +3339,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-02T07:56:54.837438+00:00",
+  "window_start": "2026-11-03T09:42:01.213055+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 15,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 1,
-    "Itä-Suomen poliisilaitos": 24,
-    "Itä-Uudenmaan poliisilaitos": 16,
+    "Itä-Suomen poliisilaitos": 23,
+    "Itä-Uudenmaan poliisilaitos": 15,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 24,
+    "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 23,
-    "Pohjanmaan poliisilaitos": 8,
+    "Pohjanmaan poliisilaitos": 7,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 7,
-    "Keski-Suomen pelastuslaitos": 71,
+    "Keski-Suomen pelastuslaitos": 72,
     "Helsingin pelastuslaitos": 1,
     "Ilmatieteen laitos": 1,
-    "Pirkanmaan pelastuslaitos": 2,
+    "Pirkanmaan pelastuslaitos": 3,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 0,
-    "Ilta-Sanomat": 108
+    "Ilta-Sanomat": 111
   }
 }
