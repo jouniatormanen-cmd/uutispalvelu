@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-04T07:01:27.409533+00:00",
+  "updated": "2026-12-04T15:52:55.193175+00:00",
   "items": [
+    {
+      "title": "Rattijuopumusepäily Joensuussa",
+      "link": "https://poliisi.fi/-/rattijuopumusepaily-joensuussa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-04T14:10:00+00:00",
+      "region": "Joensuu",
+      "description": "Rattijuopumusepäily Joensuussa",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Poliisi iski laittomien aseiden katukauppaan – epäilty asevalmistaja vangittu ja useita aseita takavarikoitu",
+      "link": "https://poliisi.fi/-/poliisi-iski-laittomien-aseiden-katukauppaan-epailty-asevalmistaja-vangittu-ja-useita-aseita-takavarikoitu",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-04T12:23:00+00:00",
+      "region": "",
+      "description": "Poliisi iski laittomien aseiden katukauppaan – epäilty asevalmistaja vangittu ja useita aseita takavarikoitu",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "STUK: Suomessa ei ole havaittu poikkeavia säteily­tasoja Venäjän onnettomuuden jälkeen",
+      "link": "https://www.is.fi/kotimaa/art-2000012457399.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-04T10:53:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Pelastusharjoitus näkyy ja kuuluu Hakaniemessä ja Itäkeskuksessa 7.–10. joulukuuta",
+      "link": "https://www.sttinfo.fi/tiedote/72563974/pelastusharjoitus-nakyy-ja-kuuluu-hakaniemessa-ja-itakeskuksessa-7-10-joulukuuta?lang=fi",
+      "source": "Helsingin pelastuslaitos",
+      "date": "2026-12-04T10:36:15+00:00",
+      "region": "Helsinki",
+      "description": "Helsingin kaupungin pelastuslaitos järjestää yhdessä Pääkaupunkiseudun Kaupunkiliikenne Oy:n kanssa pelastusharjoituksen metroympäristössä Hakaniemessä ja Itäkeskuksessa 7.–10. joulukuuta 2026. Yöaikaan järjestettävä harjoitus voi näkyä ja kuulua lähialueilla, mutta se ei vaikuta metroliikenteeseen.",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Perheenisä, 52, murhasi vaimonsa Kotkassa – esitti oikeudelle yllättävän pyynnön",
+      "link": "https://www.is.fi/kotimaa/art-2000012457051.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-04T09:57:00+00:00",
+      "region": "Kotka",
+      "description": "",
+      "municipality": "Kotka",
+      "province": "Kymenlaakso"
+    },
+    {
+      "title": "Tekoälyagenttien avulla tehtyjä tietomurtoja on havaittu myös Suomessa",
+      "link": "https://www.traficom.fi/fi/uutiset/tekoalyagenttien-avulla-tehtyja-tietomurtoja-havaittu-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "source": "Traficom – kyberturvallisuus",
+      "date": "2026-12-04T09:40:23+00:00",
+      "region": "",
+      "description": "Traficomin mukaan tekoälyagentit voivat nopeuttaa tietomurtoja automatisoimalla hyökkäyksen eri vaiheita, jolloin organisaatioille jää vähemmän aikaa havaita hyökkäys ja reagoida siihen.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mies vangittu epäiltynä Taipalsaaren pizzeriapalosta",
+      "link": "https://poliisi.fi/-/mies-vangittu-epailtyna-taipalsaaren-pizzeriapalosta",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-04T09:29:00+00:00",
+      "region": "",
+      "description": "Etelä-Karjalan käräjäoikeus on vanginnut tänään 4.12.2026 poliisin vaatimuksesta 26-vuotiaan miehen epäiltynä Taipalsaaren viimeviikkoisen pizzeriapalon sytyttämisestä.&#xa0;",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Taposta tuomittua naista, 56, ja miestä, 36, syytetään murhasta ja hautarauhan rikkomisesta Pirkanmaalla – IS seuraa",
       "link": "https://www.is.fi/kotimaa/art-2000012455161.html",
@@ -3040,126 +3110,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72475824/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-04T14:16:11+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Puukotus kauppa­keskuksen sisään­käynnillä Tampereella – uutta tietoa epäillystä",
-      "link": "https://www.is.fi/tampereen-seutu/art-2000012389039.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-04T14:02:00+00:00",
-      "region": "Tampere",
-      "description": "",
-      "municipality": "Tampere",
-      "province": "Pirkanmaa"
-    },
-    {
-      "title": "Poliisi on pidättänyt eilisestä Tampereen Kalevan väkivallanteosta epäillyn",
-      "link": "https://poliisi.fi/-/poliisi-on-pidattanyt-eilisesta-tampereen-kalevan-vakivallanteosta-epaillyn",
-      "source": "Sisä-Suomen poliisilaitos",
-      "date": "2026-11-04T13:42:00+00:00",
-      "region": "Tampere",
-      "description": "Poliisi on pidättänyt eilisestä Tampereen Kalevan väkivallanteosta epäillyn",
-      "municipality": "Tampere",
-      "province": "Pirkanmaa"
-    },
-    {
-      "title": "Huittisissa tapahtunut liikenneonnettomuus on selvinnyt",
-      "link": "https://poliisi.fi/-/huittisissa-tapahtunut-liikenneonnettomuus-on-selvinnyt",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-04T13:19:00+00:00",
-      "region": "",
-      "description": "Huittisissa tapahtunut liikenneonnettomuus on selvinnyt",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Sähkökitaramurhaajalle, 40, elinkautinen",
-      "link": "https://www.is.fi/tampereen-seutu/art-2000012385953.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-04T13:02:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi suoritti henkilön kiinniottotehtävän Myllykoskella",
-      "link": "https://poliisi.fi/-/poliisi-suoritti-henkilon-kiinniottotehtavan-myllykoskella",
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "date": "2026-11-04T12:10:00+00:00",
-      "region": "Kouvola",
-      "description": "Kouvolan Myllykoskella ollut useamman poliisipartion tehtävä. Poliisi jatkaa kohdepaikalla vielä paikkatutkintaa.",
-      "municipality": "Kouvola",
-      "province": "Kymenlaakso"
-    },
-    {
-      "title": "Poliisi tutkii Seinäjoella Ruukintiellä tapahtunutta tulipaloa – silminnäkijähavaintoja pyydetään",
-      "link": "https://poliisi.fi/-/poliisi-tutkii-seinajoella-ruukintiella-tapahtunutta-tulipaloa-silminnakijahavaintoja-pyydetaan",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-11-04T11:56:00+00:00",
-      "region": "",
-      "description": "Poliisi tutkii Seinäjoella Ruukintiellä tapahtunutta tulipaloa – silminnäkijähavaintoja pyydetään",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Autoilija törmäsi lapseen suojatiellä – lapsi sairaalaan",
-      "link": "https://www.is.fi/tampereen-seutu/art-2000012388314.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-04T11:12:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi etsii kadonnutta miestä",
-      "link": "https://poliisi.fi/-/poliisi-etsii-kadonnutta-miesta",
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "date": "2026-11-04T09:49:00+00:00",
-      "region": "",
-      "description": "Poliisi pyytää havaintoja 27.8.2026 kadonneesta eteläkarjalaisesta miehestä.&#xa0;",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Karhu liikenne­onnettomuudessa – lopetettiin",
-      "link": "https://www.is.fi/kotimaa/art-2000012387436.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-04T07:57:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72472824/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-04T07:22:56+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Tuplarattijuopumus Pieksämällä",
-      "link": "https://poliisi.fi/-/tuplarattijuopumus-pieksamalla",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-04T07:14:00+00:00",
-      "region": "",
-      "description": "Tuplarattijuopumus Pieksämällä",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3185,7 +3135,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1626,
+  "newly_fetched": 1429,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3255,9 +3205,9 @@
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Poliisihallitus",
@@ -3267,9 +3217,9 @@
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3298,13 +3248,13 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 373,
+      "fetched": 375,
       "feeds_checked": 1
     },
     {
       "source": "Traficom – kyberturvallisuus",
       "status": "toimii",
-      "fetched": 68,
+      "fetched": 69,
       "feeds_checked": 1
     },
     {
@@ -3322,13 +3272,13 @@
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen",
-      "Pohjanmaan",
-      "Sisä-Suomen"
+      "Lounais-Suomen"
     ],
     "police_missing": [
       "Länsi-Uudenmaan",
-      "Oulun"
+      "Oulun",
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3359,28 +3309,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-04T07:01:27.409533+00:00",
+  "window_start": "2026-11-04T15:52:55.193175+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 15,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
-    "Itä-Suomen poliisilaitos": 23,
+    "Itä-Suomen poliisilaitos": 24,
     "Itä-Uudenmaan poliisilaitos": 15,
-    "Kaakkois-Suomen poliisilaitos": 7,
+    "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 25,
+    "Lounais-Suomen poliisilaitos": 24,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 21,
-    "Pohjanmaan poliisilaitos": 9,
+    "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 0,
-    "Sisä-Suomen poliisilaitos": 5,
-    "Keski-Suomen pelastuslaitos": 72,
-    "Helsingin pelastuslaitos": 1,
+    "Sisä-Suomen poliisilaitos": 4,
+    "Keski-Suomen pelastuslaitos": 70,
+    "Helsingin pelastuslaitos": 2,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 3,
     "Traficom – tieliikenne": 0,
-    "Traficom – kyberturvallisuus": 0,
-    "Ilta-Sanomat": 112
+    "Traficom – kyberturvallisuus": 1,
+    "Ilta-Sanomat": 110
   }
 }

@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-04T07:01:27.409533+00:00",
+  "updated": "2026-12-04T15:52:55.193175+00:00",
   "items": [
+    {
+      "title": "Rattijuopumusepäily Joensuussa",
+      "link": "https://poliisi.fi/-/rattijuopumusepaily-joensuussa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-04T14:10:00+00:00",
+      "region": "Joensuu",
+      "description": "Rattijuopumusepäily Joensuussa",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Poliisi iski laittomien aseiden katukauppaan – epäilty asevalmistaja vangittu ja useita aseita takavarikoitu",
+      "link": "https://poliisi.fi/-/poliisi-iski-laittomien-aseiden-katukauppaan-epailty-asevalmistaja-vangittu-ja-useita-aseita-takavarikoitu",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-04T12:23:00+00:00",
+      "region": "",
+      "description": "Poliisi iski laittomien aseiden katukauppaan – epäilty asevalmistaja vangittu ja useita aseita takavarikoitu",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "STUK: Suomessa ei ole havaittu poikkeavia säteily­tasoja Venäjän onnettomuuden jälkeen",
+      "link": "https://www.is.fi/kotimaa/art-2000012457399.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-04T10:53:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Pelastusharjoitus näkyy ja kuuluu Hakaniemessä ja Itäkeskuksessa 7.–10. joulukuuta",
+      "link": "https://www.sttinfo.fi/tiedote/72563974/pelastusharjoitus-nakyy-ja-kuuluu-hakaniemessa-ja-itakeskuksessa-7-10-joulukuuta?lang=fi",
+      "source": "Helsingin pelastuslaitos",
+      "date": "2026-12-04T10:36:15+00:00",
+      "region": "Helsinki",
+      "description": "Helsingin kaupungin pelastuslaitos järjestää yhdessä Pääkaupunkiseudun Kaupunkiliikenne Oy:n kanssa pelastusharjoituksen metroympäristössä Hakaniemessä ja Itäkeskuksessa 7.–10. joulukuuta 2026. Yöaikaan järjestettävä harjoitus voi näkyä ja kuulua lähialueilla, mutta se ei vaikuta metroliikenteeseen.",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Perheenisä, 52, murhasi vaimonsa Kotkassa – esitti oikeudelle yllättävän pyynnön",
+      "link": "https://www.is.fi/kotimaa/art-2000012457051.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-04T09:57:00+00:00",
+      "region": "Kotka",
+      "description": "",
+      "municipality": "Kotka",
+      "province": "Kymenlaakso"
+    },
+    {
+      "title": "Tekoälyagenttien avulla tehtyjä tietomurtoja on havaittu myös Suomessa",
+      "link": "https://www.traficom.fi/fi/uutiset/tekoalyagenttien-avulla-tehtyja-tietomurtoja-havaittu-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "source": "Traficom – kyberturvallisuus",
+      "date": "2026-12-04T09:40:23+00:00",
+      "region": "",
+      "description": "Traficomin mukaan tekoälyagentit voivat nopeuttaa tietomurtoja automatisoimalla hyökkäyksen eri vaiheita, jolloin organisaatioille jää vähemmän aikaa havaita hyökkäys ja reagoida siihen.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mies vangittu epäiltynä Taipalsaaren pizzeriapalosta",
+      "link": "https://poliisi.fi/-/mies-vangittu-epailtyna-taipalsaaren-pizzeriapalosta",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-04T09:29:00+00:00",
+      "region": "",
+      "description": "Etelä-Karjalan käräjäoikeus on vanginnut tänään 4.12.2026 poliisin vaatimuksesta 26-vuotiaan miehen epäiltynä Taipalsaaren viimeviikkoisen pizzeriapalon sytyttämisestä.&#xa0;",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Taposta tuomittua naista, 56, ja miestä, 36, syytetään murhasta ja hautarauhan rikkomisesta Pirkanmaalla – IS seuraa",
       "link": "https://www.is.fi/kotimaa/art-2000012455161.html",
