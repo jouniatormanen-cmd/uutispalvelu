@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-05T03:57:39.645070+00:00",
+  "updated": "2026-12-05T12:53:10.010292+00:00",
   "items": [
+    {
+      "title": "Tulipalo Turun telakalla – paikalle hälytettiin noin 50 yksikköä",
+      "link": "https://www.is.fi/turun-seutu/art-2000012459129.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-05T07:47:00+00:00",
+      "region": "Turku",
+      "description": "",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72565754/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-05T05:07:35+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Liikenneonnettomuus Oulussa – kaksi nuorta kuollut",
       "link": "https://www.is.fi/oulun-seutu/art-2000012458977.html",
@@ -3030,86 +3050,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Yksi henkilö menehtyi ulosajossa Ilomantsissa.",
-      "link": "https://poliisi.fi/-/yksi-henkilo-menehtyi-ulosajossa-ilomantsissa-1",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-05T12:44:00+00:00",
-      "region": "Ilomantsi",
-      "description": "Yksi henkilö menehtyi ulosajossa Ilomantsissa.",
-      "municipality": "Ilomantsi",
-      "province": "Pohjois-Karjala"
-    },
-    {
-      "title": "Lapsiin kohdistuneet seksuaalirikostutkinnat pitkäkestoisia",
-      "link": "https://poliisi.fi/-/lapsiin-kohdistuneet-seksuaalirikostutkinnat-pitkakestoisia",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-05T11:57:00+00:00",
-      "region": "",
-      "description": "Itä-Uudenmaan poliisilaitoksen lapsirikostutkinnassa on ollut viime vuosina tutkittavana useita laajoja rikoskokonaisuuksia. Tutkinta on herkkää, vaativaa ja aikaa vievää, mutta myös palkitsevaa.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Postinjakaja kuoli onnettomuudessa – poliisi pyytää vihjeitä",
-      "link": "https://www.is.fi/turun-seutu/art-2000012390929.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-05T11:07:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Susihavainto ja karkotusmääräys Raumalla",
-      "link": "https://poliisi.fi/-/susihavainto-ja-karkotusmaarays-raumalla",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-05T10:23:00+00:00",
-      "region": "Rauma",
-      "description": "Susihavainto ja karkotusmääräys Raumalla",
-      "municipality": "Rauma",
-      "province": "Satakunta"
-    },
-    {
-      "title": "Useista omaisuusrikoksista epäilty mies vangittiin Kainuussa",
-      "link": "https://poliisi.fi/-/useista-omaisuusrikoksista-epailty-mies-vangittiin-kainuussa",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-05T10:07:00+00:00",
-      "region": "",
-      "description": "Useista omaisuusrikoksista epäilty mies vangittiin Kainuussa",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kadonneen henkilön etsintä Luumäellä",
-      "link": "https://poliisi.fi/-/kadonneen-henkilon-etsinta-luumaella",
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "date": "2026-11-05T08:25:00+00:00",
-      "region": "",
-      "description": "Kadonneen henkilön etsintätoimet saattavat kiinnittää alueen asukkaiden huomion Luumäellä Sarvilahden alueella.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi varoittaa erittäin liukkaasta ajokelistä Etelä-Pohjanmaalla",
-      "link": "https://poliisi.fi/-/poliisi-varoittaa-erittain-liukkaasta-ajokelista-etela-pohjanmaalla",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-11-05T07:51:00+00:00",
-      "region": "",
-      "description": "Poliisi varoittaa erittäin liukkaasta ajokelistä Etelä-Pohjanmaalla",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72477238/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-05T07:38:36+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3135,7 +3075,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1429,
+  "newly_fetched": 1229,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3163,9 +3103,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3175,9 +3115,9 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3187,13 +3127,13 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3205,9 +3145,9 @@
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
@@ -3269,15 +3209,15 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen"
+      "Pohjanmaan"
     ],
     "police_missing": [
+      "Itä-Uudenmaan",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3309,20 +3249,20 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-05T03:57:39.645070+00:00",
+  "window_start": "2026-11-05T12:53:10.010292+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 15,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
-    "Itä-Suomen poliisilaitos": 24,
-    "Itä-Uudenmaan poliisilaitos": 15,
-    "Kaakkois-Suomen poliisilaitos": 6,
+    "Itä-Suomen poliisilaitos": 23,
+    "Itä-Uudenmaan poliisilaitos": 14,
+    "Kaakkois-Suomen poliisilaitos": 5,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 24,
+    "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 21,
-    "Pohjanmaan poliisilaitos": 8,
+    "Oulun poliisilaitos": 20,
+    "Pohjanmaan poliisilaitos": 7,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 4,
     "Keski-Suomen pelastuslaitos": 69,
