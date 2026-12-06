@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T02:17:49.102955+00:00",
+  "updated": "2026-12-06T10:38:42.162700+00:00",
   "items": [
+    {
+      "title": "Poliisilta uutta tietoa Oulun kuolon­kolarista – 17- ja 18-vuotiaat kuolivat",
+      "link": "https://www.is.fi/kotimaa/art-2000012460220.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-06T09:33:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72566546/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-06T05:00:11+00:00",
+      "region": "",
+      "description": "Kooste illan ja yön aikana olleista hälytystehtävistä.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Rekka ja henkilöauto törmäsivät Viitostiellä: Yksi kuoli",
       "link": "https://www.is.fi/kotimaa/art-2000012460054.html",
@@ -8,6 +28,16 @@
       "date": "2026-12-06T02:09:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Rekan ja henkilöauton välinen onnettomuus Siilinjärvellä",
+      "link": "https://poliisi.fi/-/rekan-ja-henkiloauton-valinen-onnettomuus-siilinjarvella",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-06T01:34:00+00:00",
+      "region": "",
+      "description": "Rekan ja henkilöauton välinen onnettomuus Siilinjärvellä",
       "municipality": "",
       "province": ""
     },

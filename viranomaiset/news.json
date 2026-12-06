@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T02:17:49.102955+00:00",
+  "updated": "2026-12-06T10:38:42.162700+00:00",
   "items": [
+    {
+      "title": "Poliisilta uutta tietoa Oulun kuolon­kolarista – 17- ja 18-vuotiaat kuolivat",
+      "link": "https://www.is.fi/kotimaa/art-2000012460220.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-06T09:33:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72566546/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-06T05:00:11+00:00",
+      "region": "",
+      "description": "Kooste illan ja yön aikana olleista hälytystehtävistä.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Rekka ja henkilöauto törmäsivät Viitostiellä: Yksi kuoli",
       "link": "https://www.is.fi/kotimaa/art-2000012460054.html",
@@ -8,6 +28,16 @@
       "date": "2026-12-06T02:09:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Rekan ja henkilöauton välinen onnettomuus Siilinjärvellä",
+      "link": "https://poliisi.fi/-/rekan-ja-henkiloauton-valinen-onnettomuus-siilinjarvella",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-06T01:34:00+00:00",
+      "region": "",
+      "description": "Rekan ja henkilöauton välinen onnettomuus Siilinjärvellä",
       "municipality": "",
       "province": ""
     },
@@ -2910,106 +2940,6 @@
       "description": "Henkilöauto törmäsi suojatietä ylittäneeseen mieheen Kempeleessä – poliisi pyytää havaintoja",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Poliisi pyytää havaintoja Helsingissä kadonneesta 20-vuotiaasta miehestä",
-      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-helsingissa-kadonneesta-20-vuotiaasta-miehesta",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-11-06T10:19:00+00:00",
-      "region": "Helsinki",
-      "description": "Kadonnut on noin 170 senttimetriä pitkä ja painaa noin 70 kiloa. Hänellä on siniharmaat silmät, kiharat lyhyet hiukset ja mahdollisesti nappikorvakorut. Miehellä ollut katoamishetkellä yllään musta kauluspaita, tummat housut ja tumma takki. Kadonnut on nähty viimeksi Hakaniemen ja Kaisaniemen alueella sunnuntaina 1.11.2026 aamuyöllä. Poliisi ei epäile, että katoamiseen liittyisi rikosta. Kaikki tiedot ja havainnot kadonneesta pyydetään ilmoittamaan sähköpostiosoitteeseen kadonneet.helsinki@poliisi.fi tai puhelinnumeroon 050 562 5433. Numeroon voi lähettää myös WhatsApp-viestejä. Kadonneen kuva ]]>",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72481877/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-06T10:17:57+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Aluevaltuusto hyväksyi pelastustoimen palvelutasopäätöksen 2.11.",
-      "link": "https://www.sttinfo.fi/tiedote/72479601/aluevaltuusto-hyvaksyi-pelastustoimen-palvelutasopaatoksen-211?lang=fi",
-      "source": "Pirkanmaan pelastuslaitos",
-      "date": "2026-11-06T10:10:40+00:00",
-      "region": "",
-      "description": "Pirkanmaan aluevaltuusto hyväksyi aluehallituksen esityksen mukaisesti pelastustoimen palvelutasopäätöksen vuosille 2027–2030 kokouksessaan 2. marraskuuta. Päätös määrittelee pelastustoimen palvelut tuleviksi vuosiksi ja astuu voimaan 1.1.2027.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Valtava palo aiheutti miljoona­vahingot Tyrnävällä – vaaratiedote annettu",
-      "link": "https://www.is.fi/oulun-seutu/art-2000012392965.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T09:58:00+00:00",
-      "region": "Tyrnävä",
-      "description": "",
-      "municipality": "Tyrnävä",
-      "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Epäily: Nainen puukotti mies­ystäväänsä Savossa",
-      "link": "https://www.is.fi/kotimaa/art-2000012393072.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T07:54:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Iso kolari Kolmostiellä – liikenne poikki",
-      "link": "https://www.is.fi/kotimaa/art-2000012393045.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T07:48:00+00:00",
-      "region": "Kolari",
-      "description": "",
-      "municipality": "Kolari",
-      "province": "Lappi"
-    },
-    {
-      "title": "Naisen epäillään lyöneen miesystäväänsä useita kertoja teräaseella",
-      "link": "https://poliisi.fi/-/naisen-epaillaan-lyoneen-miesystavaansa-useita-kertoja-teraaseella",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-06T07:40:00+00:00",
-      "region": "",
-      "description": "Naisen epäillään lyöneen miesystäväänsä useita kertoja teräaseella",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Usean ajoneuvon kolari katkaissut liikenteen valtatiellä 3 Mustasaaressa",
-      "link": "https://poliisi.fi/-/usean-ajoneuvon-kolari-katkaissut-liikenteen-valtatiella-3-mustasaaressa",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-11-06T07:31:00+00:00",
-      "region": "Kolari",
-      "description": "Usean ajoneuvon kolari katkaissut liikenteen valtatiellä 3 Mustasaaressa",
-      "municipality": "Kolari",
-      "province": "Lappi"
-    },
-    {
-      "title": "Valtava tulipalo Tyrnävällä: ”Näkymä on kuin sota­tantereella”",
-      "link": "https://www.is.fi/oulun-seutu/art-2000012392654.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T05:25:00+00:00",
-      "region": "Tyrnävä",
-      "description": "",
-      "municipality": "Tyrnävä",
-      "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72480581/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-06T04:54:47+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3035,7 +2965,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 829,
+  "newly_fetched": 1429,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3057,9 +2987,9 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
@@ -3069,31 +2999,31 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3111,9 +3041,9 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -3167,14 +3097,14 @@
   "coverage": {
     "police_active": [
       "Helsingin",
-      "Hämeen"
-    ],
-    "police_missing": [
+      "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen",
+      "Lounais-Suomen"
+    ],
+    "police_missing": [
+      "Itä-Uudenmaan",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3209,9 +3139,9 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-06T02:17:49.102955+00:00",
+  "window_start": "2026-11-06T10:38:42.162700+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 15,
+    "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
     "Itä-Suomen poliisilaitos": 23,
@@ -3222,15 +3152,15 @@
     "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 19,
-    "Pohjanmaan poliisilaitos": 6,
+    "Pohjanmaan poliisilaitos": 5,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 4,
-    "Keski-Suomen pelastuslaitos": 69,
+    "Keski-Suomen pelastuslaitos": 68,
     "Helsingin pelastuslaitos": 2,
     "Ilmatieteen laitos": 1,
-    "Pirkanmaan pelastuslaitos": 3,
+    "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 109
+    "Ilta-Sanomat": 106
   }
 }
