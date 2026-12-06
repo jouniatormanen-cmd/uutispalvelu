@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T10:38:42.162700+00:00",
+  "updated": "2026-12-06T18:52:19.313268+00:00",
   "items": [
+    {
+      "title": "Mielenosoitukset ohi – poliisi tehnyt yksittäisiä kiinniottoja",
+      "link": "https://www.is.fi/kotimaa/art-2000012458077.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-06T18:30:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mäntyharjulla poliisi mittasi kovia ylinopeuksia ja Hirvensalmella sekä Varkaudessa liikenteestä tavattiin rattijuoppoja",
+      "link": "https://poliisi.fi/-/mantyharjulla-poliisi-mittasi-kovia-ylinopeuksia-ja-hirvensalmella-seka-varkaudessa-liikenteesta-tavattiin-rattijuoppoja",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-06T13:36:00+00:00",
+      "region": "Mäntyharju",
+      "description": "Mäntyharjulla poliisi mittasi kovia ylinopeuksia ja Hirvensalmella sekä Varkaudessa liikenteestä tavattiin rattijuoppoja",
+      "municipality": "Mäntyharju",
+      "province": "Etelä-Savo"
+    },
     {
       "title": "Poliisilta uutta tietoa Oulun kuolon­kolarista – 17- ja 18-vuotiaat kuolivat",
       "link": "https://www.is.fi/kotimaa/art-2000012460220.html",
@@ -38,6 +58,16 @@
       "date": "2026-12-06T01:34:00+00:00",
       "region": "",
       "description": "Rekan ja henkilöauton välinen onnettomuus Siilinjärvellä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mönkijä ja henkilöauto kolaroivat Haapavedellä. Raahessa, Ylivieskassa ja Kuusamossa rattijuoppoja",
+      "link": "https://poliisi.fi/-/monkija-ja-henkiloauto-kolaroivat-haapavedella.-raahessa-ylivieskassa-ja-kuusamossa-rattijuoppoja",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-06T01:18:00+00:00",
+      "region": "",
+      "description": "Mönkijä ja henkilöauto kolaroivat Haapavedellä. Raahessa, Ylivieskassa ja Kuusamossa rattijuoppoja",
       "municipality": "",
       "province": ""
     },
@@ -82,6 +112,16 @@
       "province": "Pohjois-Pohjanmaa"
     },
     {
+      "title": "Liikenneonnettomuus Oulun Limingantullissa",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-oulun-limingantullissa-1",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-04T19:07:00+00:00",
+      "region": "Oulu",
+      "description": "Liikenneonnettomuus Oulun Limingantullissa",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
       "title": "Rattijuopumusepäily Joensuussa",
       "link": "https://poliisi.fi/-/rattijuopumusepaily-joensuussa",
       "source": "Itä-Suomen poliisilaitos",
@@ -90,6 +130,16 @@
       "description": "Rattijuopumusepäily Joensuussa",
       "municipality": "Joensuu",
       "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Liikenneonnettomuus Oulussa",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-oulussa-6",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-04T13:50:00+00:00",
+      "region": "Oulu",
+      "description": "Liikenneonnettomuus Oulussa",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
     },
     {
       "title": "Poliisi iski laittomien aseiden katukauppaan – epäilty asevalmistaja vangittu ja useita aseita takavarikoitu",
@@ -190,6 +240,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Oulun poliisilaitoksen alueella päihtyneitä kuljettajia ja liikenneonnettomuus",
+      "link": "https://poliisi.fi/-/oulun-poliisilaitoksen-alueella-paihtyneita-kuljettajia-ja-liikenneonnettomuus",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-04T03:08:00+00:00",
+      "region": "Oulu",
+      "description": "Oulun poliisilaitoksen alueella päihtyneitä kuljettajia ja liikenneonnettomuus",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
     },
     {
       "title": "Porissa kadonnut nainen on löytynyt",
@@ -320,6 +380,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Kahden auton kylkikolari Raahessa",
+      "link": "https://poliisi.fi/-/kahden-auton-kylkikolari-raahessa",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-02T15:34:00+00:00",
+      "region": "Raahe",
+      "description": "Kahden auton kylkikolari Raahessa",
+      "municipality": "Raahe",
+      "province": "Pohjois-Pohjanmaa"
     },
     {
       "title": "LVV: Epäkohdat Pirkanmaan pelastuspalvelujen työvuorovahvuuksissa ovat korjaantuneet",
@@ -2880,66 +2950,6 @@
       "description": "Poliisi tutkii Helsingin Meri-Rastilassa perjantai-iltana 6. marraskuuta kerrostalon rappukäytävässä syttynyttä tulipaloa. Asukkaat ilmoittivat hätäkeskukseen kerrostalon rappukäytävässä palavista lastenrattaista. Pelastuslaitos sai palon sammutettua nopeasti, ja palo rajautui rappukäytävään. Tulipalosta ei aiheutunut henkilövahinkoja. Poliisi epäilee, että palo on sytytetty tahallaan. Tapausta tutkitaan rikosnimikkeellä törkeä tuhotyön yritys, mutta nimikkeet voivat muuttua tutkinnan edetessä. Tapahtuneen esitutkinta on alkuvaiheessa, eikä tapauksesta tiedoteta tässä vaiheessa enempää. ]]>",
       "municipality": "Helsinki",
       "province": "Uusimaa"
-    },
-    {
-      "title": "Vihdisssä kadonnut 17-vuotias tyttö on löytynyt",
-      "link": "https://www.is.fi/kotimaa/art-2000012394215.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T18:41:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72483221/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-06T17:09:37+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Yle: 13 ihmistä loukkaantunut linja-auton ja henkilöauton kolarissa",
-      "link": "https://www.is.fi/kotimaa/art-2000012395191.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T15:22:00+00:00",
-      "region": "Kolari",
-      "description": "",
-      "municipality": "Kolari",
-      "province": "Lappi"
-    },
-    {
-      "title": "Itä-Uudenmaan poliisi epäilee thaimaalaisten työntekijöiden joutuneen työperäisen ihmiskaupan uhreiksi",
-      "link": "https://poliisi.fi/-/ita-uudenmaan-poliisi-epailee-thaimaalaisten-tyontekijoiden-joutuneen-tyoperaisen-ihmiskaupan-uhreiksi",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-06T12:21:00+00:00",
-      "region": "",
-      "description": "Itä-Uudenmaan poliisilaitoksella on valmistumassa laaja esitutkinta, jossa yhdentoista thaimaalaisen epäillään joutuneen ihmiskaupan uhreiksi työskennellessään Itä-Suomessa metsänhoitotyössä vuoden 2024 aikana.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Joensuussa epäillystä polttoainevarkaudesta kolme kiinniotettua",
-      "link": "https://poliisi.fi/-/joensuussa-epaillysta-polttoainevarkaudesta-kolme-kiinniotettua",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-06T11:07:00+00:00",
-      "region": "Joensuu",
-      "description": "Joensuussa epäillystä polttoainevarkaudesta kolme kiinniotettua",
-      "municipality": "Joensuu",
-      "province": "Pohjois-Karjala"
-    },
-    {
-      "title": "Henkilöauto törmäsi suojatietä ylittäneeseen mieheen Kempeleessä – poliisi pyytää havaintoja",
-      "link": "https://poliisi.fi/-/henkiloauto-tormasi-suojatieta-ylittaneeseen-mieheen-kempeleessa-poliisi-pyytaa-havaintoja",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-06T10:58:00+00:00",
-      "region": "",
-      "description": "Henkilöauto törmäsi suojatietä ylittäneeseen mieheen Kempeleessä – poliisi pyytää havaintoja",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2965,7 +2975,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1429,
+  "newly_fetched": 1629,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2993,9 +3003,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3029,9 +3039,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3041,15 +3051,15 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Sisä-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Sisä-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3099,16 +3109,16 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
+      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen"
+      "Lounais-Suomen",
+      "Oulun",
+      "Sisä-Suomen"
     ],
     "police_missing": [
-      "Itä-Uudenmaan",
       "Länsi-Uudenmaan",
-      "Oulun",
-      "Pohjanmaan",
-      "Sisä-Suomen"
+      "Pohjanmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3139,28 +3149,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-06T10:38:42.162700+00:00",
+  "window_start": "2026-11-06T18:52:19.313268+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
     "Itä-Suomen poliisilaitos": 23,
-    "Itä-Uudenmaan poliisilaitos": 14,
+    "Itä-Uudenmaan poliisilaitos": 13,
     "Kaakkois-Suomen poliisilaitos": 5,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
     "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 19,
+    "Oulun poliisilaitos": 23,
     "Pohjanmaan poliisilaitos": 5,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 4,
-    "Keski-Suomen pelastuslaitos": 68,
+    "Keski-Suomen pelastuslaitos": 67,
     "Helsingin pelastuslaitos": 2,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 106
+    "Ilta-Sanomat": 105
   }
 }
