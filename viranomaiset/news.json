@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-06T18:52:19.313268+00:00",
+  "updated": "2026-12-07T00:47:34.080415+00:00",
   "items": [
+    {
+      "title": "Kokkolassa kadonnut mies löytyi kuolleena",
+      "link": "https://www.is.fi/kotimaa/art-2000012461133.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-06T22:55:00+00:00",
+      "region": "Kokkola",
+      "description": "",
+      "municipality": "Kokkola",
+      "province": "Keski-Pohjanmaa"
+    },
+    {
+      "title": "Raju kolari Kolmostiellä Parkanossa",
+      "link": "https://www.is.fi/kotimaa/art-2000012461476.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-06T22:06:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Mielenosoitukset ohi – poliisi tehnyt yksittäisiä kiinniottoja",
       "link": "https://www.is.fi/kotimaa/art-2000012458077.html",
@@ -2930,26 +2950,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Varusmiesten telakuorma-auto onnettomuudessa – yksi sairaalaan",
-      "link": "https://www.is.fi/kotimaa/art-2000012395608.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-06T19:47:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi tutkii tulipaloa Meri-Rastilassa",
-      "link": "https://poliisi.fi/-/poliisi-tutkii-tulipaloa-meri-rastilassa",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-11-06T19:19:00+00:00",
-      "region": "Helsinki",
-      "description": "Poliisi tutkii Helsingin Meri-Rastilassa perjantai-iltana 6. marraskuuta kerrostalon rappukäytävässä syttynyttä tulipaloa. Asukkaat ilmoittivat hätäkeskukseen kerrostalon rappukäytävässä palavista lastenrattaista. Pelastuslaitos sai palon sammutettua nopeasti, ja palo rajautui rappukäytävään. Tulipalosta ei aiheutunut henkilövahinkoja. Poliisi epäilee, että palo on sytytetty tahallaan. Tapausta tutkitaan rikosnimikkeellä törkeä tuhotyön yritys, mutta nimikkeet voivat muuttua tutkinnan edetessä. Tapahtuneen esitutkinta on alkuvaiheessa, eikä tapauksesta tiedoteta tässä vaiheessa enempää. ]]>",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
     }
   ],
   "sources": [
@@ -3051,15 +3051,15 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Sisä-Suomen poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
+    },
+    {
+      "source": "Sisä-Suomen poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3113,12 +3113,12 @@
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
-      "Oulun",
-      "Sisä-Suomen"
+      "Oulun"
     ],
     "police_missing": [
       "Länsi-Uudenmaan",
-      "Pohjanmaan"
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3149,9 +3149,9 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-06T18:52:19.313268+00:00",
+  "window_start": "2026-11-07T00:47:34.080415+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 14,
+    "Helsingin poliisilaitos": 13,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
     "Itä-Suomen poliisilaitos": 23,
@@ -3171,6 +3171,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 105
+    "Ilta-Sanomat": 106
   }
 }
