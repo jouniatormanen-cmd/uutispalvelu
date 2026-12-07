@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-07T09:12:00.464733+00:00",
+  "updated": "2026-12-07T22:48:58.272677+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72570617/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-07T17:16:13+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 7.12.2026 kello 07.00-19.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Väkivaltaan liittyvät kotihälytykset lisääntyivät Kaakkois-Suomessa",
+      "link": "https://poliisi.fi/-/vakivaltaan-liittyvat-kotihalytykset-lisaantyivat-kaakkois-suomessa",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-07T13:08:00+00:00",
+      "region": "",
+      "description": "Kaakkois-Suomen poliisille kirjattiin viikolla 49 yhteensä 1 345 tehtävää. Tehtävien kokonaismäärä pysyi lähes edellisviikon tasolla, mutta väkivaltaan liittyvissä kotihälytyksissä oli vuoden ennätyslukema. Rikosnimikkeiden kokonaismäärä väheni ja perheväkivaltaluokiteltujen rikosilmoitusten määrä kasvoi.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Viisi suppeaa rikostutkintaa itsenäisyyspäivän tapahtumista",
+      "link": "https://poliisi.fi/-/viisi-suppeaa-rikostutkintaa-itsenaisyyspaivan-tapahtumista",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-07T10:20:00+00:00",
+      "region": "Helsinki",
+      "description": "Poliisi otti itsenäisyyspäivänä Helsingissä kiinni seitsemän henkilöä. Kolme kiinniotetuista oli alaikäisiä, mutta yli 15-vuotiaita. Heidän osaltaan tehtiin lastensuojeluilmoitus ja otettiin yhteys huoltajiin, kahdelle heistä annettiin sakko pyroteknisistä tuotteista. Viiden tapauksen käsittely jatkuu suppeassa esitutkinnassa. Neljässä tapauksessa rikosnimike on räjähdesäännösten rikkominen pyroteknisten tuotteiden takia. Yhden rikostutkinnan nimikkeenä on varomaton käsittely. Varomattomasta käsittelystä epäilty oli 15-vuotias poika, jolle annettiin tilanteessa sakot, ja pyrotekniset välineet otettiin poliisin haltuun. Kaikki rikoksesta epäillyt ovat tällä hetkellä vapaana. ]]>",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Yksi kuoli rajussa kolarissa Parkanossa",
+      "link": "https://www.is.fi/tampereen-seutu/art-2000012462474.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-07T09:54:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Onnettomuus vei kahden nuoren hengen perjantai-iltana – koskettava viesti työkavereilta",
+      "link": "https://www.is.fi/kotimaa/art-2000012461844.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-07T09:42:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Mies katosi keväällä Helsingissä – nyt poliisi epäilee henkirikosta",
       "link": "https://www.is.fi/kotimaa/art-2000012461739.html",
@@ -2900,56 +2950,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Norjassa uhkaavat tulvat, Ruotsissa lumi­pyry – sama matalapaine saapuu Suomeen",
-      "link": "https://www.is.fi/kotimaa/art-2000012396424.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-07T20:31:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72483951/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-07T17:05:09+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Vantaalla kadonnut mies",
-      "link": "https://poliisi.fi/-/vantaalla-kadonnut-mies",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-07T14:24:00+00:00",
-      "region": "Vantaa",
-      "description": "Viimeinen havainto miehestä on Mikkolassa lauantaina aamupäivällä.",
-      "municipality": "Vantaa",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Päihtynyt nainen kaahasi poliisia pakoon 200 km/h – törmäsi lopulta kaiteeseen",
-      "link": "https://www.is.fi/kotimaa/art-2000012396159.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-07T14:04:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Mäntsälässä kadonnut kaksi tyttöä",
-      "link": "https://poliisi.fi/-/mantsalassa-kadonnut-kaksi-tyttoa",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-07T13:24:00+00:00",
-      "region": "Mäntsälä",
-      "description": "Tytöt on nähty viimeksi perjantai-iltapäivänä Mäntsälän keskustassa.",
-      "municipality": "Mäntsälä",
-      "province": "Uusimaa"
     }
   ],
   "sources": [
@@ -2975,7 +2975,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1229,
+  "newly_fetched": 1230,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3033,7 +3033,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3088,7 +3088,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 375,
+      "fetched": 376,
       "feeds_checked": 1
     },
     {
@@ -3149,14 +3149,14 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-07T09:12:00.464733+00:00",
+  "window_start": "2026-11-07T22:48:58.272677+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 13,
+    "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
     "Itä-Suomen poliisilaitos": 23,
-    "Itä-Uudenmaan poliisilaitos": 13,
-    "Kaakkois-Suomen poliisilaitos": 5,
+    "Itä-Uudenmaan poliisilaitos": 11,
+    "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
     "Lounais-Suomen poliisilaitos": 23,
