@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T22:48:58.272677+00:00",
+  "updated": "2026-12-08T07:57:15.201576+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72571015/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-08T06:05:55+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 7.12.2026 kello 19.00-8.12.2026 kello 07.00)",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos mediatiedote",
       "link": "https://www.sttinfo.fi/tiedote/72570617/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
@@ -18,6 +28,16 @@
       "date": "2026-12-07T13:08:00+00:00",
       "region": "",
       "description": "Kaakkois-Suomen poliisille kirjattiin viikolla 49 yhteensä 1 345 tehtävää. Tehtävien kokonaismäärä pysyi lähes edellisviikon tasolla, mutta väkivaltaan liittyvissä kotihälytyksissä oli vuoden ennätyslukema. Rikosnimikkeiden kokonaismäärä väheni ja perheväkivaltaluokiteltujen rikosilmoitusten määrä kasvoi.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi selvittää hautausmaiden varastomurtoja",
+      "link": "https://poliisi.fi/-/poliisi-selvittaa-hautausmaiden-varastomurtoja",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-07T12:06:00+00:00",
+      "region": "",
+      "description": "Poliisi selvittää hautausmaiden varastomurtoja",
       "municipality": "",
       "province": ""
     },
@@ -50,6 +70,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Törkeitä rattijuopumuksia Porissa",
+      "link": "https://poliisi.fi/-/torkeita-rattijuopumuksia-porissa-5",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-07T07:19:00+00:00",
+      "region": "Pori",
+      "description": "Törkeitä rattijuopumuksia Porissa",
+      "municipality": "Pori",
+      "province": "Satakunta"
     },
     {
       "title": "Mies katosi keväällä Helsingissä – nyt poliisi epäilee henkirikosta",
@@ -2920,36 +2950,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Tulipalo Helsingissä: Asunnosta löytyi vainaja",
-      "link": "https://www.is.fi/kotimaa/art-2000012396716.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-08T05:12:00+00:00",
-      "region": "Helsinki",
-      "description": "",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72484211/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-08T05:02:06+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kaksi pientä lasta ja lemmikkikoira löydettiin kuolleina kotoaan – heidät murhanneella äidillä, 44, on nyt uusi nimi ja elämä",
-      "link": "https://www.is.fi/kotimaa/art-2000012351965.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-08T04:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2975,7 +2975,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1230,
+  "newly_fetched": 1228,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3003,9 +3003,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3015,25 +3015,25 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lounais-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
+      "source": "Lapin poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Lounais-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
+    },
+    {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3088,13 +3088,13 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 376,
+      "fetched": 373,
       "feeds_checked": 1
     },
     {
       "source": "Traficom – kyberturvallisuus",
       "status": "toimii",
-      "fetched": 69,
+      "fetched": 70,
       "feeds_checked": 1
     },
     {
@@ -3109,12 +3109,12 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
+      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lapin"
+      "Lounais-Suomen"
     ],
     "police_missing": [
-      "Itä-Uudenmaan",
-      "Lounais-Suomen",
+      "Lapin",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3149,7 +3149,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-07T22:48:58.272677+00:00",
+  "window_start": "2026-11-08T07:57:15.201576+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3159,7 +3159,7 @@
     "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 23,
+    "Lounais-Suomen poliisilaitos": 25,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 23,
     "Pohjanmaan poliisilaitos": 5,
@@ -3171,6 +3171,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 106
+    "Ilta-Sanomat": 104
   }
 }

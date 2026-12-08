@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T22:48:58.272677+00:00",
+  "updated": "2026-12-08T07:57:15.201576+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72571015/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-08T06:05:55+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 7.12.2026 kello 19.00-8.12.2026 kello 07.00)",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos mediatiedote",
       "link": "https://www.sttinfo.fi/tiedote/72570617/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
@@ -18,6 +28,16 @@
       "date": "2026-12-07T13:08:00+00:00",
       "region": "",
       "description": "Kaakkois-Suomen poliisille kirjattiin viikolla 49 yhteensä 1 345 tehtävää. Tehtävien kokonaismäärä pysyi lähes edellisviikon tasolla, mutta väkivaltaan liittyvissä kotihälytyksissä oli vuoden ennätyslukema. Rikosnimikkeiden kokonaismäärä väheni ja perheväkivaltaluokiteltujen rikosilmoitusten määrä kasvoi.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi selvittää hautausmaiden varastomurtoja",
+      "link": "https://poliisi.fi/-/poliisi-selvittaa-hautausmaiden-varastomurtoja",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-07T12:06:00+00:00",
+      "region": "",
+      "description": "Poliisi selvittää hautausmaiden varastomurtoja",
       "municipality": "",
       "province": ""
     },
@@ -50,6 +70,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Törkeitä rattijuopumuksia Porissa",
+      "link": "https://poliisi.fi/-/torkeita-rattijuopumuksia-porissa-5",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-07T07:19:00+00:00",
+      "region": "Pori",
+      "description": "Törkeitä rattijuopumuksia Porissa",
+      "municipality": "Pori",
+      "province": "Satakunta"
     },
     {
       "title": "Mies katosi keväällä Helsingissä – nyt poliisi epäilee henkirikosta",
