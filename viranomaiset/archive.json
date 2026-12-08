@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-08T07:57:15.201576+00:00",
+  "updated": "2026-12-08T19:58:09.281423+00:00",
   "items": [
+    {
+      "title": "Helsingin paloittelu­murhaaja, 59, on istunut vankilassa jo yli 16 vuotta – pian hän kulkee vapaalla jalalla",
+      "link": "https://www.is.fi/kotimaa/art-2000012463287.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-08T18:30:00+00:00",
+      "region": "Helsinki",
+      "description": "",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72574648/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-08T17:26:10+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Nokka­kolari Porvoossa: Mopo­auton kuljettaja loukkaantui",
+      "link": "https://www.is.fi/kotimaa/art-2000012466198.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-08T14:37:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi tavoitti pikkujoululiikenteessä 33 rattijuopumuksesta epäiltyä",
+      "link": "https://poliisi.fi/-/poliisi-tavoitti-pikkujoululiikenteessa-33-rattijuopumuksesta-epailtya",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-08T13:36:00+00:00",
+      "region": "",
+      "description": "Kaakkois-Suomen poliisi valvoi tehostetusti pikkujoululiikennettä 27. - 29.11. ja 4. - 6.12.2026. Valvonnassa kiinnitettiin erityistä huomiota kuljettajien ajokuntoon.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72571015/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -102,6 +142,16 @@
       "province": "Uusimaa"
     },
     {
+      "title": "Päihtynyt kuljettaja Raahessa ja ulosajo Kajaanissa",
+      "link": "https://poliisi.fi/-/paihtynyt-kuljettaja-raahessa-ja-ulosajo-kajaanissa",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-07T04:10:00+00:00",
+      "region": "",
+      "description": "Päihtynyt kuljettaja Raahessa ja ulosajo Kajaanissa",
+      "municipality": "",
+      "province": ""
+    },
+    {
       "title": "Raju nokkakolari Kolmostiellä Parkanossa",
       "link": "https://www.is.fi/kotimaa/art-2000012461624.html",
       "source": "Ilta-Sanomat",
@@ -140,6 +190,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Kadonnut mies Kokkolan Marinkaisissa",
+      "link": "https://poliisi.fi/-/kadonnut-mies-kokkolan-marinkaisissa",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-06T18:25:00+00:00",
+      "region": "Kokkola",
+      "description": "Kadonnut mies Kokkolan Marinkaisissa",
+      "municipality": "Kokkola",
+      "province": "Keski-Pohjanmaa"
     },
     {
       "title": "Mäntyharjulla poliisi mittasi kovia ylinopeuksia ja Hirvensalmella sekä Varkaudessa liikenteestä tavattiin rattijuoppoja",
