@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-09T04:32:01.664260+00:00",
+  "updated": "2026-12-09T18:24:21.723956+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72578690/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-09T17:42:16+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Lumisateita maan etelä- ja länsiosaan – ajokeli muuttuu huonoksi",
+      "link": "https://www.ilmatieteenlaitos.fi/tiedote/3lTMN0YL23mfIPDQgEoEjv",
+      "source": "Ilmatieteen laitos",
+      "date": "2026-12-09T11:44:35+00:00",
+      "region": "",
+      "description": "Ilmatieteen laitoksen 9. joulukuuta tekemän ennusteen mukaan korkeapaineen selänne pitää sään suuressa osassa maata poutaisena vielä keskiviikkona. Skandinaviassa vaikuttaa kuitenkin laaja matalapaineen alue, ja yksi sen osakeskuksista syvenee Etelä-Ruotsissa ja liikkuu kohti Pohjois-Itämerta. Matalapaineeseen liittyvä sadealue leviää yön aikana lännestä Suomen länsiosaan. \"Torstaina sateet tulevat pääosin lumena, mutta etenkin aamulla voi sataa paikoin jäätävää tihkua. Rannikolla sade voi tulla myös räntänä tai vetenä\", sanoo Ilmatieteen laitoksen päivystävä meteorologi Ville Siiskonen . Torstain lumisadekertymä on yleisesti 1–10 senttimetriä. Eniten lunta on odotettavissa Varsinais-Suomeen, missä lumikertymä voi olla paikoin yli 10 senttiä. Ensilumi sataa etelärannikolle perjantaina Perjantaina lumisadealue siirtyy maan eteläosan ylle: jo aamuun mennessä lunta on satanut etelärannikoll",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi tutkii Kuopion Saaristokaupungissa tapahtunutta ryöstöä",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-kuopion-saaristokaupungissa-tapahtunutta-ryostoa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-09T10:05:00+00:00",
+      "region": "Kuopio",
+      "description": "Poliisi tutkii Kuopion Saaristokaupungissa tapahtunutta ryöstöä",
+      "municipality": "Kuopio",
+      "province": "Pohjois-Savo"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72576038/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-09T08:30:41+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisin viikossa päihtyneitä, häiriökeikkoja ja itsetuhoisia henkilöitä",
+      "link": "https://poliisi.fi/-/poliisin-viikossa-paihtyneita-hairiokeikkoja-ja-itsetuhoisia-henkiloita",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-09T07:10:00+00:00",
+      "region": "",
+      "description": "Päihtyneet, häiriökeikat ja itsetuhoiset henkilöt työllistivät Itä-Uudenmaan poliisi partioita viime viikolla. Tehtävissä näkyi myös erilaiset väkivaltaan liittyvät tehtävät sekä hirvieläinkolarit.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72575070/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-09T05:08:07+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Tulipalo Keravan Prismalla – ”Sähköistä kipinöintiä ja kauheaa pauketta”",
       "link": "https://www.is.fi/kotimaa/art-2000012466811.html",
