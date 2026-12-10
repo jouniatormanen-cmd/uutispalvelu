@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-09T18:24:21.723956+00:00",
+  "updated": "2026-12-10T07:45:18.790934+00:00",
   "items": [
+    {
+      "title": "Vakava onnettomuus Salossa – raskas ajoneuvo ulos tieltä",
+      "link": "https://www.is.fi/kotimaa/art-2000012469806.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-10T07:34:00+00:00",
+      "region": "Salo",
+      "description": "",
+      "municipality": "Salo",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Vakava liikenneonnettomuus Kemiöntiellä Salossa",
+      "link": "https://poliisi.fi/-/vakava-liikenneonnettomuus-kemiontiella-salossa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-10T07:17:00+00:00",
+      "region": "Salo",
+      "description": "Vakava liikenneonnettomuus Kemiöntiellä Salossa",
+      "municipality": "Salo",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72578955/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-10T05:01:02+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi kuoli tulipalossa Pieksämäellä",
+      "link": "https://www.is.fi/kotimaa/art-2000012469481.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-09T23:04:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72578690/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2840,36 +2880,6 @@
       "description": "Poliisi jatkaa epäillyn henkirikoksen tutkintaa Turussa",
       "municipality": "Turku",
       "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "Postinjakaja­naisen, 24, murhassa paljastui uusi yksityiskohta – jäljet johtivat lähi­taloon Vantaalla",
-      "link": "https://www.is.fi/kotimaa/art-2000012398920.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-10T05:05:00+00:00",
-      "region": "Vantaa",
-      "description": "",
-      "municipality": "Vantaa",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72488369/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-10T04:54:29+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Liikenneonnettomuus Alavieskassa",
-      "link": "https://poliisi.fi/-/liikenneonnettomuus-alavieskassa",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-10T02:53:00+00:00",
-      "region": "Alavieska",
-      "description": "Liikenneonnettomuus Alavieskassa",
-      "municipality": "Alavieska",
-      "province": "Pohjois-Pohjanmaa"
     }
   ],
   "sources": [
@@ -2953,7 +2963,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3069,7 +3079,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-09T18:24:21.723956+00:00",
+  "window_start": "2026-11-10T07:45:18.790934+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 14,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3079,9 +3089,9 @@
     "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 5,
-    "Lounais-Suomen poliisilaitos": 24,
+    "Lounais-Suomen poliisilaitos": 25,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 24,
+    "Oulun poliisilaitos": 23,
     "Pohjanmaan poliisilaitos": 6,
     "Poliisihallitus": 0,
     "Sisä-Suomen poliisilaitos": 4,
@@ -3091,6 +3101,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 98
+    "Ilta-Sanomat": 99
   }
 }
