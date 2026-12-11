@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-11T00:50:06.353626+00:00",
+  "updated": "2026-12-11T15:55:41.308776+00:00",
   "items": [
+    {
+      "title": "Silta hajonnut Raumalla – junaliikenne poikki",
+      "link": "https://www.is.fi/kotimaa/art-2000012474538.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-11T15:19:00+00:00",
+      "region": "Rauma",
+      "description": "",
+      "municipality": "Rauma",
+      "province": "Satakunta"
+    },
+    {
+      "title": "Uutta tietoa Oulun kuolon­kolarista",
+      "link": "https://www.is.fi/oulun-seutu/art-2000012473736.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-11T13:16:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Helsingin poliisilaitoksen entistä poliisimiestä epäillään rikoksesta",
+      "link": "https://poliisi.fi/-/helsingin-poliisilaitoksen-entista-poliisimiesta-epaillaan-rikoksesta",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-11T12:36:00+00:00",
+      "region": "Helsinki",
+      "description": "Valtakunnansyyttäjän toimiston poliisirikosyksikkö on aloittanut asiasta esitutkinnan. Helsingin poliisilaitos irtisanoi kyseisen poliisimiehen 2.4.2026. Asian esitutkintaa johtaa Valtakunnansyyttäjän toimisto, joka vastaa myös asian viestinnästä. Helsingin poliisilaitos ei anna asiasta lisätietoja. ]]>",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Iäkäs mies kuoli tulipalossa Iisalmessa",
+      "link": "https://www.is.fi/kotimaa/art-2000012473656.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-11T11:55:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi henkilö menehtyi omakotitalon tulipalossa Iisalmessa",
+      "link": "https://poliisi.fi/-/yksi-henkilo-menehtyi-omakotitalon-tulipalossa-iisalmessa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-11T11:46:00+00:00",
+      "region": "",
+      "description": "Yksi henkilö menehtyi omakotitalon tulipalossa Iisalmessa",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Tiedotustilaisuus medialle liittyen Kalasataman 23.5.2026 tulipaloon",
+      "link": "https://www.sttinfo.fi/tiedote/72584391/tiedotustilaisuus-medialle-liittyen-kalasataman-2352026-tulipaloon?lang=fi",
+      "source": "Helsingin pelastuslaitos",
+      "date": "2026-12-11T11:45:10+00:00",
+      "region": "Helsinki",
+      "description": "Helsingin pelastuslaitos on saanut päätökseen 23.5.2026 Kalasatamassa tapahtuneen kerrostalopalon palontutkinnan. Järjestämme asiasta medialle tarkoitetun tiedotustilaisuuden 15. joulukuuta.",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Kuolonkolari Rovaniemellä – kyydissä turisteja",
+      "link": "https://www.is.fi/kotimaa/art-2000012473103.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-11T10:11:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Pakettiauto törmäsi rekkaan – yksi kuoli",
+      "link": "https://www.is.fi/kotimaa/art-2000012473071.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-11T09:47:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Kuolemaan johtanut liikenneonnettomuus Rovaniemellä",
+      "link": "https://poliisi.fi/-/kuolemaan-johtanut-liikenneonnettomuus-rovaniemella",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-11T09:44:00+00:00",
+      "region": "",
+      "description": "Kuolemaan johtanut liikenneonnettomuus Rovaniemellä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi epäilee törkeää liikenneturvallisuuden vaarantamista kuolemaan johtaneessa törmäyksessä Kangasniemellä",
+      "link": "https://poliisi.fi/-/poliisi-epailee-torkeaa-liikenneturvallisuuden-vaarantamista-kuolemaan-johtaneessa-tormayksessa-kangasniemella",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-11T09:22:00+00:00",
+      "region": "",
+      "description": "Poliisi epäilee törkeää liikenneturvallisuuden vaarantamista kuolemaan johtaneessa törmäyksessä Kangasniemellä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Traficomin Kyberturvallisuuskeskus varoittaa Suomessa tietomurtoihin käytetystä palvelinhaavoittuvuudesta",
+      "link": "https://www.traficom.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-varoittaa-suomessa-tietomurtoihin-kaytetysta-palvelinhaavoittuvuudesta?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "source": "Traficom – kyberturvallisuus",
+      "date": "2026-12-11T06:08:54+00:00",
+      "region": "",
+      "description": "Microsoftin .NET Frameworkin kriittistä haavoittuvuutta käytetään tietomurtoihin Suomessa. Traficom kehottaa päivittämään ja tarkastamaan palvelimet heti.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72582720/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-11T05:24:29+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Yle: Poliisilta uutta tietoa Edenin, 21, kuolon­kolarista",
       "link": "https://www.is.fi/kotimaa/art-2000012471941.html",
@@ -52,12 +172,32 @@
       "province": "Keski-Suomi"
     },
     {
+      "title": "Epäiletkö joutuneesi verkkopetoksen kohteeksi? Uusi lomake helpottaa rikosilmoituksen tekemistä",
+      "link": "https://poliisi.fi/-/epailetko-joutuneesi-verkkopetoksen-kohteeksi-uusi-lomake-helpottaa-rikosilmoituksen-tekemista",
+      "source": "Poliisihallitus",
+      "date": "2026-12-10T12:58:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
       "title": "Uutta tietoa Pieksämäellä tulipalossa kuolleesta",
       "link": "https://www.is.fi/kotimaa/art-2000012470820.html",
       "source": "Ilta-Sanomat",
       "date": "2026-12-10T11:38:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mies menehtyi tulipalossa Pieksämäellä",
+      "link": "https://poliisi.fi/-/mies-menehtyi-tulipalossa-pieksamaella",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-10T11:29:00+00:00",
+      "region": "",
+      "description": "Mies menehtyi tulipalossa Pieksämäellä",
       "municipality": "",
       "province": ""
     },
@@ -2780,76 +2920,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Helsingistä kadonnut 15-vuotias poika löytyi",
-      "link": "https://www.is.fi/kotimaa/art-2000012401841.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T15:26:00+00:00",
-      "region": "Helsinki",
-      "description": "",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Koiranulkoiluttaja törmäsi outoon näkyyn keskellä lenkkipolkua",
-      "link": "https://www.is.fi/kotimaa/art-2000012405536.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T15:17:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Helsingistä kateissa ollut 15-vuotias poika on löytynyt",
-      "link": "https://poliisi.fi/-/helsingista-kateissa-ollut-15-vuotias-poika-on-loytynyt",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-11-11T15:15:00+00:00",
-      "region": "Helsinki",
-      "description": "Poliisi kiittää havainnoistaan ilmoittaneita. ]]>",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Vakava onnettomuus Mikkelissä – yksi kuollut, poliisiauto mukana kolarissa",
-      "link": "https://www.is.fi/kotimaa/art-2000012404987.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T13:01:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Useita vahingontekoja Porvoossa – epäilty vangittu",
-      "link": "https://poliisi.fi/-/useita-vahingontekoja-porvoossa-epailty-vangittu",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-11T12:57:00+00:00",
-      "region": "Porvoo",
-      "description": "Itä-Uudenmaan poliisissa on ollut tutkittavana useita Porvoossa tapahtuneita vahingontekoja, joihin epäilty mies on vangittu. Mies vangittiin todennäköisin syin Itä-Uudenmaan käräjäoikeudessa lauantaina 7.11 epäiltynä noin 50:een vahingontekoon.",
-      "municipality": "Porvoo",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Näin kävi Europolin etsimälle Vantaan epäillylle murhaajalle",
-      "link": "https://www.is.fi/kotimaa/art-2000012404057.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T10:20:00+00:00",
-      "region": "Vantaa",
-      "description": "",
-      "municipality": "Vantaa",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Laajan törkeän ampuma-aserikoskokonaisuuden esitutkinta loppusuoralla",
-      "link": "https://poliisi.fi/-/laajan-torkean-ampuma-aserikoskokonaisuuden-esitutkinta-loppusuoralla",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-11T08:06:00+00:00",
-      "region": "",
-      "description": "Itä-Uudenmaan poliisissa on tutkittavana laaja ampuma-aseisiin liittyvä rikoskokonaisuus, jonka esitutkinta alkaa olemaan loppusuoralla.",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2875,7 +2945,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 826,
+  "newly_fetched": 1527,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2897,21 +2967,21 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
@@ -2921,9 +2991,9 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -2939,21 +3009,21 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -2994,7 +3064,7 @@
     {
       "source": "Traficom – kyberturvallisuus",
       "status": "toimii",
-      "fetched": 70,
+      "fetched": 71,
       "feeds_checked": 1
     },
     {
@@ -3007,17 +3077,17 @@
   "coverage": {
     "police_active": [
       "Helsingin",
-      "Hämeen"
-    ],
-    "police_missing": [
+      "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
+      "Oulun",
+      "Pohjanmaan"
+    ],
+    "police_missing": [
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
-      "Oulun",
-      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3049,28 +3119,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-11T00:50:06.353626+00:00",
+  "window_start": "2026-11-11T15:55:41.308776+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 13,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
-    "Itä-Suomen poliisilaitos": 21,
-    "Itä-Uudenmaan poliisilaitos": 10,
+    "Itä-Suomen poliisilaitos": 24,
+    "Itä-Uudenmaan poliisilaitos": 8,
     "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
-    "Lapin poliisilaitos": 5,
+    "Lapin poliisilaitos": 6,
     "Lounais-Suomen poliisilaitos": 24,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 20,
     "Pohjanmaan poliisilaitos": 6,
-    "Poliisihallitus": 0,
+    "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 4,
-    "Keski-Suomen pelastuslaitos": 68,
-    "Helsingin pelastuslaitos": 3,
+    "Keski-Suomen pelastuslaitos": 69,
+    "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
-    "Traficom – kyberturvallisuus": 1,
-    "Ilta-Sanomat": 99
+    "Traficom – kyberturvallisuus": 2,
+    "Ilta-Sanomat": 100
   }
 }
