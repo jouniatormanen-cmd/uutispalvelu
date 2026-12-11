@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-10T07:45:18.790934+00:00",
+  "updated": "2026-12-11T00:50:06.353626+00:00",
   "items": [
+    {
+      "title": "Yle: Poliisilta uutta tietoa Edenin, 21, kuolon­kolarista",
+      "link": "https://www.is.fi/kotimaa/art-2000012471941.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-10T18:31:00+00:00",
+      "region": "Kolari",
+      "description": "",
+      "municipality": "Kolari",
+      "province": "Lappi"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72582320/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-10T17:57:08+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72582311/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-10T16:54:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisioperaatio keskustakirjasto Oodissa",
+      "link": "https://poliisi.fi/-/poliisioperaatio-keskustakirjasto-oodissa",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-10T16:33:00+00:00",
+      "region": "",
+      "description": "Kello 19.18: Poliisin tietojen mukaan Oodin henkilökunta sai soiton, jossa kerrottiin kirjastossa olevan pommi. Poliisi tarkasti kirjaston sekä lähialueen ja ilmoitus osoittautui perättömäksi. Tilanteesta ei aiheutunut vaaraa kenellekään. Poliisi pääsi uhkauksen tekijän jäljille ja otti kiinni täysi-ikäisen miehen rautatieasemalta. Poliisi epäilee miestä perättömästä vaarailmoituksesta. Kello 18.33: Useita poliisin partioita on paikalla ja tarkastaa aluetta. Tehtävästä ei aiheudu välitöntä vaaraa ihmisille. Tätä uutista ei enää päivitetä. ]]>",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Suuri poliisioperaatio Jämsässä",
+      "link": "https://www.is.fi/kotimaa/art-2000012471756.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-10T16:09:00+00:00",
+      "region": "Jämsä",
+      "description": "",
+      "municipality": "Jämsä",
+      "province": "Keski-Suomi"
+    },
+    {
+      "title": "Uutta tietoa Pieksämäellä tulipalossa kuolleesta",
+      "link": "https://www.is.fi/kotimaa/art-2000012470820.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-10T11:38:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Vakava onnettomuus Salossa – raskas ajoneuvo ulos tieltä",
       "link": "https://www.is.fi/kotimaa/art-2000012469806.html",
