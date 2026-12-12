@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-12T07:56:48.674537+00:00",
+  "updated": "2026-12-12T23:36:18.857985+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72586088/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-12T17:14:23+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Näin pitkään lumesta saa nauttia – sitten uhkaa tulva",
+      "link": "https://www.is.fi/kotimaa/art-2000012475523.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-12T16:37:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yle: Suomi rakentaa itärajalle ”tappo­vyöhykettä” Venäjän hyökkäyksen varalle",
+      "link": "https://www.is.fi/kotimaa/art-2000012475390.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-12T14:44:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Kahden henkilöauton välinen kolari Varkaudessa",
+      "link": "https://poliisi.fi/-/kahden-henkiloauton-valinen-kolari-varkaudessa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-12T11:46:00+00:00",
+      "region": "Kolari",
+      "description": "Kahden henkilöauton välinen kolari Varkaudessa",
+      "municipality": "Kolari",
+      "province": "Lappi"
+    },
+    {
+      "title": "Tulipalo suosikkiravintolassa Oulussa",
+      "link": "https://www.is.fi/oulun-seutu/art-2000012475265.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-12T11:15:00+00:00",
+      "region": "Oulu",
+      "description": "",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Poliisi tutkii ampumista rappukäytävässä Joensuun Kauppakadulla",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-ampumista-rappukaytavassa-joensuun-kauppakadulla",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-12T09:50:00+00:00",
+      "region": "Joensuu",
+      "description": "Poliisi tutkii ampumista rappukäytävässä Joensuun Kauppakadulla",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72585686/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -228,6 +288,16 @@
       "date": "2026-12-10T11:38:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Lounais-Suomen talvikelissä ulosajoja ja peltikolareita",
+      "link": "https://poliisi.fi/-/lounais-suomen-talvikelissa-ulosajoja-ja-peltikolareita",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-10T11:30:00+00:00",
+      "region": "",
+      "description": "Lounais-Suomen talvikelissä ulosajoja ja peltikolareita",
       "municipality": "",
       "province": ""
     },
