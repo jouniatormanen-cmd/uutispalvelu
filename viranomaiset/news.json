@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-11T15:55:41.308776+00:00",
+  "updated": "2026-12-12T07:56:48.674537+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72585686/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-12T05:01:14+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72585620/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-11T22:56:52+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72585258/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-11T17:16:31+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Silta hajonnut Raumalla – junaliikenne poikki",
       "link": "https://www.is.fi/kotimaa/art-2000012474538.html",
@@ -60,6 +90,16 @@
       "description": "Helsingin pelastuslaitos on saanut päätökseen 23.5.2026 Kalasatamassa tapahtuneen kerrostalopalon palontutkinnan. Järjestämme asiasta medialle tarkoitetun tiedotustilaisuuden 15. joulukuuta.",
       "municipality": "Helsinki",
       "province": "Uusimaa"
+    },
+    {
+      "title": "Poliisi on saanut päätökseen esitutkinnan Oriveden kultakaivoksen ympäristörikosepäilyssä",
+      "link": "https://poliisi.fi/-/poliisi-on-saanut-paatokseen-esitutkinnan-oriveden-kultakaivoksen-ymparistorikosepailyssa",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-11T10:19:00+00:00",
+      "region": "",
+      "description": "Poliisi on saanut päätökseen esitutkinnan Oriveden kultakaivoksen ympäristörikosepäilyssä",
+      "municipality": "",
+      "province": ""
     },
     {
       "title": "Kuolonkolari Rovaniemellä – kyydissä turisteja",
@@ -2850,76 +2890,6 @@
       "description": "Poliisi pyytää havaintoja Oulussa varastetusta oranssista avolava-autosta",
       "municipality": "Oulu",
       "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Törkeitä rattijuoppoja Porissa ja Ulvilassa",
-      "link": "https://poliisi.fi/-/torkeita-rattijuoppoja-porissa-ja-ulvilassa",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-12T07:23:00+00:00",
-      "region": "",
-      "description": "Törkeitä rattijuoppoja Porissa ja Ulvilassa",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72496026/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-12T05:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kaksi kolaria Pirkanmaalla – useita jatkohoitoon",
-      "link": "https://www.is.fi/tampereen-seutu/art-2000012406088.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-12T03:43:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Vantaalta kadonnut nainen on löytynyt",
-      "link": "https://www.is.fi/kotimaa/art-2000012405831.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T18:21:00+00:00",
-      "region": "Vantaa",
-      "description": "",
-      "municipality": "Vantaa",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Kadonnut nainen Vantaalla",
-      "link": "https://poliisi.fi/-/kadonnut-nainen-vantaalla",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-11T17:28:00+00:00",
-      "region": "Vantaa",
-      "description": "Kadonnut 81-vuotias nainen on nähty viimeksi keskiviikkona 11. marraskuuta aamupäivällä Vantaalla Palokujalla.",
-      "municipality": "Vantaa",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72495650/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-11T17:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Juomavesi saastunut Huittisissa – vaaratiedote annettu",
-      "link": "https://www.is.fi/kotimaa/art-2000012405694.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-11T16:09:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2945,7 +2915,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1527,
+  "newly_fetched": 1126,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2979,9 +2949,9 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keskusrikospoliisi",
@@ -2991,9 +2961,9 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3009,27 +2979,27 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Pohjanmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Sisä-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Pohjanmaan poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Poliisihallitus",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Sisä-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3058,7 +3028,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 371,
+      "fetched": 370,
       "feeds_checked": 1
     },
     {
@@ -3080,15 +3050,15 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
-      "Lapin",
-      "Oulun",
-      "Pohjanmaan"
+      "Sisä-Suomen"
     ],
     "police_missing": [
+      "Kaakkois-Suomen",
+      "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
-      "Sisä-Suomen"
+      "Oulun",
+      "Pohjanmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3119,28 +3089,28 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-11T15:55:41.308776+00:00",
+  "window_start": "2026-11-12T07:56:48.674537+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 13,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 2,
     "Itä-Suomen poliisilaitos": 24,
-    "Itä-Uudenmaan poliisilaitos": 8,
+    "Itä-Uudenmaan poliisilaitos": 7,
     "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 0,
     "Lapin poliisilaitos": 6,
-    "Lounais-Suomen poliisilaitos": 24,
+    "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 20,
     "Pohjanmaan poliisilaitos": 6,
     "Poliisihallitus": 1,
-    "Sisä-Suomen poliisilaitos": 4,
-    "Keski-Suomen pelastuslaitos": 69,
+    "Sisä-Suomen poliisilaitos": 5,
+    "Keski-Suomen pelastuslaitos": 70,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 2,
-    "Ilta-Sanomat": 100
+    "Ilta-Sanomat": 97
   }
 }
