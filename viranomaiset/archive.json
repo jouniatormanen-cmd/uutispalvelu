@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-12T23:36:18.857985+00:00",
+  "updated": "2026-12-13T10:16:43.532312+00:00",
   "items": [
+    {
+      "title": "14-vuotias puukotti keski-ikäistä miestä Imatralla",
+      "link": "https://www.is.fi/kotimaa/art-2000012476124.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-13T09:20:00+00:00",
+      "region": "Imatra",
+      "description": "",
+      "municipality": "Imatra",
+      "province": "Etelä-Karjala"
+    },
+    {
+      "title": "Puukotus Imatralla",
+      "link": "https://poliisi.fi/-/puukotus-imatralla",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-13T09:13:00+00:00",
+      "region": "Imatra",
+      "description": "Alaikäisen epäillään puukottaneen keski-ikäistä miestä Imatralla",
+      "municipality": "Imatra",
+      "province": "Etelä-Karjala"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72586088/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -28,6 +48,16 @@
       "date": "2026-12-12T14:44:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Lapissa pahoinpitelyitä ja rattijuopumuksia",
+      "link": "https://poliisi.fi/-/lapissa-pahoinpitelyita-ja-rattijuopumuksia",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-12T11:57:00+00:00",
+      "region": "",
+      "description": "Lapissa pahoinpitelyitä ja rattijuopumuksia",
       "municipality": "",
       "province": ""
     },
