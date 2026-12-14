@@ -1,6 +1,166 @@
 {
-  "updated": "2026-12-14T02:04:06.033550+00:00",
+  "updated": "2026-12-14T17:16:33.450708+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72591514/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-14T16:42:45+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Liukastumis­vammat kasvoivat räjähdysmäisesti – ylilääkäriltä hyvin konkreettinen vinkki",
+      "link": "https://www.is.fi/kotimaa/art-2000012477207.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T15:42:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Liikenneonnettomuus Orivedellä - tie auki",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-orivedella-tie-auki",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-14T15:18:00+00:00",
+      "region": "",
+      "description": "Liikenneonnettomuus Orivedellä - tie auki",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi takavarikoi lähes 20 kiloa kannabista Seinäjoella – laajan rikoskokonaisuuden esitutkinta on valmistunut",
+      "link": "https://poliisi.fi/-/poliisi-takavarikoi-lahes-20-kiloa-kannabista-seinajoella-laajan-rikoskokonaisuuden-esitutkinta-on-valmistunut",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-14T14:10:00+00:00",
+      "region": "",
+      "description": "Poliisi takavarikoi lähes 20 kiloa kannabista Seinäjoella – laajan rikoskokonaisuuden esitutkinta on valmistunut",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Nainen kuoli liikenne­onnettomuudessa Nurmeksessa",
+      "link": "https://www.is.fi/kotimaa/art-2000012478910.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T13:50:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Liikenneonnettomuus Tampereentiellä Orivedellä",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-tampereentiella-orivedella",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-14T13:49:00+00:00",
+      "region": "",
+      "description": "Liikenneonnettomuus Tampereentiellä Orivedellä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Nainen menehtyi ulosajossa Nurmeksessa",
+      "link": "https://poliisi.fi/-/nainen-menehtyi-ulosajossa-nurmeksessa",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-14T13:29:00+00:00",
+      "region": "",
+      "description": "Nainen menehtyi ulosajossa Nurmeksessa",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Yksi kuoli vakavassa liikenne­onnettomuudessa Salossa",
+      "link": "https://www.is.fi/turun-seutu/art-2000012478043.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T12:45:00+00:00",
+      "region": "Salo",
+      "description": "",
+      "municipality": "Salo",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Joensuun ampumisesta epäilty on 17-vuotias – osoitti poliisia aseella",
+      "link": "https://www.is.fi/kotimaa/art-2000012478571.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T12:28:00+00:00",
+      "region": "Joensuu",
+      "description": "",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Poliisi on jatkanut Joensuun ampumisen tutkintaa ja pyytää yleisöltä havaintoja",
+      "link": "https://poliisi.fi/-/poliisi-on-jatkanut-joensuun-ampumisen-tutkintaa-ja-pyytaa-yleisolta-havaintoja",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-14T12:07:00+00:00",
+      "region": "Joensuu",
+      "description": "Poliisi on jatkanut Joensuun ampumisen tutkintaa ja pyytää yleisöltä havaintoja",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Vakava liikenneonnettomuus Perniöntiellä Salossa",
+      "link": "https://poliisi.fi/-/vakava-liikenneonnettomuus-perniontiella-salossa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-14T10:24:00+00:00",
+      "region": "Salo",
+      "description": "Vakava liikenneonnettomuus Perniöntiellä Salossa",
+      "municipality": "Salo",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Mies kuoli kolarissa Hämeenlinnassa",
+      "link": "https://www.is.fi/kotimaa/art-2000012477584.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T08:40:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Mönkijä­onnettomuus koululla Kuopiossa – kaksi 13-vuotiasta loukkaantui vakavasti",
+      "link": "https://www.is.fi/kotimaa/art-2000012477552.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-14T08:37:00+00:00",
+      "region": "Kuopio",
+      "description": "",
+      "municipality": "Kuopio",
+      "province": "Pohjois-Savo"
+    },
+    {
+      "title": "Mies menehtyi usean ajoneuvon kolarissa valtatie 10:llä Hämeenlinnassa",
+      "link": "https://poliisi.fi/-/mies-menehtyi-usean-ajoneuvon-kolarissa-valtatie-10-lla-hameenlinnassa",
+      "source": "Hämeen poliisilaitos",
+      "date": "2026-12-14T08:34:00+00:00",
+      "region": "",
+      "description": "Mies menehtyi usean ajoneuvon kolarissa valtatie 10:llä Hämeenlinnassa",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Kuopiossa Jynkänlahden koululla liikenneonnettomuus",
+      "link": "https://poliisi.fi/-/kuopiossa-jynkanlahden-koululla-liikenneonnettomuus",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-14T08:28:00+00:00",
+      "region": "Kuopio",
+      "description": "Kuopiossa Jynkänlahden koululla liikenneonnettomuus",
+      "municipality": "Kuopio",
+      "province": "Pohjois-Savo"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72587088/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-14T05:05:27+00:00",
+      "region": "",
+      "description": "Kooste Keski-Suomen pelastuslaitoksen hälytystehtävistä kuluneen 12 tunnin aikana.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Epäily: Nainen yritti puukottaa miestä ravintolassa Helsingissä",
       "link": "https://www.is.fi/kotimaa/art-2000012476325.html",
