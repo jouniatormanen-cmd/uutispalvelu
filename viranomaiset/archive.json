@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-16T06:42:25.959457+00:00",
+  "updated": "2026-12-16T17:36:06.216873+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72600327/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-16T16:57:22+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Rujo ajokeli riivaa Suomea – pelti rytisee, kuuden auton ketjukolari Oulussa",
+      "link": "https://www.is.fi/kotimaa/art-2000012484653.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-16T16:10:00+00:00",
+      "region": "Oulu",
+      "description": "",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Poliisi pyytää havaintoja omaisuusrikoksia tekevän seurueen auton liikkeistä",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-omaisuusrikoksia-tekevan-seurueen-auton-liikkeista",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-16T15:07:00+00:00",
+      "region": "",
+      "description": "Poliisi pyytää havaintoja omaisuusrikoksia tekevän seurueen auton liikkeistä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Torniossa törkeä varkaus 14.12.2026",
+      "link": "https://poliisi.fi/-/torniossa-torkea-varkaus-14.12.2026",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-16T14:19:00+00:00",
+      "region": "",
+      "description": "Torniossa törkeä varkaus 14.12.2026",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja kahdesta epäillystä törkeästä vahingonteosta Mustasaaressa ja Vaasassa",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-kahdesta-epaillysta-torkeasta-vahingonteosta-mustasaaressa-ja-vaasassa",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-16T13:45:00+00:00",
+      "region": "Vaasa",
+      "description": "Poliisi pyytää havaintoja kahdesta epäillystä törkeästä vahingonteosta Mustasaaressa ja Vaasassa",
+      "municipality": "Vaasa",
+      "province": "Pohjanmaa"
+    },
+    {
+      "title": "Oulun polkupyöräpuukottaja, 25, kiinni – epäillään viidestä murhan yrityksestä",
+      "link": "https://www.is.fi/oulun-seutu/art-2000012483977.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-16T13:03:00+00:00",
+      "region": "Oulu",
+      "description": "",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Yksi henkilö otettu kiinni epäiltynä Oulun polkupyöräpuukotuksista",
+      "link": "https://poliisi.fi/-/yksi-henkilo-otettu-kiinni-epailtyna-oulun-polkupyorapuukotuksista",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-16T12:00:00+00:00",
+      "region": "Oulu",
+      "description": "Yksi henkilö otettu kiinni epäiltynä Oulun polkupyöräpuukotuksista",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Sää lauhtuu rajusti – näillä alueilla varoitetaan tulvista",
+      "link": "https://www.is.fi/kotimaa/art-2000012482582.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-16T11:22:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Turun tehostetussa poliisioperaatiossa tavoitettiin etsintäkuulutettuja",
+      "link": "https://poliisi.fi/-/turun-tehostetussa-poliisioperaatiossa-tavoitettiin-etsintakuulutettuja",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-16T11:02:00+00:00",
+      "region": "Turku",
+      "description": "Turun tehostetussa poliisioperaatiossa tavoitettiin etsintäkuulutettuja",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Seinäjoella kadonnut mies on löytynyt",
+      "link": "https://www.is.fi/kotimaa/art-2000012481844.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-16T08:03:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Seinäjoella kadonnut mies on löytynyt",
+      "link": "https://poliisi.fi/-/seinajoella-kadonnut-mies-on-loytynyt",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-16T07:58:00+00:00",
+      "region": "",
+      "description": "Seinäjoella kadonnut mies on löytynyt",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Liikenteessä rytissyt keskiviikko­aamuna – Fintraffic varautuu uuteen onnettomuus­sumaan",
       "link": "https://www.is.fi/kotimaa/art-2000012482286.html",
@@ -108,6 +218,16 @@
       "date": "2026-12-15T10:25:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja kadonneesta miehestä Taivalkoskella",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-kadonneesta-miehesta-taivalkoskella",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-15T10:16:00+00:00",
+      "region": "",
+      "description": "Poliisi pyytää havaintoja kadonneesta miehestä Taivalkoskella",
       "municipality": "",
       "province": ""
     },

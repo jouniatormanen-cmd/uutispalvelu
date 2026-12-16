@@ -1,21 +1,28 @@
 {
-  "updated": "2026-12-16T06:42:05.686991+00:00",
+  "updated": "2026-12-16T17:36:00.121624+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, to 0.00 - 9.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/03-05-57Z/2.49.0.1.246.0.0.2026.30164757.109321335776671389751865142169886439826.xml",
-      "description": "Liikennesää: Ajokeli muuttuu huonoksi yöllä ja aamulla lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-17T07:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.00 - 20.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/03-05-57Z/2.49.0.1.246.0.0.2026.30164757.232326722183787320684269639861549757693.xml",
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeren itäosa, to 5.00 - 20.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-16/15-57-43Z/2.49.0.1.246.0.0.2026.30211063.232326722183787320684269639861549757693.xml",
       "description": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
       "starts": null,
       "expires": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, to 0.00 - 8.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-16/15-57-43Z/2.49.0.1.246.0.0.2026.30211063.109321335776671389751865142169886439826.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi yöllä ja aamulla lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
+      "starts": null,
+      "expires": "2026-12-17T06:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Kanta-Häme ja Päijät-Häme, to 14.00 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-16/15-57-43Z/2.49.0.1.246.0.0.2026.30211063.33122267333848896494569481452471711671.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi iltapäivällä lumi- tai räntäsateen vuoksi.",
+      "starts": null,
+      "expires": "2026-12-17T15:00:00+00:00"
     }
   ]
 }
