@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-15T13:23:12.180361+00:00",
+  "updated": "2026-12-16T06:42:25.959457+00:00",
   "items": [
+    {
+      "title": "Liikenteessä rytissyt keskiviikko­aamuna – Fintraffic varautuu uuteen onnettomuus­sumaan",
+      "link": "https://www.is.fi/kotimaa/art-2000012482286.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-16T05:52:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72596955/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-16T05:30:22+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtäväkoonti 15.12 kello 19.00 - 16.12.2026 kello 07.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Petra törmäsi hätkähdyttävään näkyyn keskellä Helsinkiä – ”Aika ihmetys”",
+      "link": "https://www.is.fi/kotimaa/art-2000012482197.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-15T20:01:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Kolme nuorta ja kuski loukkaantuneet traktori­mönkijän ja auton törmäyksessä Lapualla",
+      "link": "https://www.is.fi/kotimaa/art-2000012482228.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-15T18:00:00+00:00",
+      "region": "Lapua",
+      "description": "",
+      "municipality": "Lapua",
+      "province": "Etelä-Pohjanmaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72596411/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-15T17:42:50+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävälistaa 15.12 kello 7.00-19.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Neljän auton onnettomuus Kolmostiellä – neljä loukkaantunut",
+      "link": "https://www.is.fi/kotimaa/art-2000012481941.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-15T15:44:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja Seinäjoella kadonneesta miehestä",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-seinajoella-kadonneesta-miehesta",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-15T14:10:00+00:00",
+      "region": "",
+      "description": "Poliisi pyytää havaintoja Seinäjoella kadonneesta miehestä",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Jouluna tavataan läheisiä – huomaatko, jos ajokyky on muuttunut?",
       "link": "https://poliisi.fi/-/jouluna-tavataan-laheisia-huomaatko-jos-ajokyky-on-muuttunut-",
@@ -2960,46 +3030,6 @@
       "description": "",
       "municipality": "Kerava",
       "province": "Uusimaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72504242/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-16T05:20:10+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72503879/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-15T17:00:09+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Auto törmäsi jalan­kulkijoihin suojatiellä Tampereella",
-      "link": "https://www.is.fi/tampereen-seutu/art-2000012413853.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-15T14:27:00+00:00",
-      "region": "Tampere",
-      "description": "",
-      "municipality": "Tampere",
-      "province": "Pirkanmaa"
-    },
-    {
-      "title": "Autoilija törmäsi kahteen henkilöön suojatiellä Tampereella",
-      "link": "https://poliisi.fi/-/autoilija-tormasi-kahteen-henkiloon-suojatiella-tampereella",
-      "source": "Sisä-Suomen poliisilaitos",
-      "date": "2026-11-15T14:20:00+00:00",
-      "region": "Tampere",
-      "description": "Autoilija törmäsi kahteen henkilöön suojatiellä Tampereella",
-      "municipality": "Tampere",
-      "province": "Pirkanmaa"
     }
   ],
   "sources": [
@@ -3025,7 +3055,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1227,
+  "newly_fetched": 785,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3065,9 +3095,9 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3083,7 +3113,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3095,9 +3125,9 @@
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
@@ -3137,15 +3167,15 @@
     },
     {
       "source": "Traficom – tieliikenne",
-      "status": "toimii",
-      "fetched": 371,
-      "feeds_checked": 1
+      "status": "virhe: <urlopen error [Errno 101] Network is unreachable>",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Traficom – kyberturvallisuus",
-      "status": "toimii",
-      "fetched": 71,
-      "feeds_checked": 1
+      "status": "virhe: <urlopen error [Errno 101] Network is unreachable>",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Ilta-Sanomat",
@@ -3160,14 +3190,14 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Kaakkois-Suomen"
+      "Kaakkois-Suomen",
+      "Pohjanmaan"
     ],
     "police_missing": [
       "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3199,7 +3229,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-15T13:23:12.180361+00:00",
+  "window_start": "2026-11-16T06:42:25.959457+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 12,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3212,15 +3242,15 @@
     "Lounais-Suomen poliisilaitos": 24,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 17,
-    "Pohjanmaan poliisilaitos": 7,
+    "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 1,
-    "Sisä-Suomen poliisilaitos": 6,
+    "Sisä-Suomen poliisilaitos": 5,
     "Keski-Suomen pelastuslaitos": 66,
     "Helsingin pelastuslaitos": 5,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 2,
-    "Ilta-Sanomat": 103
+    "Ilta-Sanomat": 106
   }
 }

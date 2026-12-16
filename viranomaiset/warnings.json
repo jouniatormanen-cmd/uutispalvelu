@@ -1,70 +1,21 @@
 {
-  "updated": "2026-12-15T13:23:05.003026+00:00",
+  "updated": "2026-12-16T06:42:05.686991+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen liikennesää: Paikoin maan pohjois- ja itäosa, ti 17.00 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.70391866906378425270951254653207948410.xml",
-      "description": "Liikennesää: Ajokeli on huono aluksi lumisateen ja sään lauhtumisen vuoksi.",
+      "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, to 0.00 - 9.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-16/03-05-57Z/2.49.0.1.246.0.0.2026.30164757.109321335776671389751865142169886439826.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi yöllä ja aamulla lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
       "starts": null,
-      "expires": "2026-12-15T22:00:00+00:00"
+      "expires": "2026-12-17T07:00:00+00:00"
     },
     {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 8.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.232326722183787320684269639861549757693.xml",
-      "description": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 80 % torstaiaamusta torstain ja perjantain väliseen yöhön.",
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.00 - 20.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-16/03-05-57Z/2.49.0.1.246.0.0.2026.30164757.232326722183787320684269639861549757693.xml",
+      "description": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
       "starts": null,
-      "expires": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, to 8.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.160821476612706876034371472646276128683.xml",
-      "description": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 80 % torstaiaamusta torstain ja perjantain väliseen yöhön.",
-      "starts": null,
-      "expires": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 14.57 - 20.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.260196011560453112269889665696485227415.xml",
-      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.",
-      "starts": null,
-      "expires": "2026-12-15T18:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 17.00 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.72656721925639267912259705672164903877.xml",
-      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.",
-      "starts": null,
-      "expires": "2026-12-15T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, to 0.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.109321335776671389751865142169886439826.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "title": "Oranssi aallokkovaroitus: Pohjois-Itämeri, to 11.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.100338598243569884825366474576355038316.xml",
-      "description": "Aallokkovaroitus: Torstaipäivästä torstain ja perjantain väliseen yöhön kovan aallokon todennäköisyys on 30 %. Merkitsevä aallonkorkeus voi ylittää 4 metriä.",
-      "starts": null,
-      "expires": "2026-12-17T22:00:00+00:00"
-    },
-    {
-      "title": "Oranssi liikennesää: Paikoin maan länsiosa, ti 14.57 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.231355242480341643033109464474335307051.xml",
-      "description": "Liikennesää: Ajokeli on erittäin huono aluksi lumisateen, pöllyävän lumen ja sään lauhtumisen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-15T22:00:00+00:00"
-    },
-    {
-      "title": "Oranssi liikennesää: Paikoin maan eteläosa, ti 17.00 - ke 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-15/12-57-13Z/2.49.0.1.246.0.0.2026.30113833.197661154806235007119612229473985616883.xml",
-      "description": "Liikennesää: Ajokeli on erittäin huono aluksi lumipyryn ja sään lauhtumisen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-15T22:00:00+00:00"
+      "expires": "2026-12-17T18:00:00+00:00"
     }
   ]
 }
