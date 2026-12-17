@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-17T03:31:05.129828+00:00",
+  "updated": "2026-12-17T10:31:16.019871+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen liikennesää: Paikoin maan eteläosa, to 9.00 - 17.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.33122267333848896494569481452471711671.xml",
-      "description": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
+      "title": "Keltainen jalankulkusää: Maan etelä- ja paikoin keskiosa, to 12.05 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/10-05-31Z/2.49.0.1.246.0.0.2026.30276331.104942614305283211526535786128962808606.xml",
+      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
       "starts": null,
       "expires": "2026-12-17T15:00:00+00:00"
     },
     {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.08 - 17.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.232326722183787320684269639861549757693.xml",
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahti, to 12.05 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/10-05-31Z/2.49.0.1.246.0.0.2026.30276331.232326722183787320684269639861549757693.xml",
       "description": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
       "starts": null,
       "expires": "2026-12-17T15:00:00+00:00"
     },
     {
-      "title": "Keltainen jalankulkusää: Maan etelä- ja paikoin keskiosa, to 5.08 - 17.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.104942614305283211526535786128962808606.xml",
-      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+      "title": "Keltainen liikennesää: Paikoin maan itäosa, su 0.00 - ma 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/10-05-31Z/2.49.0.1.246.0.0.2026.30276331.180931137206387199018538480900141138919.xml",
+      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön lumisateen vuoksi.",
       "starts": null,
-      "expires": "2026-12-17T15:00:00+00:00"
+      "expires": "2026-12-20T22:00:00+00:00"
     }
   ]
 }

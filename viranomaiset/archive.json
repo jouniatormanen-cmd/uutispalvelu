@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-17T03:31:10.075293+00:00",
+  "updated": "2026-12-17T10:31:23.121577+00:00",
   "items": [
+    {
+      "title": "Bussi törmäsi kävelijään Turussa",
+      "link": "https://www.is.fi/turun-seutu/art-2000012485142.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-17T06:53:00+00:00",
+      "region": "Turku",
+      "description": "",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
+    },
+    {
+      "title": "Verttä vihmoo ja tiet ovat liukkaita – tulva­varoitus kolmelle alueelle",
+      "link": "https://www.is.fi/kotimaa/art-2000012485083.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-17T06:38:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72600866/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-17T05:03:34+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Liikenneonnettomuus Tyrnävällä",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-tyrnavalla-1",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-17T03:00:00+00:00",
+      "region": "Tyrnävä",
+      "description": "Liikenneonnettomuus Tyrnävällä",
+      "municipality": "Tyrnävä",
+      "province": "Pohjois-Pohjanmaa"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72600773/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
