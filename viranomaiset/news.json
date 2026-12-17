@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-17T16:55:26.773535+00:00",
+  "updated": "2026-12-17T20:51:46.880374+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72604870/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-17T17:23:39+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72604821/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-17T17:01:34+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi otti nopeasti kiinni törkeän ryöstön yrityksestä epäillyn miehen Vaasassa",
+      "link": "https://poliisi.fi/-/poliisi-otti-nopeasti-kiinni-torkean-ryoston-yrityksesta-epaillyn-miehen-vaasassa",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-17T14:25:00+00:00",
+      "region": "Vaasa",
+      "description": "Poliisi otti nopeasti kiinni törkeän ryöstön yrityksestä epäillyn miehen Vaasassa",
+      "municipality": "Vaasa",
+      "province": "Pohjanmaa"
+    },
     {
       "title": "Oulun epäilty polkupyöräpuukottaja, 25, vangittiin – näin hän reagoi oikeudessa",
       "link": "https://www.is.fi/oulun-seutu/art-2000012483991.html",
@@ -2960,16 +2990,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Ex-naisystävänsä murhannut ja törkeästi raiskannut Ahti Kvist, 30, oikeudessa – peitti kasvonsa kuolemasta kertovalla lehdellä",
-      "link": "https://www.is.fi/kotimaa/art-2000012416649.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-17T19:01:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2995,7 +3015,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1028,
+  "newly_fetched": 1328,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3023,15 +3043,15 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3041,9 +3061,9 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3053,7 +3073,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3065,9 +3085,9 @@
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
@@ -3077,9 +3097,9 @@
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3128,17 +3148,17 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Lapin",
-      "Oulun"
+      "Itä-Uudenmaan",
+      "Kaakkois-Suomen",
+      "Oulun",
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "police_missing": [
       "Itä-Suomen",
-      "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
+      "Lapin",
       "Lounais-Suomen",
-      "Länsi-Uudenmaan",
-      "Pohjanmaan",
-      "Sisä-Suomen"
+      "Länsi-Uudenmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3169,7 +3189,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-17T16:55:26.773535+00:00",
+  "window_start": "2026-11-17T20:51:46.880374+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 11,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3182,15 +3202,15 @@
     "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 19,
-    "Pohjanmaan poliisilaitos": 8,
+    "Pohjanmaan poliisilaitos": 9,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 4,
-    "Keski-Suomen pelastuslaitos": 65,
+    "Keski-Suomen pelastuslaitos": 67,
     "Helsingin pelastuslaitos": 5,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 2,
-    "Ilta-Sanomat": 106
+    "Ilta-Sanomat": 105
   }
 }

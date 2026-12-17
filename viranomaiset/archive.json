@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-17T16:55:26.773535+00:00",
+  "updated": "2026-12-17T20:51:46.880374+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72604870/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-17T17:23:39+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72604821/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-17T17:01:34+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi otti nopeasti kiinni törkeän ryöstön yrityksestä epäillyn miehen Vaasassa",
+      "link": "https://poliisi.fi/-/poliisi-otti-nopeasti-kiinni-torkean-ryoston-yrityksesta-epaillyn-miehen-vaasassa",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-17T14:25:00+00:00",
+      "region": "Vaasa",
+      "description": "Poliisi otti nopeasti kiinni törkeän ryöstön yrityksestä epäillyn miehen Vaasassa",
+      "municipality": "Vaasa",
+      "province": "Pohjanmaa"
+    },
     {
       "title": "Oulun epäilty polkupyöräpuukottaja, 25, vangittiin – näin hän reagoi oikeudessa",
       "link": "https://www.is.fi/oulun-seutu/art-2000012483991.html",
