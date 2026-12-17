@@ -1,35 +1,28 @@
 {
-  "updated": "2026-12-16T23:33:40.639361+00:00",
+  "updated": "2026-12-17T03:31:05.129828+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen jalankulkusää: Maan etelä- ja paikoin keskiosa, to 0.04 - 20.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/22-04-21Z/2.49.0.1.246.0.0.2026.30233061.104942614305283211526535786128962808606.xml",
-      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
-      "starts": null,
-      "expires": "2026-12-17T18:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Paikoin maan eteläosa, to 14.00 - 17.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/22-04-21Z/2.49.0.1.246.0.0.2026.30233061.33122267333848896494569481452471711671.xml",
-      "description": "Liikennesää: Ajokeli muuttuu huonoksi iltapäivällä lumi- tai räntäsateen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.00 - 17.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/22-04-21Z/2.49.0.1.246.0.0.2026.30233061.232326722183787320684269639861549757693.xml",
-      "description": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
-      "starts": null,
-      "expires": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Pohjois-Karjala sekä paikoin maan pohjoisosa, to 0.04 - 3.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-16/22-04-21Z/2.49.0.1.246.0.0.2026.30233061.277901531169786427262826183275177906484.xml",
+      "title": "Keltainen liikennesää: Paikoin maan eteläosa, to 9.00 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.33122267333848896494569481452471711671.xml",
       "description": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
       "starts": null,
-      "expires": "2026-12-17T01:00:00+00:00"
+      "expires": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.08 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.232326722183787320684269639861549757693.xml",
+      "description": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
+      "starts": null,
+      "expires": "2026-12-17T15:00:00+00:00"
+    },
+    {
+      "title": "Keltainen jalankulkusää: Maan etelä- ja paikoin keskiosa, to 5.08 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-17/03-09-00Z/2.49.0.1.246.0.0.2026.30251340.104942614305283211526535786128962808606.xml",
+      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+      "starts": null,
+      "expires": "2026-12-17T15:00:00+00:00"
     }
   ]
 }
