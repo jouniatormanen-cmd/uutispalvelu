@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-18T04:15:28.640432+00:00",
+  "updated": "2026-12-18T10:41:20.707779+00:00",
   "items": [
+    {
+      "title": "Vakava onnettomuus Hattulassa",
+      "link": "https://poliisi.fi/-/vakava-onnettomuus-hattulassa",
+      "source": "Hämeen poliisilaitos",
+      "date": "2026-12-18T09:59:00+00:00",
+      "region": "Hattula",
+      "description": "Vakava onnettomuus Hattulassa",
+      "municipality": "Hattula",
+      "province": "Kanta-Häme"
+    },
+    {
+      "title": "Poliisi huolissaan alle 15-vuotiaiden pahoinpitelyrikoksista ja kostonkierteestä",
+      "link": "https://poliisi.fi/-/poliisi-huolissaan-alle-15-vuotiaiden-pahoinpitelyrikoksista-ja-kostonkierteesta",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-18T08:16:00+00:00",
+      "region": "Helsinki",
+      "description": "Poliisin havaintojen mukaan toistuvana piirteenä on, että yksittäinen nuori joutuu joukon hakkaamaksi usein mitättömien tai jopa täysin tekaistujen syiden vuoksi. Tekoihin liittyy nuorten parissa myös herkästi kostonkierre. Ilmiö liittyy laajempaan kehitykseen, josta Helsingin poliisi tiedotti 27.11.2026. Tiedotteessa mainittiin alle 15-vuotiaiden lisääntyneet pahoinpitelyrikokset. Joukkoväkivalta ja keksityt syyt Poliisille on noussut esiin tilanteita, joissa nuori houkutellaan paikalle jonkin syyn vuoksi ja väkivaltaan osallistuu useampi henkilö samanaikaisesti. Tilanteiden taustalla ei aina välttämättä ole aiemmin koettua vääryyttä, vaan sosiaalisessa mediassa lietsottuja väitteitä ja huhuja sekä välillä myös keksittyjä syitä, joilla tekoa oikeutetaan. Kostonkierre syventää ongelmaa Poliisin näkökulmasta erityisen huolestuttavaa on yksittäisten pahoinpitelyiden muuttuminen kostonkiert",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Juna ja täysperävaunurekka törmäsivät Porissa",
+      "link": "https://www.is.fi/kotimaa/art-2000012488064.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-18T07:22:00+00:00",
+      "region": "Pori",
+      "description": "",
+      "municipality": "Pori",
+      "province": "Satakunta"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72604870/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
