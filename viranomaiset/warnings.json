@@ -1,28 +1,35 @@
 {
-  "updated": "2026-12-18T10:41:15.325084+00:00",
+  "updated": "2026-12-18T16:29:48.815470+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen tuulivaroitus merelle: Perämeri, pe 15.00 - la 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-18/10-03-17Z/2.49.0.1.246.0.0.2026.30362597.171302290766583382688951294367951482909.xml",
+      "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, la 6.00 - 12.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-18/15-45-19Z/2.49.0.1.246.0.0.2026.30383119.277444833642158219754678573268366358927.xml",
+      "description": "Kovan tuulen varoitus: Etelän ja kaakon välistä tuulta aamulla ja aamupäivällä 14 m/s.",
+      "starts": null,
+      "expires": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "title": "Keltainen tuulivaroitus merelle: Perämeren pohjoisosa, pe 17.45 - la 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-18/15-45-19Z/2.49.0.1.246.0.0.2026.30383119.171302290766583382688951294367951482909.xml",
       "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 14 m/s.",
       "starts": null,
       "expires": "2026-12-18T22:00:00+00:00"
     },
     {
-      "title": "Keltainen tuulivaroitus merelle: Paikoin Pohjanlahti, la 7.00 - 16.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-18/10-03-17Z/2.49.0.1.246.0.0.2026.30362597.277444833642158219754678573268366358927.xml",
-      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aamusta alkaen 14 m/s.",
-      "starts": null,
-      "expires": "2026-12-19T14:00:00+00:00"
-    },
-    {
       "title": "Keltainen liikennesää: Paikoin maan itäosa, su 0.00 - 20.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-18/10-03-17Z/2.49.0.1.246.0.0.2026.30362597.164048670487820647047475356957436860614.xml",
+      "link": "https://alerts.fmi.fi/cap/2026/12-18/15-45-19Z/2.49.0.1.246.0.0.2026.30383119.164048670487820647047475356957436860614.xml",
       "description": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % lauantain ja sunnuntain välisestä yöstä sunnuntai-iltaan lumi- tai räntäsateen vuoksi.",
       "starts": null,
       "expires": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa, la 11.00 - 17.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-18/15-45-19Z/2.49.0.1.246.0.0.2026.30383119.179446465581785683384977387253518179679.xml",
+      "description": "Kovan tuulen varoitus: Kaakkoistuulta iltapäivällä 14 m/s.",
+      "starts": null,
+      "expires": "2026-12-19T15:00:00+00:00"
     }
   ]
 }
