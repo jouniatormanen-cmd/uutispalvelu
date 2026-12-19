@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:54:27.627009+00:00",
+  "updated": "2026-12-19T14:47:51.554381+00:00",
   "items": [
     {
       "title": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
@@ -62,6 +62,16 @@
       "province": "Keski-Suomi"
     },
     {
+      "title": "Poliisin etsintätehtävä Porissa on ohi",
+      "link": "https://poliisi.fi/-/poliisin-etsintatehtava-porissa-on-ohi",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-18T12:50:00+00:00",
+      "region": "Pori",
+      "description": "Poliisin etsintätehtävä Porissa on ohi",
+      "municipality": "Pori",
+      "province": "Satakunta"
+    },
+    {
       "title": "Autoilija törmäsi tyttöön suoja­tiellä Turussa – poliisi kaipaa vihjeitä",
       "link": "https://www.is.fi/turun-seutu/art-2000012489339.html",
       "source": "Ilta-Sanomat",
@@ -80,6 +90,16 @@
       "description": "",
       "municipality": "Oulu",
       "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Poliisi pyytää silminnäkijähavaintoja suojatieonnettomuudesta Turussa",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-silminnakijahavaintoja-suojatieonnettomuudesta-turussa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-18T11:13:00+00:00",
+      "region": "Turku",
+      "description": "Poliisi pyytää silminnäkijähavaintoja suojatieonnettomuudesta Turussa",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
     },
     {
       "title": "Keskusrikospoliisin esitutkinta Helsingin kaupungin tietosuojarikosasiassa on valmistunut",
@@ -2940,46 +2960,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Poliisi on tavoittanut yleisöilmoituksen perusteella etsimänsä törkeän ryöstön epäillyn",
-      "link": "https://poliisi.fi/-/poliisi-on-tavoittanut-yleisoilmoituksen-perusteella-etsimansa-torkean-ryoston-epaillyn",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-19T14:18:00+00:00",
-      "region": "",
-      "description": "Poliisi on tavoittanut yleisöilmoituksen perusteella etsimänsä törkeän ryöstön epäillyn",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi pyytää havaintoja kahdesta liikenneonnettomuudesta Kannuksessa ja Seinäjoella",
-      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-kahdesta-liikenneonnettomuudesta-kannuksessa-ja-seinajoella",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-11-19T14:15:00+00:00",
-      "region": "",
-      "description": "Poliisi pyytää havaintoja kahdesta liikenneonnettomuudesta Kannuksessa ja Seinäjoella",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi kaipaa havaintoja Oulussa tapahtuneesta törkeästä ryöstöstä",
-      "link": "https://poliisi.fi/-/poliisi-kaipaa-havaintoja-oulussa-tapahtuneesta-torkeasta-ryostosta",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-19T12:53:00+00:00",
-      "region": "Oulu",
-      "description": "Poliisi kaipaa havaintoja Oulussa tapahtuneesta törkeästä ryöstöstä",
-      "municipality": "Oulu",
-      "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Poliisi on edennyt Mikkelin huumerikoskokonaisuuden tutkinnassa – tapaus siirtyy syyteharkintaan",
-      "link": "https://poliisi.fi/-/poliisi-on-edennyt-mikkelin-huumerikoskokonaisuuden-tutkinnassa-tapaus-siirtyy-syyteharkintaan",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-11-19T09:28:00+00:00",
-      "region": "Mikkeli",
-      "description": "Poliisi on edennyt Mikkelin huumerikoskokonaisuuden tutkinnassa – tapaus siirtyy syyteharkintaan",
-      "municipality": "Mikkeli",
-      "province": "Etelä-Savo"
     }
   ],
   "sources": [
@@ -3005,7 +2985,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1629,
+  "newly_fetched": 1129,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3039,9 +3019,9 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3051,45 +3031,45 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lounais-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
+      "source": "Lounais-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
+    },
+    {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3140,15 +3120,15 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
+      "Lounais-Suomen"
+    ],
+    "police_missing": [
       "Kaakkois-Suomen",
       "Lapin",
+      "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
       "Sisä-Suomen"
-    ],
-    "police_missing": [
-      "Lounais-Suomen",
-      "Länsi-Uudenmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3179,20 +3159,20 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-19T08:54:27.627009+00:00",
+  "window_start": "2026-11-19T14:47:51.554381+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 4,
-    "Itä-Suomen poliisilaitos": 24,
+    "Itä-Suomen poliisilaitos": 23,
     "Itä-Uudenmaan poliisilaitos": 6,
     "Kaakkois-Suomen poliisilaitos": 8,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 7,
-    "Lounais-Suomen poliisilaitos": 21,
+    "Lounais-Suomen poliisilaitos": 23,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 19,
-    "Pohjanmaan poliisilaitos": 9,
+    "Oulun poliisilaitos": 17,
+    "Pohjanmaan poliisilaitos": 8,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 6,
     "Keski-Suomen pelastuslaitos": 66,

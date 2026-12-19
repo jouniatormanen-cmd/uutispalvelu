@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:54:27.627009+00:00",
+  "updated": "2026-12-19T14:47:51.554381+00:00",
   "items": [
     {
       "title": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
@@ -62,6 +62,16 @@
       "province": "Keski-Suomi"
     },
     {
+      "title": "Poliisin etsintätehtävä Porissa on ohi",
+      "link": "https://poliisi.fi/-/poliisin-etsintatehtava-porissa-on-ohi",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-18T12:50:00+00:00",
+      "region": "Pori",
+      "description": "Poliisin etsintätehtävä Porissa on ohi",
+      "municipality": "Pori",
+      "province": "Satakunta"
+    },
+    {
       "title": "Autoilija törmäsi tyttöön suoja­tiellä Turussa – poliisi kaipaa vihjeitä",
       "link": "https://www.is.fi/turun-seutu/art-2000012489339.html",
       "source": "Ilta-Sanomat",
@@ -80,6 +90,16 @@
       "description": "",
       "municipality": "Oulu",
       "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Poliisi pyytää silminnäkijähavaintoja suojatieonnettomuudesta Turussa",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-silminnakijahavaintoja-suojatieonnettomuudesta-turussa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-18T11:13:00+00:00",
+      "region": "Turku",
+      "description": "Poliisi pyytää silminnäkijähavaintoja suojatieonnettomuudesta Turussa",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
     },
     {
       "title": "Keskusrikospoliisin esitutkinta Helsingin kaupungin tietosuojarikosasiassa on valmistunut",
