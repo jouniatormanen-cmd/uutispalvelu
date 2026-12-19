@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-19T02:58:51.863324+00:00",
+  "updated": "2026-12-19T08:54:27.627009+00:00",
   "items": [
+    {
+      "title": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
+      "link": "https://poliisi.fi/-/sisa-suomen-poliisi-pyytaa-havaintoja-ryostosta-tampereella",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-19T08:29:00+00:00",
+      "region": "Tampere",
+      "description": "Sisä-Suomen poliisi pyytää havaintoja ryöstöstä Tampereella",
+      "municipality": "Tampere",
+      "province": "Pirkanmaa"
+    },
+    {
+      "title": "Murhaajat ja seksuaali­rikolliset anoivat armoa presidentti Stubbilta – näin kävi",
+      "link": "https://www.is.fi/kotimaa/art-2000012480493.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-19T08:15:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72609149/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-19T05:22:38+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Vakava onnettomuus: Ihminen raahautui bussin alla yli 100 metriä",
       "link": "https://www.is.fi/tampereen-seutu/art-2000012490759.html",
@@ -20,6 +50,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Poliisi tutkii törkeää huumausainerikosta Jyväskylässä",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-torkeaa-huumausainerikosta-jyvaskylassa",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-18T12:55:00+00:00",
+      "region": "Jyväskylä",
+      "description": "Poliisi tutkii törkeää huumausainerikosta Jyväskylässä",
+      "municipality": "Jyväskylä",
+      "province": "Keski-Suomi"
     },
     {
       "title": "Autoilija törmäsi tyttöön suoja­tiellä Turussa – poliisi kaipaa vihjeitä",
