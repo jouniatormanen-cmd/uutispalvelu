@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:54:26.836198+00:00",
+  "updated": "2026-12-19T02:58:51.863324+00:00",
   "items": [
     {
       "title": "Vakava onnettomuus: Ihminen raahautui bussin alla yli 100 metriä",
@@ -3015,7 +3015,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1030,
+  "newly_fetched": 1029,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3043,9 +3043,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3085,9 +3085,9 @@
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Poliisihallitus",
@@ -3128,7 +3128,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 373,
+      "fetched": 372,
       "feeds_checked": 1
     },
     {
@@ -3149,15 +3149,15 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Pohjanmaan"
+      "Itä-Uudenmaan"
     ],
     "police_missing": [
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
+      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3189,7 +3189,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-18T23:54:26.836198+00:00",
+  "window_start": "2026-11-19T02:58:51.863324+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
