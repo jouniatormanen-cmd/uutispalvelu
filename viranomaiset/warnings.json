@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-20T15:57:00.571027+00:00",
+  "updated": "2026-12-20T19:43:51.606110+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen jalankulkusää: Kymenlaakso sekä paikoin maan länsiosa, su 17.37 - ma 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-20/15-37-53Z/2.49.0.1.246.0.0.2026.30555473.265441143358063846697306241315159233596.xml",
-      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
-      "starts": null,
-      "expires": "2026-12-20T22:00:00+00:00"
-    },
-    {
       "title": "Keltainen liikennesää: Paikoin maan pohjoisosa, ti 0.00 - 8.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-20/15-37-53Z/2.49.0.1.246.0.0.2026.30555473.183943643299355236508151149263476793383.xml",
+      "link": "https://alerts.fmi.fi/cap/2026/12-20/18-39-21Z/2.49.0.1.246.0.0.2026.30566361.183943643299355236508151149263476793383.xml",
       "description": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % maanantain ja tiistain välisenä yönä ja tiistaina aamulla lumisateen vuoksi.",
       "starts": null,
       "expires": "2026-12-22T06:00:00+00:00"
     },
     {
-      "title": "Keltainen liikennesää: Paikoin maan keskiosa, su 17.37 - 23.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-20/15-37-53Z/2.49.0.1.246.0.0.2026.30555473.164048670487820647047475356957436860614.xml",
+      "title": "Keltainen jalankulkusää: Kymenlaakso sekä paikoin maan länsiosa, su 20.39 - ma 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-20/18-39-21Z/2.49.0.1.246.0.0.2026.30566361.265441143358063846697306241315159233596.xml",
+      "description": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+      "starts": null,
+      "expires": "2026-12-20T22:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Paikoin maan keskiosa, su 20.39 - 23.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-20/18-39-21Z/2.49.0.1.246.0.0.2026.30566361.164048670487820647047475356957436860614.xml",
       "description": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
       "starts": null,
       "expires": "2026-12-20T21:00:00+00:00"
