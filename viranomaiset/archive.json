@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:43:57.942399+00:00",
+  "updated": "2026-12-20T22:51:44.036234+00:00",
   "items": [
     {
       "title": "Tuusulassa kadonnut nainen löytynyt",
@@ -20,6 +20,16 @@
       "description": "Nainen on löytynyt.",
       "municipality": "Tuusula",
       "province": "Uusimaa"
+    },
+    {
+      "title": "Vartija kuoli Tampereella – poliisi ei epäile henkirikosta",
+      "link": "https://poliisi.fi/-/vartija-kuoli-tampereella-poliisi-ei-epaile-henkirikosta",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-20T12:03:00+00:00",
+      "region": "Tampere",
+      "description": "Vartija kuoli Tampereella – poliisi ei epäile henkirikosta",
+      "municipality": "Tampere",
+      "province": "Pirkanmaa"
     },
     {
       "title": "Runsaasti rattijuoppoja ympäri Lappia",

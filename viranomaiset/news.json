@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:43:57.942399+00:00",
+  "updated": "2026-12-20T22:51:44.036234+00:00",
   "items": [
     {
       "title": "Tuusulassa kadonnut nainen löytynyt",
@@ -20,6 +20,16 @@
       "description": "Nainen on löytynyt.",
       "municipality": "Tuusula",
       "province": "Uusimaa"
+    },
+    {
+      "title": "Vartija kuoli Tampereella – poliisi ei epäile henkirikosta",
+      "link": "https://poliisi.fi/-/vartija-kuoli-tampereella-poliisi-ei-epaile-henkirikosta",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-20T12:03:00+00:00",
+      "region": "Tampere",
+      "description": "Vartija kuoli Tampereella – poliisi ei epäile henkirikosta",
+      "municipality": "Tampere",
+      "province": "Pirkanmaa"
     },
     {
       "title": "Runsaasti rattijuoppoja ympäri Lappia",
@@ -2900,16 +2910,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Junaliikenne Seinäjoen ja Kokkolan välillä jatkuu",
-      "link": "https://www.is.fi/kotimaa/art-2000012428147.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-20T20:08:00+00:00",
-      "region": "Kokkola",
-      "description": "",
-      "municipality": "Kokkola",
-      "province": "Keski-Pohjanmaa"
     }
   ],
   "sources": [
@@ -2935,7 +2935,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1329,
+  "newly_fetched": 1229,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2969,15 +2969,15 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lapin poliisilaitos",
@@ -2987,9 +2987,9 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3011,15 +3011,15 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3070,15 +3070,15 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
-      "Lounais-Suomen"
+      "Sisä-Suomen"
     ],
     "police_missing": [
+      "Kaakkois-Suomen",
       "Lapin",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan",
-      "Sisä-Suomen"
+      "Pohjanmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3109,7 +3109,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-20T19:43:57.942399+00:00",
+  "window_start": "2026-11-20T22:51:44.036234+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3124,13 +3124,13 @@
     "Oulun poliisilaitos": 16,
     "Pohjanmaan poliisilaitos": 9,
     "Poliisihallitus": 1,
-    "Sisä-Suomen poliisilaitos": 6,
+    "Sisä-Suomen poliisilaitos": 7,
     "Keski-Suomen pelastuslaitos": 64,
     "Helsingin pelastuslaitos": 5,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 103
+    "Ilta-Sanomat": 102
   }
 }
