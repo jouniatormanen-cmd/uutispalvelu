@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:51:12.354414+00:00",
+  "updated": "2026-12-20T00:16:11.637029+00:00",
   "items": [
     {
       "title": "Kuolonkolari Seinäjoella Kyrönmaantiellä",
@@ -2930,26 +2930,6 @@
       "description": "Törkeästä rattijuopumuksesta epäilty vastusti poliisia Oulussa",
       "municipality": "Oulu",
       "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Poliisi etsii Oripäässä kadonnutta 65-vuotiasta miestä",
-      "link": "https://www.is.fi/kotimaa/art-2000012425420.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-19T23:41:00+00:00",
-      "region": "Oripää",
-      "description": "",
-      "municipality": "Oripää",
-      "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "Poliisi kaipaa havaintoja Oripäästä kateissa olevasta miehestä",
-      "link": "https://poliisi.fi/-/poliisi-kaipaa-havaintoja-oripaasta-kateissa-olevasta-miehesta",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-19T23:30:00+00:00",
-      "region": "Oripää",
-      "description": "Poliisi kaipaa havaintoja Oripäästä kateissa olevasta miehestä",
-      "municipality": "Oripää",
-      "province": "Varsinais-Suomi"
     }
   ],
   "sources": [
@@ -2975,7 +2955,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 929,
+  "newly_fetched": 1829,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2997,63 +2977,63 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -3108,17 +3088,17 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Sisä-Suomen"
-    ],
-    "police_missing": [
       "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
-      "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan"
+      "Pohjanmaan",
+      "Sisä-Suomen"
+    ],
+    "police_missing": [
+      "Länsi-Uudenmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3149,7 +3129,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-19T21:51:12.354414+00:00",
+  "window_start": "2026-11-20T00:16:11.637029+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3159,7 +3139,7 @@
     "Kaakkois-Suomen poliisilaitos": 8,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 7,
-    "Lounais-Suomen poliisilaitos": 23,
+    "Lounais-Suomen poliisilaitos": 22,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 17,
     "Pohjanmaan poliisilaitos": 9,
@@ -3171,6 +3151,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 104
+    "Ilta-Sanomat": 103
   }
 }
