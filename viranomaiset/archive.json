@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-20T10:59:08.642140+00:00",
+  "updated": "2026-12-20T15:57:08.367025+00:00",
   "items": [
+    {
+      "title": "Tuusulassa kadonnut nainen löytynyt",
+      "link": "https://www.is.fi/kotimaa/art-2000012492410.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-20T15:46:00+00:00",
+      "region": "Tuusula",
+      "description": "",
+      "municipality": "Tuusula",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Poliisi etsii kadonnutta noin 80-vuotiasta naista Tuusulan Jokelassa",
+      "link": "https://poliisi.fi/-/poliisi-etsii-kadonnutta-noin-80-vuotiasta-naista-tuusulan-jokelassa",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-20T14:25:00+00:00",
+      "region": "Tuusula",
+      "description": "Nainen on löytynyt.",
+      "municipality": "Tuusula",
+      "province": "Uusimaa"
+    },
     {
       "title": "Runsaasti rattijuoppoja ympäri Lappia",
       "link": "https://poliisi.fi/-/runsaasti-rattijuoppoja-ympari-lappia",
@@ -10,6 +30,16 @@
       "description": "Runsaasti rattijuoppoja ympäri Lappia",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Väkivaltarikos yksityisasunnossa Turussa",
+      "link": "https://poliisi.fi/-/vakivaltarikos-yksityisasunnossa-turussa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-20T07:27:00+00:00",
+      "region": "Turku",
+      "description": "Väkivaltarikos yksityisasunnossa Turussa",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
     },
     {
       "title": "Vartija kuoli Tampereella – näin ryöstöstä epäilty on käyttäytynyt kuulustelussa",

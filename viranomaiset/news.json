@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-20T10:59:08.642140+00:00",
+  "updated": "2026-12-20T15:57:08.367025+00:00",
   "items": [
+    {
+      "title": "Tuusulassa kadonnut nainen löytynyt",
+      "link": "https://www.is.fi/kotimaa/art-2000012492410.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-20T15:46:00+00:00",
+      "region": "Tuusula",
+      "description": "",
+      "municipality": "Tuusula",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Poliisi etsii kadonnutta noin 80-vuotiasta naista Tuusulan Jokelassa",
+      "link": "https://poliisi.fi/-/poliisi-etsii-kadonnutta-noin-80-vuotiasta-naista-tuusulan-jokelassa",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-20T14:25:00+00:00",
+      "region": "Tuusula",
+      "description": "Nainen on löytynyt.",
+      "municipality": "Tuusula",
+      "province": "Uusimaa"
+    },
     {
       "title": "Runsaasti rattijuoppoja ympäri Lappia",
       "link": "https://poliisi.fi/-/runsaasti-rattijuoppoja-ympari-lappia",
@@ -10,6 +30,16 @@
       "description": "Runsaasti rattijuoppoja ympäri Lappia",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Väkivaltarikos yksityisasunnossa Turussa",
+      "link": "https://poliisi.fi/-/vakivaltarikos-yksityisasunnossa-turussa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-20T07:27:00+00:00",
+      "region": "Turku",
+      "description": "Väkivaltarikos yksityisasunnossa Turussa",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
     },
     {
       "title": "Vartija kuoli Tampereella – näin ryöstöstä epäilty on käyttäytynyt kuulustelussa",
@@ -2890,46 +2920,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Tammikuinen henkirikosepäily Naantalissa syyteharkintaan",
-      "link": "https://poliisi.fi/-/tammikuinen-henkirikosepaily-naantalissa-syyteharkintaan",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-20T13:40:00+00:00",
-      "region": "Naantali",
-      "description": "Tammikuinen henkirikosepäily Naantalissa syyteharkintaan",
-      "municipality": "Naantali",
-      "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "Poliisi otti Mikaelinkirkon tulipalon epäillyn sytyttäjän kiinni",
-      "link": "https://poliisi.fi/-/poliisi-otti-mikaelinkirkon-tulipalon-epaillyn-sytyttajan-kiinni",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-20T13:34:00+00:00",
-      "region": "",
-      "description": "Poliisi otti Mikaelinkirkon tulipalon epäillyn sytyttäjän kiinni",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72522995/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-20T13:33:21+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Tulipalo sahalla Lappeenrannassa",
-      "link": "https://www.is.fi/kotimaa/art-2000012427303.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-20T13:19:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2955,7 +2945,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1229,
+  "newly_fetched": 1429,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2989,9 +2979,9 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3007,13 +2997,13 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3090,11 +3080,11 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Lapin"
+      "Kaakkois-Suomen",
+      "Lapin",
+      "Lounais-Suomen"
     ],
     "police_missing": [
-      "Kaakkois-Suomen",
-      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3129,23 +3119,23 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-20T10:59:08.642140+00:00",
+  "window_start": "2026-11-20T15:57:08.367025+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 5,
     "Itä-Suomen poliisilaitos": 23,
-    "Itä-Uudenmaan poliisilaitos": 4,
+    "Itä-Uudenmaan poliisilaitos": 5,
     "Kaakkois-Suomen poliisilaitos": 8,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
-    "Lounais-Suomen poliisilaitos": 22,
+    "Lounais-Suomen poliisilaitos": 21,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 16,
     "Pohjanmaan poliisilaitos": 9,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 6,
-    "Keski-Suomen pelastuslaitos": 66,
+    "Keski-Suomen pelastuslaitos": 65,
     "Helsingin pelastuslaitos": 5,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
