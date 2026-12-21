@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-21T01:41:26.592231+00:00",
+  "updated": "2026-12-21T07:53:58.692091+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72610469/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-21T05:09:29+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Mies kuoli liikenne­onnettomuudessa Pieksämäellä",
       "link": "https://www.is.fi/kotimaa/art-2000012492924.html",
@@ -2900,36 +2910,6 @@
       "description": "Lapissa rattijuopumuksia ja pahoinpitelyjä",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Oripäässä kadonnut mies löytyi",
-      "link": "https://poliisi.fi/-/oripaassa-kadonnut-mies-loytyi",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-21T07:26:00+00:00",
-      "region": "Oripää",
-      "description": "Oripäässä kadonnut mies löytyi",
-      "municipality": "Oripää",
-      "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "Iso ketjukolari Turunväylällä – 13 autoa ja 35 ihmistä osallisena",
-      "link": "https://www.is.fi/kotimaa/art-2000012428319.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-21T06:58:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72523778/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-21T04:55:07+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2955,7 +2935,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1529,
+  "newly_fetched": 785,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3007,9 +2987,9 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3019,15 +2999,15 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Poliisihallitus",
@@ -3067,15 +3047,15 @@
     },
     {
       "source": "Traficom – tieliikenne",
-      "status": "toimii",
-      "fetched": 372,
-      "feeds_checked": 1
+      "status": "virhe: <urlopen error [Errno 101] Network is unreachable>",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Traficom – kyberturvallisuus",
-      "status": "toimii",
-      "fetched": 72,
-      "feeds_checked": 1
+      "status": "virhe: <urlopen error [Errno 101] Network is unreachable>",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Ilta-Sanomat",
@@ -3090,14 +3070,14 @@
       "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
-      "Lounais-Suomen",
-      "Oulun",
-      "Pohjanmaan"
+      "Kaakkois-Suomen"
     ],
     "police_missing": [
       "Lapin",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
+      "Oulun",
+      "Pohjanmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3129,7 +3109,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-21T01:41:26.592231+00:00",
+  "window_start": "2026-11-21T07:53:58.692091+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3139,7 +3119,7 @@
     "Kaakkois-Suomen poliisilaitos": 8,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
-    "Lounais-Suomen poliisilaitos": 21,
+    "Lounais-Suomen poliisilaitos": 20,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 16,
     "Pohjanmaan poliisilaitos": 9,
@@ -3151,6 +3131,6 @@
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 0,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 103
+    "Ilta-Sanomat": 102
   }
 }
