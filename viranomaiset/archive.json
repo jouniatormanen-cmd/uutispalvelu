@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-23T10:38:32.682228+00:00",
+  "updated": "2026-12-23T17:33:48.968123+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72616904/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-23T16:59:58+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 23.12.2026 kello 7.00-19.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Varautumisjohtaja kertoo, miksi vaaratiedotetta ei lähetetty Suomen ilmatilaan lentäneestä kohteesta",
+      "link": "https://www.is.fi/kotimaa/art-2000012500384.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T16:57:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Joukkokolari Valtatiellä 12 – nuori kuljettaja kuoli",
+      "link": "https://www.is.fi/kotimaa/art-2000012500303.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T15:02:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Valtatie 12 Lahdessa Villähteen kohdalla kuolonkolari",
+      "link": "https://poliisi.fi/-/valtatie-12-lahdessa-villahteen-kohdalla-kuolonkolari",
+      "source": "Hämeen poliisilaitos",
+      "date": "2026-12-23T14:50:00+00:00",
+      "region": "Lahti",
+      "description": "Valtatie 12 Lahdessa Villähteen kohdalla kuolonkolari",
+      "municipality": "Lahti",
+      "province": "Päijät-Häme"
+    },
+    {
+      "title": "Poliisi etsii puolustusvoimien alas ampumaa kohdetta Pyhäjärvellä",
+      "link": "https://poliisi.fi/-/poliisi-etsii-puolustusvoimien-alas-ampumaa-kohdetta-pyhajarvella",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-23T13:52:00+00:00",
+      "region": "",
+      "description": "Poliisi etsii puolustusvoimien alas ampumaa kohdetta Pyhäjärvellä",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Uutta tietoa tullimiehen epäillystä murhan yrityksestä Turussa",
+      "link": "https://www.is.fi/turun-seutu/art-2000012500483.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T11:33:00+00:00",
+      "region": "Turku",
+      "description": "",
+      "municipality": "Turku",
+      "province": "Varsinais-Suomi"
+    },
     {
       "title": "Ampuminen Kouvolassa – kaksi loukkaantunut",
       "link": "https://www.is.fi/kotimaa/art-2000012499569.html",
@@ -32,6 +92,16 @@
       "province": "Keski-Suomi"
     },
     {
+      "title": "Oulun polkupyöräpuukotusten tutkinta jatkuu – poliisi selvittää tekojen taustoja",
+      "link": "https://poliisi.fi/-/oulun-polkupyorapuukotusten-tutkinta-jatkuu-poliisi-selvittaa-tekojen-taustoja",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-23T06:41:00+00:00",
+      "region": "Oulu",
+      "description": "Oulun polkupyöräpuukotusten tutkinta jatkuu – poliisi selvittää tekojen taustoja",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
       "title": "HS: Suomalais­perheen lomamatka Lappiin päättyi järkyttävään onnettomuuteen – turistin autolla vauhtia 100 km/h",
       "link": "https://www.is.fi/kotimaa/art-2000012498996.html",
       "source": "Ilta-Sanomat",
@@ -52,6 +122,16 @@
       "province": ""
     },
     {
+      "title": "Kolme rattijuoppoa kiinni Oulun poliisilaitoksen alueella – yksikään kuljettajista ei ollut nauttinut alkoholia",
+      "link": "https://poliisi.fi/-/kolme-rattijuoppoa-kiinni-oulun-poliisilaitoksen-alueella-yksikaan-kuljettajista-ei-ollut-nauttinut-alkoholia",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-23T02:19:00+00:00",
+      "region": "Oulu",
+      "description": "Kolme rattijuoppoa kiinni Oulun poliisilaitoksen alueella – yksikään kuljettajista ei ollut nauttinut alkoholia",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72615716/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
       "source": "Keski-Suomen pelastuslaitos",
@@ -68,6 +148,16 @@
       "date": "2026-12-22T13:43:00+00:00",
       "region": "",
       "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi tutkii epäiltyä tappoa Seinäjoella",
+      "link": "https://poliisi.fi/-/poliisi-tutkii-epailtya-tappoa-seinajoella",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-22T13:26:00+00:00",
+      "region": "",
+      "description": "Poliisi tutkii epäiltyä tappoa Seinäjoella",
       "municipality": "",
       "province": ""
     },
