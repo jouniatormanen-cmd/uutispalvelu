@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-23T03:27:30.849223+00:00",
+  "updated": "2026-12-23T10:38:32.682228+00:00",
   "items": [
+    {
+      "title": "Ampuminen Kouvolassa – kaksi loukkaantunut",
+      "link": "https://www.is.fi/kotimaa/art-2000012499569.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T10:33:00+00:00",
+      "region": "Kouvola",
+      "description": "",
+      "municipality": "Kouvola",
+      "province": "Kymenlaakso"
+    },
+    {
+      "title": "Poliisi: Oulun polku­pyörä­puukotuksilla rasistinen motiivi – epäiltyä, 25, päästy kuulustelemaan",
+      "link": "https://www.is.fi/oulun-seutu/art-2000012499230.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T07:00:00+00:00",
+      "region": "Oulu",
+      "description": "",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72616175/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-23T06:42:44+00:00",
+      "region": "Jyväskylä",
+      "description": "Onnettomuustiedote (rakennuspalo, keskisuuri, suuruspääntie, Jyväskylä)",
+      "municipality": "Jyväskylä",
+      "province": "Keski-Suomi"
+    },
+    {
+      "title": "HS: Suomalais­perheen lomamatka Lappiin päättyi järkyttävään onnettomuuteen – turistin autolla vauhtia 100 km/h",
+      "link": "https://www.is.fi/kotimaa/art-2000012498996.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-23T05:43:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72616048/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-23T05:11:18+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72615716/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
