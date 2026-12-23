@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:24:09.696812+00:00",
+  "updated": "2026-12-23T03:27:30.849223+00:00",
   "items": [
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -3025,7 +3025,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 934,
+  "newly_fetched": 1234,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3053,21 +3053,21 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3158,11 +3158,11 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Suomen"
+      "Itä-Suomen",
+      "Itä-Uudenmaan",
+      "Kaakkois-Suomen"
     ],
     "police_missing": [
-      "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
@@ -3199,7 +3199,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-22T23:24:09.696812+00:00",
+  "window_start": "2026-11-23T03:27:30.849223+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 12,
     "Poliisi – valtakunnallinen RSS": 0,
