@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-23T22:10:43.964526+00:00",
+  "updated": "2026-12-24T02:33:24.650406+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72616938/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-23T22:14:22+00:00",
+      "region": "Jyväskylä",
+      "description": "Puuhellan lämmitys aiheutti rakennuspalovaaran Malakinkujalla Jyväskylässä aatonaattona kello 23.15, kun lattiaan ja seinään syntyi hiiltymää ja asuntoon savua. Viisi paikalla ollutta säästyi loukkaantumisilta. Seitsemän pelastusyksikköä varmisti, ettei hiiltymä levinnyt rakenteisiin tai eristeisiin.",
+      "municipality": "Jyväskylä",
+      "province": "Keski-Suomi"
+    },
     {
       "title": "Valtava poliisioperaatio – alas ammuttua kohdetta etsitään vaarallisissa olosuhteissa",
       "link": "https://www.is.fi/kotimaa/art-2000012501524.html",
@@ -3025,7 +3035,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1034,
+  "newly_fetched": 1234,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3053,9 +3063,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3065,25 +3075,25 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3159,12 +3169,12 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan"
+      "Lapin",
+      "Lounais-Suomen"
     ],
     "police_missing": [
+      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lapin",
-      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3199,7 +3209,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-23T22:10:43.964526+00:00",
+  "window_start": "2026-11-24T02:33:24.650406+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 11,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3215,7 +3225,7 @@
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,
-    "Keski-Suomen pelastuslaitos": 59,
+    "Keski-Suomen pelastuslaitos": 60,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
