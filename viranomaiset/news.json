@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T02:33:24.650406+00:00",
+  "updated": "2026-12-24T09:20:42.269212+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72617003/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-24T05:27:06+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 23.12 kello 19.00-24.12. kello 07.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Näpistys muuttui ryöstöksi Raahessa",
+      "link": "https://poliisi.fi/-/napistys-muuttui-ryostoksi-raahessa",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-24T03:01:00+00:00",
+      "region": "Raahe",
+      "description": "Näpistys muuttui ryöstöksi Raahessa",
+      "municipality": "Raahe",
+      "province": "Pohjois-Pohjanmaa"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72616938/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2960,56 +2980,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Liikennevalvonnassa paljastui 20 rattijuopumusta",
-      "link": "https://poliisi.fi/-/liikennevalvonnassa-paljastui-20-rattijuopumusta",
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "date": "2026-11-24T08:01:00+00:00",
-      "region": "",
-      "description": "Kaakkois-Suomen poliisilaitoksen tehtävämäärä pysyi viikolla 47 vuodenaikaan nähden tavanomaisella tasolla.&#xa0;",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kadonnut 20-vuotias löytyi kuolleena Helsingin keskustasta",
-      "link": "https://www.is.fi/kotimaa/art-2000012433175.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-24T07:59:00+00:00",
-      "region": "Helsinki",
-      "description": "",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Ajoneuvoyhdistelmän kuljettaja kuoli ulosajossa Toivakassa",
-      "link": "https://poliisi.fi/-/ajoneuvoyhdistelman-kuljettaja-kuoli-ulosajossa-toivakassa",
-      "source": "Sisä-Suomen poliisilaitos",
-      "date": "2026-11-24T07:23:00+00:00",
-      "region": "",
-      "description": "Ajoneuvoyhdistelmän kuljettaja kuoli ulosajossa Toivakassa",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Peräänajokolari Pohjantiellä Oulussa",
-      "link": "https://poliisi.fi/-/peraanajokolari-pohjantiella-oulussa",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-24T06:36:00+00:00",
-      "region": "Oulu",
-      "description": "Peräänajokolari Pohjantiellä Oulussa",
-      "municipality": "Oulu",
-      "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72530510/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-24T05:03:18+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -3035,7 +3005,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1234,
+  "newly_fetched": 1734,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3063,15 +3033,15 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3099,21 +3069,21 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -3169,15 +3139,15 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Lapin",
-      "Lounais-Suomen"
-    ],
-    "police_missing": [
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Länsi-Uudenmaan",
+      "Lapin",
+      "Lounais-Suomen",
       "Oulun",
-      "Pohjanmaan",
+      "Pohjanmaan"
+    ],
+    "police_missing": [
+      "Länsi-Uudenmaan",
       "Sisä-Suomen"
     ],
     "rescue_active": [
@@ -3209,14 +3179,14 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-24T02:33:24.650406+00:00",
+  "window_start": "2026-11-24T09:20:42.269212+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 11,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
     "Itä-Suomen poliisilaitos": 25,
     "Itä-Uudenmaan poliisilaitos": 4,
-    "Kaakkois-Suomen poliisilaitos": 8,
+    "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 6,
     "Lounais-Suomen poliisilaitos": 22,
@@ -3224,13 +3194,13 @@
     "Oulun poliisilaitos": 20,
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
-    "Sisä-Suomen poliisilaitos": 7,
+    "Sisä-Suomen poliisilaitos": 6,
     "Keski-Suomen pelastuslaitos": 60,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 2,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 109
+    "Ilta-Sanomat": 108
   }
 }

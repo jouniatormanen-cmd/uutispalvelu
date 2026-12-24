@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T02:33:24.650406+00:00",
+  "updated": "2026-12-24T09:20:42.269212+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72617003/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-24T05:27:06+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtävät 23.12 kello 19.00-24.12. kello 07.00)",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Näpistys muuttui ryöstöksi Raahessa",
+      "link": "https://poliisi.fi/-/napistys-muuttui-ryostoksi-raahessa",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-24T03:01:00+00:00",
+      "region": "Raahe",
+      "description": "Näpistys muuttui ryöstöksi Raahessa",
+      "municipality": "Raahe",
+      "province": "Pohjois-Pohjanmaa"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72616938/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
