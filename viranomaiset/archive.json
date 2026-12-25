@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-24T21:30:45.676385+00:00",
+  "updated": "2026-12-25T01:47:38.017691+00:00",
   "items": [
+    {
+      "title": "Sairaalassa tulipalo Helsingissä – 16 evakuoitu",
+      "link": "https://www.is.fi/kotimaa/art-2000012490236.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-24T23:46:00+00:00",
+      "region": "Helsinki",
+      "description": "",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72617234/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -10,6 +20,26 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Poliisi etsii Keminmaassa kadonnutta miestä",
+      "link": "https://poliisi.fi/-/poliisi-etsii-keminmaassa-kadonnutta-miesta",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-24T12:34:00+00:00",
+      "region": "Keminmaa",
+      "description": "Poliisi etsii Keminmaassa kadonnutta miestä",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
+    },
+    {
+      "title": "Poliisi pyytää havaintoja Keminmaasta kadonneesta miehestä",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-keminmaasta-kadonneesta-miehesta",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-24T10:59:00+00:00",
+      "region": "Keminmaa",
+      "description": "Poliisi pyytää havaintoja Keminmaasta kadonneesta miehestä",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
     },
     {
       "title": "Keski-Suomen pelastuslaitos mediatiedote",
