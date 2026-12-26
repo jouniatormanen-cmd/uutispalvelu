@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-26T13:52:57.008611+00:00",
+  "updated": "2026-12-26T18:31:40.659021+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72617927/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-26T17:04:43+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Perheenisä Keijo oli lapsensa kanssa luistelemassa – yhtäkkiä järven takaa kantautui ”hirveän kova räjähdys”",
+      "link": "https://www.is.fi/kotimaa/art-2000012503462.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-26T15:53:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Antti Häkkänen oli kaatamassa joulukuusta – pian piti antaa oikeus venäläis­ohjuksen alas­ampumiseen",
       "link": "https://www.is.fi/politiikka/art-2000012503138.html",
@@ -10,6 +30,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Liikenneonnettomuus Nakkilassa",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-nakkilassa-1",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-26T10:32:00+00:00",
+      "region": "Nakkila",
+      "description": "Liikenneonnettomuus Nakkilassa",
+      "municipality": "Nakkila",
+      "province": "Satakunta"
     },
     {
       "title": "Jatkotiedote Kouvolan ampumistapaukseen",
@@ -2890,16 +2920,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Kolmen auton ketju­kolari Porissa – viisi sairaalaan",
-      "link": "https://www.is.fi/kotimaa/art-2000012440164.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-26T14:50:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2925,7 +2945,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1232,
+  "newly_fetched": 1032,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2953,21 +2973,21 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lapin poliisilaitos",
@@ -2977,9 +2997,9 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3058,14 +3078,14 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
+      "Lounais-Suomen",
       "Oulun"
     ],
     "police_missing": [
       "Itä-Suomen",
+      "Itä-Uudenmaan",
+      "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Pohjanmaan",
       "Sisä-Suomen"
@@ -3099,7 +3119,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-26T13:52:57.008611+00:00",
+  "window_start": "2026-11-26T18:31:40.659021+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3109,13 +3129,13 @@
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
-    "Lounais-Suomen poliisilaitos": 20,
+    "Lounais-Suomen poliisilaitos": 21,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 19,
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,
-    "Keski-Suomen pelastuslaitos": 60,
+    "Keski-Suomen pelastuslaitos": 61,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 1,

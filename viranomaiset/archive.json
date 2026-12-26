@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-26T13:52:57.008611+00:00",
+  "updated": "2026-12-26T18:31:40.659021+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72617927/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-26T17:04:43+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Perheenisä Keijo oli lapsensa kanssa luistelemassa – yhtäkkiä järven takaa kantautui ”hirveän kova räjähdys”",
+      "link": "https://www.is.fi/kotimaa/art-2000012503462.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-26T15:53:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Antti Häkkänen oli kaatamassa joulukuusta – pian piti antaa oikeus venäläis­ohjuksen alas­ampumiseen",
       "link": "https://www.is.fi/politiikka/art-2000012503138.html",
@@ -10,6 +30,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Liikenneonnettomuus Nakkilassa",
+      "link": "https://poliisi.fi/-/liikenneonnettomuus-nakkilassa-1",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-26T10:32:00+00:00",
+      "region": "Nakkila",
+      "description": "Liikenneonnettomuus Nakkilassa",
+      "municipality": "Nakkila",
+      "province": "Satakunta"
     },
     {
       "title": "Jatkotiedote Kouvolan ampumistapaukseen",
