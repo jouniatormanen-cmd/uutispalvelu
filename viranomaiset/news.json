@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-26T06:53:33.451932+00:00",
+  "updated": "2026-12-26T13:52:57.008611+00:00",
   "items": [
+    {
+      "title": "Antti Häkkänen oli kaatamassa joulukuusta – pian piti antaa oikeus venäläis­ohjuksen alas­ampumiseen",
+      "link": "https://www.is.fi/politiikka/art-2000012503138.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-26T12:48:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Jatkotiedote Kouvolan ampumistapaukseen",
+      "link": "https://poliisi.fi/-/jatkotiedote-kouvolan-ampumistapaukseen",
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "date": "2026-12-26T09:37:00+00:00",
+      "region": "Kouvola",
+      "description": "Poliisi on jatkanut Viertolantien kahden murhan yrityksen esitutkintaa. Käräjäoikeus vangitsi epäillyn joulupäivänä.",
+      "municipality": "Kouvola",
+      "province": "Kymenlaakso"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72617630/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2880,16 +2900,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Varusmies kuoli mönkijä­onnettomuudessa Vekaranjärvellä – poliisi epäilee rikosta",
-      "link": "https://www.is.fi/kotimaa/art-2000012439296.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-26T11:39:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2915,7 +2925,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 932,
+  "newly_fetched": 1232,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2937,27 +2947,27 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Itä-Uudenmaan poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
     },
     {
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -2979,9 +2989,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3048,15 +3058,15 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Suomen"
-    ],
-    "police_missing": [
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
+      "Oulun"
+    ],
+    "police_missing": [
+      "Itä-Suomen",
       "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
-      "Oulun",
       "Pohjanmaan",
       "Sisä-Suomen"
     ],
@@ -3089,14 +3099,14 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-26T06:53:33.451932+00:00",
+  "window_start": "2026-11-26T13:52:57.008611+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
     "Itä-Suomen poliisilaitos": 22,
     "Itä-Uudenmaan poliisilaitos": 3,
-    "Kaakkois-Suomen poliisilaitos": 6,
+    "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
     "Lounais-Suomen poliisilaitos": 20,
