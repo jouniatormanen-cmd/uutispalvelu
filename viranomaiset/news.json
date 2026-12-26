@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:31:40.659021+00:00",
+  "updated": "2026-12-26T22:24:50.914891+00:00",
   "items": [
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -2910,16 +2910,6 @@
       "description": "Helsingin poliisille tuli tammi–lokakuussa 142 419 hälytystehtävää, mikä on 4,8 prosenttia enemmän kuin vuotta aiemmin. Kiireellisimpien A-luokan tehtävien määrä kasvoi 14,3 prosenttia ja oli 10 296. Kasvaneesta tehtävämäärästä huolimatta poliisi on saapunut kiireellisimmille tehtäville aiempaa nopeammin. Poliisi kohdentaa jatkuvasti näkyvää ja jalkautuvaa valvontaa häiriökohteisiin. Järjestyksenvalvontatehtävien määrä kasvoi 26,6 prosenttia viime vuodesta. Maassaolon edellytysten tarkastuksia tehtiin 56,3 prosenttia enemmän. Maasta poistamisia tehtiin 902, mikä on 17 prosenttia enemmän kuin vuotta aiemmin. Poliisin tietoon tuli tammi–lokakuussa 80 606 rikoslakirikosta, 3,1 prosenttia enemmän kuin viime vuoden vastaavana aikana. Rikosten selvitystaso oli 52,4 prosenttia. Lapsiin kohdistuvien rikosten kiireellisten esitutkintojen määrä kasvoi 21,4 prosenttia. Samalla niiden keskimääräinen",
       "municipality": "Helsinki",
       "province": "Uusimaa"
-    },
-    {
-      "title": "Auto törmäsi törmäys­suojaan",
-      "link": "https://www.is.fi/kotimaa/art-2000012440615.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-26T20:57:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2945,7 +2935,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1032,
+  "newly_fetched": 1232,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2967,27 +2957,27 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -2997,9 +2987,9 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3009,9 +2999,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3078,15 +3068,15 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Lounais-Suomen",
-      "Oulun"
-    ],
-    "police_missing": [
       "Itä-Suomen",
       "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
+      "Kaakkois-Suomen"
+    ],
+    "police_missing": [
       "Lapin",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
+      "Oulun",
       "Pohjanmaan",
       "Sisä-Suomen"
     ],
@@ -3119,7 +3109,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-26T18:31:40.659021+00:00",
+  "window_start": "2026-11-26T22:24:50.914891+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3141,6 +3131,6 @@
     "Pirkanmaan pelastuslaitos": 1,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 106
+    "Ilta-Sanomat": 105
   }
 }
