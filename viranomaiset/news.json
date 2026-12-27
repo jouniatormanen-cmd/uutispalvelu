@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-27T07:48:04.095844+00:00",
+  "updated": "2026-12-27T14:56:21.562842+00:00",
   "items": [
+    {
+      "title": "Junaliikenne palautumassa normaaliksi illan aikana",
+      "link": "https://www.is.fi/politiikka/art-2000012504273.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-27T14:44:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja Joensuussa tapahtuneesta häkkivarastomurrosta",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-joensuussa-tapahtuneesta-hakkivarastomurrosta",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-27T14:16:00+00:00",
+      "region": "Joensuu",
+      "description": "Poliisi pyytää havaintoja Joensuussa tapahtuneesta häkkivarastomurrosta",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Nokkakolari Rovaniemellä – kolme jatkohoitoon",
+      "link": "https://www.is.fi/kotimaa/art-2000012504159.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-27T12:56:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72617993/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2860,56 +2890,6 @@
       "description": "Kooste aamun ja päivän tehtävistä Keski-Suomen pelastuslaitoksella",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Palokunnassa syttyi tulipalo Porvoossa",
-      "link": "https://www.is.fi/kotimaa/art-2000012442571.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-27T12:21:00+00:00",
-      "region": "Porvoo",
-      "description": "",
-      "municipality": "Porvoo",
-      "province": "Uusimaa"
-    },
-    {
-      "title": "Paraisten laajan varkaussarjan esitutkinta valmistui",
-      "link": "https://poliisi.fi/-/paraisten-laajan-varkaussarjan-esitutkinta-valmistui",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-27T09:23:00+00:00",
-      "region": "",
-      "description": "Paraisten laajan varkaussarjan esitutkinta valmistui",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Poliisi suhtautuu vakavasti lasten ja nuorten häiriökäyttäytymiseen Haukiputaalla",
-      "link": "https://poliisi.fi/-/poliisi-suhtautuu-vakavasti-lasten-ja-nuorten-hairiokayttaytymiseen-haukiputaalla",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-27T09:00:00+00:00",
-      "region": "",
-      "description": "Poliisi suhtautuu vakavasti lasten ja nuorten häiriökäyttäytymiseen Haukiputaalla",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Kahta nuorta puukotettiin Imatralla – alaikäinen epäilty vangittu",
-      "link": "https://www.is.fi/kotimaa/art-2000012441262.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-27T08:09:00+00:00",
-      "region": "Imatra",
-      "description": "",
-      "municipality": "Imatra",
-      "province": "Etelä-Karjala"
-    },
-    {
-      "title": "Poliisi on selvittänyt useita traktoreissa oleviin GPS- ja 3D-mittalaitteisiin kohdistuneita varkauksia",
-      "link": "https://poliisi.fi/-/poliisi-on-selvittanyt-useita-traktoreissa-oleviin-gps-ja-3d-mittalaitteisiin-kohdistuneita-varkauksia",
-      "source": "Itä-Uudenmaan poliisilaitos",
-      "date": "2026-11-27T08:04:00+00:00",
-      "region": "",
-      "description": "Poliisi havaitsi alkukesästä rikosilmiön, jossa anastuksen kohteina todettiin olevan traktoreiden lisälaitteina käytettävät GPS-laitteet, niiden näytöt sekä 3D-mittalaitteet. Yksittäisiä ja samankaltaisia rikoksia todettiin tapahtuneen useiden eri poliisilaitosten alueilla ja yhteenlaskettuna niitä todettiin olevan jopa kymmeniä. Poliisi pääsi epäiltyjen tekijöiden jäljille omien tutkimustulostensa perusteella.",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2981,15 +2961,15 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lounais-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Lounais-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3069,12 +3049,12 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Lapin"
+      "Lounais-Suomen"
     ],
     "police_missing": [
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lounais-Suomen",
+      "Lapin",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3109,19 +3089,19 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-27T07:48:04.095844+00:00",
+  "window_start": "2026-11-27T14:56:21.562842+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
-    "Itä-Suomen poliisilaitos": 22,
-    "Itä-Uudenmaan poliisilaitos": 3,
+    "Itä-Suomen poliisilaitos": 23,
+    "Itä-Uudenmaan poliisilaitos": 2,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
-    "Lounais-Suomen poliisilaitos": 21,
+    "Lounais-Suomen poliisilaitos": 20,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 19,
+    "Oulun poliisilaitos": 18,
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,

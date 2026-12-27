@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-27T07:48:04.095844+00:00",
+  "updated": "2026-12-27T14:56:21.562842+00:00",
   "items": [
+    {
+      "title": "Junaliikenne palautumassa normaaliksi illan aikana",
+      "link": "https://www.is.fi/politiikka/art-2000012504273.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-27T14:44:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja Joensuussa tapahtuneesta häkkivarastomurrosta",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-joensuussa-tapahtuneesta-hakkivarastomurrosta",
+      "source": "Itä-Suomen poliisilaitos",
+      "date": "2026-12-27T14:16:00+00:00",
+      "region": "Joensuu",
+      "description": "Poliisi pyytää havaintoja Joensuussa tapahtuneesta häkkivarastomurrosta",
+      "municipality": "Joensuu",
+      "province": "Pohjois-Karjala"
+    },
+    {
+      "title": "Nokkakolari Rovaniemellä – kolme jatkohoitoon",
+      "link": "https://www.is.fi/kotimaa/art-2000012504159.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-27T12:56:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72617993/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
