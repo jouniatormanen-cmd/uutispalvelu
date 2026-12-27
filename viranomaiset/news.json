@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-27T01:44:37.876354+00:00",
+  "updated": "2026-12-27T07:48:04.095844+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72617993/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-27T04:03:03+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72617927/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2900,16 +2910,6 @@
       "description": "Poliisi havaitsi alkukesästä rikosilmiön, jossa anastuksen kohteina todettiin olevan traktoreiden lisälaitteina käytettävät GPS-laitteet, niiden näytöt sekä 3D-mittalaitteet. Yksittäisiä ja samankaltaisia rikoksia todettiin tapahtuneen useiden eri poliisilaitosten alueilla ja yhteenlaskettuna niitä todettiin olevan jopa kymmeniä. Poliisi pääsi epäiltyjen tekijöiden jäljille omien tutkimustulostensa perusteella.",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Helsingin poliisin vuosi 2026: tehtävämäärät, kokaiinitakavarikot ja nuorten pahoinpitelyrikokset kasvussa",
-      "link": "https://poliisi.fi/-/helsingin-poliisin-vuosi-2026-tehtavamaarat-kokaiinitakavarikot-ja-nuorten-pahoinpitelyrikokset-kasvussa",
-      "source": "Helsingin poliisilaitos",
-      "date": "2026-11-27T07:00:00+00:00",
-      "region": "Helsinki",
-      "description": "Helsingin poliisille tuli tammi–lokakuussa 142 419 hälytystehtävää, mikä on 4,8 prosenttia enemmän kuin vuotta aiemmin. Kiireellisimpien A-luokan tehtävien määrä kasvoi 14,3 prosenttia ja oli 10 296. Kasvaneesta tehtävämäärästä huolimatta poliisi on saapunut kiireellisimmille tehtäville aiempaa nopeammin. Poliisi kohdentaa jatkuvasti näkyvää ja jalkautuvaa valvontaa häiriökohteisiin. Järjestyksenvalvontatehtävien määrä kasvoi 26,6 prosenttia viime vuodesta. Maassaolon edellytysten tarkastuksia tehtiin 56,3 prosenttia enemmän. Maasta poistamisia tehtiin 902, mikä on 17 prosenttia enemmän kuin vuotta aiemmin. Poliisin tietoon tuli tammi–lokakuussa 80 606 rikoslakirikosta, 3,1 prosenttia enemmän kuin viime vuoden vastaavana aikana. Rikosten selvitystaso oli 52,4 prosenttia. Lapsiin kohdistuvien rikosten kiireellisten esitutkintojen määrä kasvoi 21,4 prosenttia. Samalla niiden keskimääräinen",
-      "municipality": "Helsinki",
-      "province": "Uusimaa"
     }
   ],
   "sources": [
@@ -2935,7 +2935,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1132,
+  "newly_fetched": 1032,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2957,33 +2957,33 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lapin poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Kaakkois-Suomen poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Keskusrikospoliisi",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Lapin poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -2993,7 +2993,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3068,12 +3068,12 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Uudenmaan",
-      "Kaakkois-Suomen"
+      "Itä-Suomen",
+      "Lapin"
     ],
     "police_missing": [
-      "Itä-Suomen",
-      "Lapin",
+      "Itä-Uudenmaan",
+      "Kaakkois-Suomen",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
@@ -3109,9 +3109,9 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-27T01:44:37.876354+00:00",
+  "window_start": "2026-11-27T07:48:04.095844+00:00",
   "source_counts_30d": {
-    "Helsingin poliisilaitos": 10,
+    "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
     "Itä-Suomen poliisilaitos": 22,
@@ -3125,7 +3125,7 @@
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,
-    "Keski-Suomen pelastuslaitos": 61,
+    "Keski-Suomen pelastuslaitos": 62,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 1,
