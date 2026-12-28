@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-28T10:34:43.701169+00:00",
+  "updated": "2026-12-28T21:08:25.551458+00:00",
   "items": [
+    {
+      "title": "Vantaalla kadonnut 15-vuotias tyttö on löytynyt",
+      "link": "https://www.is.fi/kotimaa/art-2000012506864.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T20:19:00+00:00",
+      "region": "Vantaa",
+      "description": "",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72619478/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-28T18:00:35+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Vantaalla kadonnut tyttö",
+      "link": "https://poliisi.fi/-/vantaalla-kadonnut-tytto-1",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-28T18:00:00+00:00",
+      "region": "Vantaa",
+      "description": "Tyttö on nähty viimeksi noin kello 11.30",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keminmaassa kadonnut mies löytyi kuolleena",
+      "link": "https://www.is.fi/kotimaa/art-2000012501927.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T13:36:00+00:00",
+      "region": "Keminmaa",
+      "description": "",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
+    },
+    {
+      "title": "Keminmaassa kadonnut mies on löytynyt",
+      "link": "https://poliisi.fi/-/keminmaassa-kadonnut-mies-on-loytynyt",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-28T13:28:00+00:00",
+      "region": "Keminmaa",
+      "description": "Keminmaassa kadonnut mies on löytynyt",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
+    },
+    {
+      "title": "Kuollut ihminen löytyi kesken tulipalon sammutustöiden Eurajoella",
+      "link": "https://www.is.fi/kotimaa/art-2000012506231.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T13:23:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Joulun pyhinä poliisia työllistivät metelikeikat, riidat ja lähisuhdeväkivalta",
+      "link": "https://poliisi.fi/-/joulun-pyhina-poliisia-tyollistivat-metelikeikat-riidat-ja-lahisuhdevakivalta",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-28T11:51:00+00:00",
+      "region": "",
+      "description": "Joulun ajan vietto ei kaikkien osalta sujunut rauhallisesti, vaan poliisille riitti reippaasti töitä Itä-Uudenmaan poliisilaitoksen alueella.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Risteilyohjus raivattiin – missä räjähdyskuoppa?",
+      "link": "https://www.is.fi/kotimaa/art-2000012505257.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T11:30:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Yksi loukkaantui vakavasti kolarissa Savonlinnassa",
       "link": "https://www.is.fi/kotimaa/art-2000012505226.html",

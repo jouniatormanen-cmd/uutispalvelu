@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-28T10:34:43.701169+00:00",
+  "updated": "2026-12-28T21:08:25.551458+00:00",
   "items": [
+    {
+      "title": "Vantaalla kadonnut 15-vuotias tyttö on löytynyt",
+      "link": "https://www.is.fi/kotimaa/art-2000012506864.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T20:19:00+00:00",
+      "region": "Vantaa",
+      "description": "",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72619478/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-28T18:00:35+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Vantaalla kadonnut tyttö",
+      "link": "https://poliisi.fi/-/vantaalla-kadonnut-tytto-1",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-28T18:00:00+00:00",
+      "region": "Vantaa",
+      "description": "Tyttö on nähty viimeksi noin kello 11.30",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keminmaassa kadonnut mies löytyi kuolleena",
+      "link": "https://www.is.fi/kotimaa/art-2000012501927.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T13:36:00+00:00",
+      "region": "Keminmaa",
+      "description": "",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
+    },
+    {
+      "title": "Keminmaassa kadonnut mies on löytynyt",
+      "link": "https://poliisi.fi/-/keminmaassa-kadonnut-mies-on-loytynyt",
+      "source": "Lapin poliisilaitos",
+      "date": "2026-12-28T13:28:00+00:00",
+      "region": "Keminmaa",
+      "description": "Keminmaassa kadonnut mies on löytynyt",
+      "municipality": "Keminmaa",
+      "province": "Lappi"
+    },
+    {
+      "title": "Kuollut ihminen löytyi kesken tulipalon sammutustöiden Eurajoella",
+      "link": "https://www.is.fi/kotimaa/art-2000012506231.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T13:23:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Joulun pyhinä poliisia työllistivät metelikeikat, riidat ja lähisuhdeväkivalta",
+      "link": "https://poliisi.fi/-/joulun-pyhina-poliisia-tyollistivat-metelikeikat-riidat-ja-lahisuhdevakivalta",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-28T11:51:00+00:00",
+      "region": "",
+      "description": "Joulun ajan vietto ei kaikkien osalta sujunut rauhallisesti, vaan poliisille riitti reippaasti töitä Itä-Uudenmaan poliisilaitoksen alueella.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Risteilyohjus raivattiin – missä räjähdyskuoppa?",
+      "link": "https://www.is.fi/kotimaa/art-2000012505257.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-28T11:30:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Yksi loukkaantui vakavasti kolarissa Savonlinnassa",
       "link": "https://www.is.fi/kotimaa/art-2000012505226.html",
@@ -2870,36 +2950,6 @@
       "description": "Rattijuoppoja poliisin haaviin Oulun poliisilaitoksen alueella",
       "municipality": "Oulu",
       "province": "Pohjois-Pohjanmaa"
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72545393/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-28T17:29:20+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Viisi alaikäistä loukkantunut – vakava onnettomuus Kemijärvellä",
-      "link": "https://www.is.fi/kotimaa/art-2000012444112.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-28T12:05:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Vakava liikenneonnettomuus Kemijärvellä",
-      "link": "https://poliisi.fi/-/vakava-liikenneonnettomuus-kemijarvella-2",
-      "source": "Lapin poliisilaitos",
-      "date": "2026-11-28T11:57:00+00:00",
-      "region": "",
-      "description": "Vakava liikenneonnettomuus Kemijärvellä",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2925,7 +2975,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1132,
+  "newly_fetched": 1232,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2959,21 +3009,21 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Keskusrikospoliisi",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
     },
     {
-      "source": "Lapin poliisilaitos",
+      "source": "Keskusrikospoliisi",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
+    },
+    {
+      "source": "Lapin poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3059,11 +3109,11 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan"
+      "Itä-Uudenmaan",
+      "Kaakkois-Suomen",
+      "Lapin"
     ],
     "police_missing": [
-      "Kaakkois-Suomen",
-      "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
@@ -3099,13 +3149,13 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-28T10:34:43.701169+00:00",
+  "window_start": "2026-11-28T21:08:25.551458+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
     "Itä-Suomen poliisilaitos": 23,
-    "Itä-Uudenmaan poliisilaitos": 2,
+    "Itä-Uudenmaan poliisilaitos": 4,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 8,
@@ -3121,6 +3171,6 @@
     "Pirkanmaan pelastuslaitos": 1,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 105
+    "Ilta-Sanomat": 108
   }
 }
