@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-29T11:38:13.857956+00:00",
+  "updated": "2026-12-29T19:06:59.457072+00:00",
   "items": [
+    {
+      "title": "Pakettiauto ja henkilöauto nokkakolarissa Lumijoella – kaksi sairaalaan",
+      "link": "https://www.is.fi/oulun-seutu/art-2000012509374.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-29T18:12:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72620930/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-29T17:00:30+00:00",
+      "region": "",
+      "description": "Kooste Keski-Suomen pelastuslaitoksen hälytystehtävistä kuluneen 12 tunnin aikana.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Nokkakolari katkaisi liikenteen Nelostiellä",
+      "link": "https://www.is.fi/kotimaa/art-2000012508504.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-29T13:51:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Alajärvellä kadonnut mies löytyi – sivullisen apu ratkaisi",
       "link": "https://www.is.fi/kotimaa/art-2000012507138.html",
@@ -2930,56 +2960,6 @@
       "description": "Yhdelle miehelle 2 rattijuopumusepäilyä tunnin sisällä",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Puukotus Turussa – yksi sairaalaan",
-      "link": "https://www.is.fi/kotimaa/art-2000012445649.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-29T18:55:00+00:00",
-      "region": "Turku",
-      "description": "",
-      "municipality": "Turku",
-      "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "8-vuotias Vilja Eerika murhattiin prinsessa­tiara päässään – äiti­puoli laulaa nyt karaokea ja isä opiskeli uuden ammatin Lapissa",
-      "link": "https://www.is.fi/kotimaa/art-2000012356572.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-29T16:01:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Mies kuoli liikenne­onnettomuudessa Pieksä­mäellä",
-      "link": "https://www.is.fi/kotimaa/art-2000012445418.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-29T15:31:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72545690/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-29T15:26:05+00:00",
-      "region": "",
-      "description": "Kannonkoskella varastokäytössä olevan navetan lisälämmittimen poistoputken läpivienti seinässä alkoi kyteä 29.11.2026. Henkilö- tai merkittäviä materiaalivahinkoja ei syntynyt. Pelastuslaitos purki seinää varmistaakseen palon leviämättömyyden. Paikalle hälytettiin 9 yksikköä, joista 3 kävi kohteessa.",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Yksi ihminen kuoli rakennuspalossa Koski TL:ssä",
-      "link": "https://poliisi.fi/-/yksi-ihminen-kuoli-rakennuspalossa-koski-tl-ssa",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-11-29T12:37:00+00:00",
-      "region": "Koski Tl",
-      "description": "Yksi ihminen kuoli rakennuspalossa Koski TL:ssä",
-      "municipality": "Koski Tl",
-      "province": "Varsinais-Suomi"
     }
   ],
   "sources": [
@@ -3005,7 +2985,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1332,
+  "newly_fetched": 1532,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3033,21 +3013,21 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3063,7 +3043,7 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3087,9 +3067,9 @@
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3139,16 +3119,16 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Lapin",
-      "Lounais-Suomen",
-      "Oulun",
-      "Sisä-Suomen"
-    ],
-    "police_missing": [
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
+      "Lapin",
+      "Lounais-Suomen",
+      "Oulun"
+    ],
+    "police_missing": [
       "Länsi-Uudenmaan",
-      "Pohjanmaan"
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3179,7 +3159,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-29T11:38:13.857956+00:00",
+  "window_start": "2026-11-29T19:06:59.457072+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3189,7 +3169,7 @@
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 7,
-    "Lounais-Suomen poliisilaitos": 21,
+    "Lounais-Suomen poliisilaitos": 20,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 18,
     "Pohjanmaan poliisilaitos": 10,
@@ -3201,6 +3181,6 @@
     "Pirkanmaan pelastuslaitos": 1,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 3,
-    "Ilta-Sanomat": 110
+    "Ilta-Sanomat": 109
   }
 }
