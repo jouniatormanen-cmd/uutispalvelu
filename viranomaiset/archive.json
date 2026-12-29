@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-29T03:39:56.876031+00:00",
+  "updated": "2026-12-29T11:38:13.857956+00:00",
   "items": [
+    {
+      "title": "Alajärvellä kadonnut mies löytyi – sivullisen apu ratkaisi",
+      "link": "https://www.is.fi/kotimaa/art-2000012507138.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-29T09:48:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Sudet tappoivat Outin Niisku-koiran koti­pihassa",
+      "link": "https://www.is.fi/kotimaa/art-2000012507189.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-29T08:59:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi kaipaa yhä havaintoja Helsingissä kadonneesta miehestä",
+      "link": "https://poliisi.fi/-/poliisi-kaipaa-yha-havaintoja-helsingissa-kadonneesta-miehesta",
+      "source": "Helsingin poliisilaitos",
+      "date": "2026-12-29T08:33:00+00:00",
+      "region": "Helsinki",
+      "description": "Helsingin poliisi etsii kadonnutta 28-vuotiasta miestä. Hänet on nähty viimeksi varmasti lokakuussa 2026 pääkaupunkiseudulla. Poliisi pyysi ensimmäisen kerran kansalaisten havaintoja kadonneesta marraskuussa . Kadonnut henkilö on noin 180 senttimetriä pitkä ja ruumiinrakenteeltaan hoikka. Hänellä on lyhyet hiukset. Mies voi liikkua missä päin Suomea tahansa. Havainnot kadonneesta henkilöstä voi lähettää joko sähköpostilla kadonneet.helsinki@poliisi.fi tai puhelimitse/tekstiviestillä 0469224651. Numeroon voi lähettää myös WhatsApp-viestejä. Kadonneen kuva ]]>",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72619877/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-29T05:14:22+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Vantaalla kadonnut 15-vuotias tyttö on löytynyt",
       "link": "https://www.is.fi/kotimaa/art-2000012506864.html",
@@ -62,6 +102,16 @@
       "province": ""
     },
     {
+      "title": "Eurajoen rakennuspalossa kuoli yksi ihminen",
+      "link": "https://poliisi.fi/-/eurajoen-rakennuspalossa-kuoli-yksi-ihminen",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-28T12:58:00+00:00",
+      "region": "",
+      "description": "Eurajoen rakennuspalossa kuoli yksi ihminen",
+      "municipality": "",
+      "province": ""
+    },
+    {
       "title": "Joulun pyhinä poliisia työllistivät metelikeikat, riidat ja lähisuhdeväkivalta",
       "link": "https://poliisi.fi/-/joulun-pyhina-poliisia-tyollistivat-metelikeikat-riidat-ja-lahisuhdevakivalta",
       "source": "Itä-Uudenmaan poliisilaitos",
@@ -110,6 +160,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Oulussa vahingonteko ja varkauden yritys",
+      "link": "https://poliisi.fi/-/oulussa-vahingonteko-ja-varkauden-yritys",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-28T02:42:00+00:00",
+      "region": "Oulu",
+      "description": "Oulussa vahingonteko ja varkauden yritys",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
     },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -170,6 +230,16 @@
       "description": "",
       "municipality": "",
       "province": ""
+    },
+    {
+      "title": "Kolmen auton kolari Pudasjärvellä",
+      "link": "https://poliisi.fi/-/kolmen-auton-kolari-pudasjarvella",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-27T02:07:00+00:00",
+      "region": "Kolari",
+      "description": "Kolmen auton kolari Pudasjärvellä",
+      "municipality": "Kolari",
+      "province": "Lappi"
     },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
