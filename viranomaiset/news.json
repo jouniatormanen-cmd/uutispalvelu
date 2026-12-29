@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:08:25.551458+00:00",
+  "updated": "2026-12-29T03:39:56.876031+00:00",
   "items": [
     {
       "title": "Vantaalla kadonnut 15-vuotias tyttö on löytynyt",
@@ -2940,16 +2940,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Rattijuoppoja poliisin haaviin Oulun poliisilaitoksen alueella",
-      "link": "https://poliisi.fi/-/rattijuoppoja-poliisin-haaviin-oulun-poliisilaitoksen-alueella",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-29T03:27:00+00:00",
-      "region": "Oulu",
-      "description": "Rattijuoppoja poliisin haaviin Oulun poliisilaitoksen alueella",
-      "municipality": "Oulu",
-      "province": "Pohjois-Pohjanmaa"
     }
   ],
   "sources": [
@@ -2975,7 +2965,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1232,
+  "newly_fetched": 1032,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3009,9 +2999,9 @@
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3021,9 +3011,9 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3109,11 +3099,11 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan",
-      "Kaakkois-Suomen",
-      "Lapin"
+      "Itä-Uudenmaan"
     ],
     "police_missing": [
+      "Kaakkois-Suomen",
+      "Lapin",
       "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
@@ -3149,7 +3139,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-28T21:08:25.551458+00:00",
+  "window_start": "2026-11-29T03:39:56.876031+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3161,7 +3151,7 @@
     "Lapin poliisilaitos": 8,
     "Lounais-Suomen poliisilaitos": 20,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 17,
+    "Oulun poliisilaitos": 16,
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,
