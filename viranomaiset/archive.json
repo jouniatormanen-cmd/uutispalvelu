@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-30T07:15:04.934665+00:00",
+  "updated": "2026-12-30T15:12:44.277038+00:00",
   "items": [
+    {
+      "title": "Epäilty väkivaltarikos Tampereella",
+      "link": "https://poliisi.fi/-/epailty-vakivaltarikos-tampereella",
+      "source": "Sisä-Suomen poliisilaitos",
+      "date": "2026-12-30T13:58:00+00:00",
+      "region": "Tampere",
+      "description": "Epäilty väkivaltarikos Tampereella",
+      "municipality": "Tampere",
+      "province": "Pirkanmaa"
+    },
+    {
+      "title": "Kaksi ratikkaa törmäsi Helsingissä",
+      "link": "https://www.is.fi/kotimaa/art-2000012511613.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-30T13:33:00+00:00",
+      "region": "Helsinki",
+      "description": "",
+      "municipality": "Helsinki",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Joulukuussa yli 500 tietomurtoilmoitusta – Traficomin Kyberturvallisuuskeskus kehottaa tehostamaan suojautumista",
+      "link": "https://www.traficom.fi/fi/uutiset/joulukuussa-yli-500-tietomurtoilmoitusta-traficomin-kyberturvallisuuskeskus-kehottaa-tehostamaan-suojautumista?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "source": "Traficom – kyberturvallisuus",
+      "date": "2026-12-30T10:19:35+00:00",
+      "region": "",
+      "description": "Tietomurtoilmoitusten määrä on kasvanut voimakkaasti vuoden 2026 aikana. Traficom muistuttaa organisaatioita ennakoinnin ja nopean reagoinnin merkityksestä.",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Uudenvuoden sää on niin surkea, että nyt varoitetaan jo tulvista",
+      "link": "https://www.is.fi/kotimaa/art-2000012509695.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-30T09:00:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Ilotulitevarkaudet epäonnistuivat Naantalissa ja Raisiossa",
+      "link": "https://poliisi.fi/-/ilotulitevarkaudet-epaonnistuivat-naantalissa-ja-raisiossa",
+      "source": "Lounais-Suomen poliisilaitos",
+      "date": "2026-12-30T08:27:00+00:00",
+      "region": "",
+      "description": "Ilotulitevarkaudet epäonnistuivat Naantalissa ja Raisiossa",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Poliisi pyytää havaintoja kadonneesta miehestä Oulussa",
+      "link": "https://poliisi.fi/-/poliisi-pyytaa-havaintoja-kadonneesta-miehesta-oulussa-1",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-30T06:45:00+00:00",
+      "region": "Oulu",
+      "description": "Poliisi pyytää havaintoja kadonneesta miehestä Oulussa",
+      "municipality": "Oulu",
+      "province": "Pohjois-Pohjanmaa"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos mediatiedote",
       "link": "https://www.sttinfo.fi/tiedote/72621227/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
