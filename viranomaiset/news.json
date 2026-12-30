@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:06:59.457072+00:00",
+  "updated": "2026-12-30T00:31:25.529614+00:00",
   "items": [
     {
       "title": "Pakettiauto ja henkilöauto nokkakolarissa Lumijoella – kaksi sairaalaan",
@@ -2985,7 +2985,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1532,
+  "newly_fetched": 1531,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3037,9 +3037,9 @@
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3049,9 +3049,9 @@
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
@@ -3061,15 +3061,15 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3098,7 +3098,7 @@
     {
       "source": "Traficom – tieliikenne",
       "status": "toimii",
-      "fetched": 375,
+      "fetched": 374,
       "feeds_checked": 1
     },
     {
@@ -3122,13 +3122,13 @@
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
-      "Lounais-Suomen",
-      "Oulun"
+      "Sisä-Suomen"
     ],
     "police_missing": [
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
-      "Pohjanmaan",
-      "Sisä-Suomen"
+      "Oulun",
+      "Pohjanmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3159,7 +3159,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-29T19:06:59.457072+00:00",
+  "window_start": "2026-11-30T00:31:25.529614+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
