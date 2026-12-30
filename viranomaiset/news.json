@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T15:12:44.277038+00:00",
+  "updated": "2026-12-30T21:20:28.247191+00:00",
   "items": [
+    {
+      "title": "Poliisi: Kouvolan ampuminen oli poikkeuksellisen törkeä",
+      "link": "https://www.is.fi/kotimaa/art-2000012512194.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-30T18:27:00+00:00",
+      "region": "Kouvola",
+      "description": "",
+      "municipality": "Kouvola",
+      "province": "Kymenlaakso"
+    },
     {
       "title": "Epäilty väkivaltarikos Tampereella",
       "link": "https://poliisi.fi/-/epailty-vakivaltarikos-tampereella",
@@ -112,6 +122,16 @@
       "province": ""
     },
     {
+      "title": "Alajärven Lehtimäellä kadonnut mies on löytynyt",
+      "link": "https://poliisi.fi/-/alajarven-lehtimaella-kadonnut-mies-on-loytynyt",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-29T09:35:00+00:00",
+      "region": "",
+      "description": "Alajärven Lehtimäellä kadonnut mies on löytynyt",
+      "municipality": "",
+      "province": ""
+    },
+    {
       "title": "Sudet tappoivat Outin Niisku-koiran koti­pihassa",
       "link": "https://www.is.fi/kotimaa/art-2000012507189.html",
       "source": "Ilta-Sanomat",
@@ -130,6 +150,16 @@
       "description": "Helsingin poliisi etsii kadonnutta 28-vuotiasta miestä. Hänet on nähty viimeksi varmasti lokakuussa 2026 pääkaupunkiseudulla. Poliisi pyysi ensimmäisen kerran kansalaisten havaintoja kadonneesta marraskuussa . Kadonnut henkilö on noin 180 senttimetriä pitkä ja ruumiinrakenteeltaan hoikka. Hänellä on lyhyet hiukset. Mies voi liikkua missä päin Suomea tahansa. Havainnot kadonneesta henkilöstä voi lähettää joko sähköpostilla kadonneet.helsinki@poliisi.fi tai puhelimitse/tekstiviestillä 0469224651. Numeroon voi lähettää myös WhatsApp-viestejä. Kadonneen kuva ]]>",
       "municipality": "Helsinki",
       "province": "Uusimaa"
+    },
+    {
+      "title": "Poliisi etsi Alajärven Lehtimäellä kadonnutta miestä",
+      "link": "https://poliisi.fi/-/poliisi-etsii-alajarven-lehtimaella-kadonnutta-miesta",
+      "source": "Pohjanmaan poliisilaitos",
+      "date": "2026-12-29T06:15:00+00:00",
+      "region": "",
+      "description": "Poliisi etsii Alajärven Lehtimäellä kadonnutta miestä",
+      "municipality": "",
+      "province": ""
     },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
@@ -2930,26 +2960,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72549485/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-30T17:07:12+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Mies kuoli vakavassa kolarissa Pöytyällä",
-      "link": "https://www.is.fi/kotimaa/art-2000012447661.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-11-30T16:18:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2975,7 +2985,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1633,
+  "newly_fetched": 1333,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2997,15 +3007,15 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3021,9 +3031,9 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
@@ -3033,33 +3043,33 @@
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
-    },
-    {
-      "source": "Sisä-Suomen poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
+    },
+    {
+      "source": "Poliisihallitus",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
+    },
+    {
+      "source": "Sisä-Suomen poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3108,17 +3118,17 @@
     "police_active": [
       "Helsingin",
       "Hämeen",
-      "Itä-Suomen",
-      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lapin",
       "Lounais-Suomen",
-      "Oulun",
-      "Sisä-Suomen"
+      "Pohjanmaan"
     ],
     "police_missing": [
+      "Itä-Suomen",
+      "Itä-Uudenmaan",
+      "Lapin",
       "Länsi-Uudenmaan",
-      "Pohjanmaan"
+      "Oulun",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3149,7 +3159,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-30T15:12:44.277038+00:00",
+  "window_start": "2026-11-30T21:20:28.247191+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3162,10 +3172,10 @@
     "Lounais-Suomen poliisilaitos": 18,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 18,
-    "Pohjanmaan poliisilaitos": 10,
+    "Pohjanmaan poliisilaitos": 12,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 8,
-    "Keski-Suomen pelastuslaitos": 64,
+    "Keski-Suomen pelastuslaitos": 63,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 1,
