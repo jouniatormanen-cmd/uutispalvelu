@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T00:31:25.529614+00:00",
+  "updated": "2026-12-30T07:15:04.934665+00:00",
   "items": [
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72621227/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2026-12-30T05:00:47+00:00",
+      "region": "",
+      "description": "Kooste Keski-Suomen pelastuslaitoksen alueella olleista hälytystehtävistä edellisen 12 tunnin aikana.",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Pakettiauto ja henkilöauto nokkakolarissa Lumijoella – kaksi sairaalaan",
       "link": "https://www.is.fi/oulun-seutu/art-2000012509374.html",
@@ -2940,26 +2950,6 @@
       "description": "",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos mediatiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72546284/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-11-30T05:16:04+00:00",
-      "region": "",
-      "description": "Keski-Suomen pelastuslaitoksen tehtävät 29.11.2026 19.00-30.11.2026 07.00",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Yhdelle miehelle 2 rattijuopumusepäilyä tunnin sisällä",
-      "link": "https://poliisi.fi/-/yhdelle-miehelle-2-rattijuopumusepailya-tunnin-sisalla",
-      "source": "Oulun poliisilaitos",
-      "date": "2026-11-30T02:47:00+00:00",
-      "region": "",
-      "description": "Yhdelle miehelle 2 rattijuopumusepäilyä tunnin sisällä",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2985,7 +2975,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1531,
+  "newly_fetched": 1231,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3025,25 +3015,25 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lapin poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lounais-Suomen poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
+      "source": "Lapin poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
+    },
+    {
+      "source": "Lounais-Suomen poliisilaitos",
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
+    },
+    {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 403: Forbidden",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
@@ -3061,15 +3051,15 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3121,14 +3111,14 @@
       "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lapin",
-      "Sisä-Suomen"
+      "Lounais-Suomen"
     ],
     "police_missing": [
-      "Lounais-Suomen",
+      "Lapin",
       "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan"
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3159,7 +3149,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-11-30T00:31:25.529614+00:00",
+  "window_start": "2026-11-30T07:15:04.934665+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 10,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3171,7 +3161,7 @@
     "Lapin poliisilaitos": 7,
     "Lounais-Suomen poliisilaitos": 20,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 18,
+    "Oulun poliisilaitos": 17,
     "Pohjanmaan poliisilaitos": 10,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 7,
