@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:48:20.289816+00:00",
+  "updated": "2026-12-31T08:45:12.190703+00:00",
   "items": [
     {
       "title": "Poliisi: Kouvolan ampuminen oli poikkeuksellisen törkeä",
@@ -2940,26 +2940,6 @@
       "description": "",
       "municipality": "Vantaa",
       "province": "Uusimaa"
-    },
-    {
-      "title": "Varo uutta huijausta - rikollinen voi käyttää maksukorttiasi etänä",
-      "link": "https://poliisi.fi/-/varo-uutta-huijausta-rikollinen-voi-kayttaa-maksukorttiasi-etana",
-      "source": "Itä-Suomen poliisilaitos",
-      "date": "2026-12-01T07:49:00+00:00",
-      "region": "",
-      "description": "Varo uutta huijausta - rikollinen voi käyttää maksukorttiasi etänä",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72550131/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-12-01T05:14:14+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2985,7 +2965,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1033,
+  "newly_fetched": 1233,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3031,15 +3011,15 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3119,12 +3099,12 @@
       "Helsingin",
       "Hämeen",
       "Itä-Suomen",
-      "Itä-Uudenmaan"
+      "Itä-Uudenmaan",
+      "Lapin",
+      "Lounais-Suomen"
     ],
     "police_missing": [
       "Kaakkois-Suomen",
-      "Lapin",
-      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
@@ -3159,12 +3139,12 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-12-01T01:48:20.289816+00:00",
+  "window_start": "2026-12-01T08:45:12.190703+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 9,
     "Poliisi – valtakunnallinen RSS": 0,
     "Hämeen poliisilaitos": 6,
-    "Itä-Suomen poliisilaitos": 21,
+    "Itä-Suomen poliisilaitos": 20,
     "Itä-Uudenmaan poliisilaitos": 4,
     "Kaakkois-Suomen poliisilaitos": 7,
     "Keskusrikospoliisi": 1,
@@ -3175,7 +3155,7 @@
     "Pohjanmaan poliisilaitos": 12,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 8,
-    "Keski-Suomen pelastuslaitos": 63,
+    "Keski-Suomen pelastuslaitos": 62,
     "Helsingin pelastuslaitos": 4,
     "Ilmatieteen laitos": 1,
     "Pirkanmaan pelastuslaitos": 1,
