@@ -1,63 +1,56 @@
 {
-  "updated": "2026-12-30T21:20:20.759662+00:00",
+  "updated": "2026-12-31T01:48:14.133944+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, ke 20.12 - to 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.19916972942312685791762510097100379933.xml",
-      "description": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-30T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Paikoin maan etelä- ja keskiosa, su 8.00 - 21.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.292575304238181324934592753371080245644.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % sunnuntaiaamusta sunnuntai-iltaan lumi- tai räntäsateen vuoksi.",
-      "starts": null,
-      "expires": "2027-01-03T19:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Selkämeri, pe 5.00 - 14.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.298276436352583621131550279040932926266.xml",
-      "description": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 40 % perjantaina aamulla ja päivällä.",
-      "starts": null,
-      "expires": "2027-01-01T12:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Etelä-Lappi, pe 9.00 - la 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.220548750944847736490114943718596866500.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantaiaamusta perjantain ja lauantain väliseen yöhön lumisateen vuoksi.",
-      "starts": null,
-      "expires": "2027-01-01T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Keski-Suomi ja Etelä-Pohjanmaa, to 22.00 - pe 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.79195900421398836197155943826610115930.xml",
-      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % torstain ja perjantain välisenä yönä lumi- tai räntäsateen vuoksi.",
-      "starts": null,
-      "expires": "2026-12-31T22:00:00+00:00"
-    },
-    {
-      "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, pe 2.00 - 5.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.292398610612524574541612976618554640320.xml",
-      "description": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % torstain ja perjantain välisenä yönä.",
-      "starts": null,
-      "expires": "2027-01-01T03:00:00+00:00"
-    },
-    {
       "title": "Keltainen liikennesää: Paikoin maan itäosa sekä Lappi, pe 14.00 - la 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.15108245886243054752375065974121341373.xml",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.15108245886243054752375065974121341373.xml",
       "description": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantaipäivästä perjantain ja lauantain väliseen yöhön lumisateen vuoksi.",
       "starts": null,
       "expires": "2027-01-01T22:00:00+00:00"
     },
     {
-      "title": "Keltainen liikennesää: Lappi, la 0.00 - 14.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-30/18-12-12Z/2.49.0.1.246.0.0.2026.31428732.167892985029375676994799840730576148301.xml",
+      "title": "Keltainen tuulivaroitus merelle: Selkämeri, pe 5.00 - 14.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.298276436352583621131550279040932926266.xml",
+      "description": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 40 % perjantaina aamulla ja päivällä.",
+      "starts": null,
+      "expires": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Maan itä- ja paikoin länsiosa, su 0.00 - 14.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.292575304238181324934592753371080245644.xml",
+      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään lumi- tai räntäsateen vuoksi.",
+      "starts": null,
+      "expires": "2027-01-03T12:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Etelä-Lappi, pe 9.00 - la 0.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.220548750944847736490114943718596866500.xml",
+      "description": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantaiaamusta perjantain ja lauantain väliseen yöhön lumisateen vuoksi.",
+      "starts": null,
+      "expires": "2027-01-01T22:00:00+00:00"
+    },
+    {
+      "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, pe 2.00 - 5.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.292398610612524574541612976618554640320.xml",
+      "description": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % torstain ja perjantain välisenä yönä.",
+      "starts": null,
+      "expires": "2027-01-01T03:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Lappi, la 0.00 - 12.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.167892985029375676994799840730576148301.xml",
       "description": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantain ja lauantain välisestä yöstä lauantaipäivään lumisateen vuoksi.",
       "starts": null,
-      "expires": "2027-01-02T12:00:00+00:00"
+      "expires": "2027-01-02T10:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Etelä-Karjala sekä paikoin maan keskiosa, to 22.00 - pe 2.00",
+      "link": "https://alerts.fmi.fi/cap/2026/12-30/22-01-49Z/2.49.0.1.246.0.0.2026.31442509.338939627225630967019771156755122229933.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi illalla ja yöllä lumi- tai räntäsateen vuoksi.",
+      "starts": null,
+      "expires": "2027-01-01T00:00:00+00:00"
     }
   ]
 }
