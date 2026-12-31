@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-31T08:45:12.190703+00:00",
+  "updated": "2026-12-31T16:48:09.370971+00:00",
   "items": [
+    {
+      "title": "Epäilty henkirikos yleisellä paikalla Vantaalla – noin 30-vuotias mies otettu kiinni",
+      "link": "https://www.is.fi/kotimaa/art-2000012512900.html",
+      "source": "Ilta-Sanomat",
+      "date": "2026-12-31T16:36:00+00:00",
+      "region": "Vantaa",
+      "description": "",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Poliisi on jatkanut Vantaan epäillyn tapon selvittämistä",
+      "link": "https://poliisi.fi/-/poliisi-on-jatkanut-vantaan-epaillyn-tapon-selvittamista",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-31T16:20:00+00:00",
+      "region": "Vantaa",
+      "description": "Tapahtuneen mahdollisia silminnäkijöitä pyydetään olemaan yhteydessä Itä-Uudenmaan poliisiin.",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Epäilty henkirikos Vantaalla",
+      "link": "https://poliisi.fi/-/epailty-henkirikos-vantaalla-1",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-31T13:03:00+00:00",
+      "region": "Vantaa",
+      "description": "Itä-Uudenmaan poliisi tutkii epäiltyä henkirikosta Vantaan Havukoskella.",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Epäilty väkivaltarikos Vantaan Havukoskella",
+      "link": "https://poliisi.fi/-/epailty-vakivaltarikos-vantaan-havukoskella",
+      "source": "Itä-Uudenmaan poliisilaitos",
+      "date": "2026-12-31T11:40:00+00:00",
+      "region": "Vantaa",
+      "description": "Itä-Uudenmaan poliisi sai 31.12. ilmoituksen Vantaan Havukoskella tapahtuneesta vakavasta väkivaltarikoksesta.",
+      "municipality": "Vantaa",
+      "province": "Uusimaa"
+    },
+    {
+      "title": "Henkilöauto törmäsi pyöräkoneen perään ja rakettien ampujat työllistivät poliisia jälleen",
+      "link": "https://poliisi.fi/-/henkiloauto-tormasi-pyorakoneen-peraan-ja-rakettien-ampujat-tyollistivat-poliisia-jalleen",
+      "source": "Oulun poliisilaitos",
+      "date": "2026-12-31T03:14:00+00:00",
+      "region": "",
+      "description": "Henkilöauto törmäsi pyöräkoneen perään ja rakettien ampujat työllistivät poliisia jälleen",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Poliisi: Kouvolan ampuminen oli poikkeuksellisen törkeä",
       "link": "https://www.is.fi/kotimaa/art-2000012512194.html",
