@@ -1,33 +1,33 @@
 {
-  "updated": "2027-01-01T02:58:05.072977+00:00",
+  "updated": "2027-01-01T10:40:36.831306+00:00",
   "source": "Ilmatieteen laitos",
   "status": "ok",
   "items": [
     {
-      "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, pe 23.00 - la 4.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-31/22-10-14Z/2.49.0.1.246.0.0.2026.31529414.26909491973185379197307255585287726082.xml",
-      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta yöllä 15 m/s.",
-      "starts": null,
-      "expires": "2027-01-02T02:00:00+00:00"
-    },
-    {
-      "title": "Keltainen liikennesää: Paikoin koko maa, pe 12.00 - la 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-31/22-10-14Z/2.49.0.1.246.0.0.2026.31529414.260551732288270742513909831736560119477.xml",
-      "description": "Liikennesää: Ajokeli muuttuu huonoksi keskipäivästä alkaen lumi- tai räntäsateen vuoksi.",
+      "title": "Keltainen liikennesää: Pohjois-Lappi sekä paikoin maan itäosa, pe 16.00 - la 0.00",
+      "link": "https://alerts.fmi.fi/cap/2027/01-01/09-40-07Z/2.49.0.1.246.0.0.2027.34807.73811419514274763024061329413391550024.xml",
+      "description": "Liikennesää: Ajokeli muuttuu huonoksi iltapäivästä alkaen lumisateen vuoksi.",
       "starts": null,
       "expires": "2027-01-01T22:00:00+00:00"
     },
     {
       "title": "Keltainen liikennesää: Maan pohjoisosa, la 0.00 - 14.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-31/22-10-14Z/2.49.0.1.246.0.0.2026.31529414.167892985029375676994799840730576148301.xml",
+      "link": "https://alerts.fmi.fi/cap/2027/01-01/09-40-07Z/2.49.0.1.246.0.0.2027.34807.167892985029375676994799840730576148301.xml",
       "description": "Liikennesää: Ajokeli muuttuu huonoksi keskiyöstä alkaen lumisateen vuoksi.",
       "starts": null,
       "expires": "2027-01-02T12:00:00+00:00"
     },
     {
-      "title": "Keltainen liikennesää: Pohjois-Lappi, pe 17.00 - la 0.00",
-      "link": "https://alerts.fmi.fi/cap/2026/12-31/22-10-14Z/2.49.0.1.246.0.0.2026.31529414.73811419514274763024061329413391550024.xml",
-      "description": "Liikennesää: Ajokeli muuttuu huonoksi illalla lumisateen vuoksi.",
+      "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, pe 23.00 - la 4.00",
+      "link": "https://alerts.fmi.fi/cap/2027/01-01/09-40-07Z/2.49.0.1.246.0.0.2027.34807.26909491973185379197307255585287726082.xml",
+      "description": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta yöllä 15 m/s.",
+      "starts": null,
+      "expires": "2027-01-02T02:00:00+00:00"
+    },
+    {
+      "title": "Keltainen liikennesää: Paikoin maan pohjoisosa, pe 11.40 - la 0.00",
+      "link": "https://alerts.fmi.fi/cap/2027/01-01/09-40-07Z/2.49.0.1.246.0.0.2027.34807.244556650705370609815978561422901729526.xml",
+      "description": "Liikennesää: Ajokeli on huono aluksi lumisateen vuoksi.",
       "starts": null,
       "expires": "2027-01-01T22:00:00+00:00"
     }

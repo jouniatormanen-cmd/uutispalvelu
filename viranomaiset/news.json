@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-01T02:58:12.141848+00:00",
+  "updated": "2027-01-01T10:40:44.914771+00:00",
   "items": [
+    {
+      "title": "Holtiton rakettien ampuminen piinasi Herttoniemeä – poliisi: Yli sata poistettiin paikalta",
+      "link": "https://www.is.fi/kotimaa/art-2000012513258.html",
+      "source": "Ilta-Sanomat",
+      "date": "2027-01-01T06:42:00+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos mediatiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72624164/keski-suomen-pelastuslaitos-mediatiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2027-01-01T05:26:26+00:00",
+      "region": "",
+      "description": "Mediatiedote (Keski-Suomen pelastuslaitoksen tehtäväkoonti 31.12.2026 kello 19.00-1.1.2027 kello 7.00)",
+      "municipality": "",
+      "province": ""
+    },
     {
       "title": "Poliisi etsii kadonnutta teini­poikaa Uudessa­kaupungissa",
       "link": "https://www.is.fi/kotimaa/art-2000012513270.html",
@@ -2900,36 +2920,6 @@
       "description": "Lupa- ja valvontavirasto päätti 1.12.2026 Pirkanmaan pelastustoimen työvuorovahvuuksia koskeneen valvonta-asian. Viraston mukaan palvelutaso täyttää työvuorovahvuuksien näkökulmasta lain vaatimukset.",
       "municipality": "",
       "province": ""
-    },
-    {
-      "title": "Yksi kuoli nokkakolarissa Oravaisissa – kaksi loukkaantui",
-      "link": "https://www.is.fi/kotimaa/art-2000012451665.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-02T08:33:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Yksi henkilö menehtyi ja kaksi loukkaantui nokkakolarissa Oravaisissa",
-      "link": "https://poliisi.fi/-/yksi-henkilo-menehtyi-ja-kaksi-loukkaantui-nokkakolarissa-oravaisissa",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-12-02T08:24:00+00:00",
-      "region": "",
-      "description": "Yksi henkilö menehtyi ja kaksi loukkaantui nokkakolarissa Oravaisissa",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72554645/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-12-02T05:22:34+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2955,7 +2945,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1433,
+  "newly_fetched": 1233,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2995,21 +2985,21 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
-    },
-    {
-      "source": "Lapin poliisilaitos",
       "status": "virhe: HTTP Error 429: Too Many Requests",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
-      "source": "Lounais-Suomen poliisilaitos",
+      "source": "Lapin poliisilaitos",
       "status": "toimii",
       "fetched": 100,
       "feeds_checked": 1
+    },
+    {
+      "source": "Lounais-Suomen poliisilaitos",
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
@@ -3037,9 +3027,9 @@
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3091,14 +3081,14 @@
       "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
-      "Lounais-Suomen",
-      "Sisä-Suomen"
+      "Lapin"
     ],
     "police_missing": [
-      "Lapin",
+      "Lounais-Suomen",
       "Länsi-Uudenmaan",
       "Oulun",
-      "Pohjanmaan"
+      "Pohjanmaan",
+      "Sisä-Suomen"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3129,7 +3119,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-12-02T02:58:12.141848+00:00",
+  "window_start": "2026-12-02T10:40:44.914771+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 8,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3142,7 +3132,7 @@
     "Lounais-Suomen poliisilaitos": 18,
     "Länsi-Uudenmaan poliisilaitos": 0,
     "Oulun poliisilaitos": 19,
-    "Pohjanmaan poliisilaitos": 12,
+    "Pohjanmaan poliisilaitos": 11,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 8,
     "Keski-Suomen pelastuslaitos": 62,
