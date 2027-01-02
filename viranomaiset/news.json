@@ -1,6 +1,36 @@
 {
-  "updated": "2027-01-02T12:58:34.344812+00:00",
+  "updated": "2027-01-02T18:51:40.900988+00:00",
   "items": [
+    {
+      "title": "Iso kolari Rovaniemellä – osallisina 6 ajoneuvoa",
+      "link": "https://www.is.fi/kotimaa/art-2000012515088.html",
+      "source": "Ilta-Sanomat",
+      "date": "2027-01-02T17:26:00+00:00",
+      "region": "Kolari",
+      "description": "",
+      "municipality": "Kolari",
+      "province": "Lappi"
+    },
+    {
+      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
+      "link": "https://www.sttinfo.fi/tiedote/72624956/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
+      "source": "Keski-Suomen pelastuslaitos",
+      "date": "2027-01-02T17:00:39+00:00",
+      "region": "",
+      "description": "",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Metsästysonnettomuus Ylivieskassa",
+      "link": "https://poliisi.fi/-/metsastysonnettomuus-ylivieskassa",
+      "source": "Oulun poliisilaitos",
+      "date": "2027-01-02T14:57:00+00:00",
+      "region": "Ylivieska",
+      "description": "Metsästysonnettomuus Ylivieskassa",
+      "municipality": "Ylivieska",
+      "province": "Pohjois-Pohjanmaa"
+    },
     {
       "title": "Hämeen poliisi pyytää havaintoja väkivaltarikoksesta",
       "link": "https://poliisi.fi/-/hameen-poliisi-pyytaa-havaintoja-vakivaltarikoksesta",
@@ -2890,56 +2920,6 @@
       "description": "Kadonnut 74-vuotias nainen Porissa",
       "municipality": "Pori",
       "province": "Satakunta"
-    },
-    {
-      "title": "USU: Vaaratiedotejärjestelmää testataan taas – päivä­­määrä julki",
-      "link": "https://www.is.fi/kotimaa/art-2000012455910.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-03T17:47:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
-      "link": "https://www.sttinfo.fi/tiedote/72562650/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
-      "source": "Keski-Suomen pelastuslaitos",
-      "date": "2026-12-03T16:56:22+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Pitkään kateissa ollut perhe on löytynyt Norjasta",
-      "link": "https://poliisi.fi/-/pitkaan-kateissa-ollut-perhe-on-loytynyt-norjasta",
-      "source": "Pohjanmaan poliisilaitos",
-      "date": "2026-12-03T15:58:00+00:00",
-      "region": "",
-      "description": "Pitkään kateissa ollut perhe on löytynyt Norjasta",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Nokkakolari Loimaalla – noin 80-vuotias mies kuoli",
-      "link": "https://www.is.fi/kotimaa/art-2000012455670.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-03T14:09:00+00:00",
-      "region": "Loimaa",
-      "description": "",
-      "municipality": "Loimaa",
-      "province": "Varsinais-Suomi"
-    },
-    {
-      "title": "Autoilija törmäsi jalankulkijaan Raumalla",
-      "link": "https://poliisi.fi/-/autoilija-tormasi-jalankulkijaan-raumalla",
-      "source": "Lounais-Suomen poliisilaitos",
-      "date": "2026-12-03T13:57:00+00:00",
-      "region": "Rauma",
-      "description": "Autoilija törmäsi jalankulkijaan Raumalla",
-      "municipality": "Rauma",
-      "province": "Satakunta"
     }
   ],
   "sources": [
@@ -2965,7 +2945,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 933,
+  "newly_fetched": 1833,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -2987,21 +2967,21 @@
     },
     {
       "source": "Itä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keskusrikospoliisi",
@@ -3011,45 +2991,45 @@
     },
     {
       "source": "Lapin poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lounais-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Länsi-Uudenmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "status": "virhe: HTTP Error 403: Forbidden",
       "fetched": 0,
       "feeds_checked": 0
     },
     {
       "source": "Oulun poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Pohjanmaan poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Poliisihallitus",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Keski-Suomen pelastuslaitos",
@@ -3097,18 +3077,18 @@
   "coverage": {
     "police_active": [
       "Helsingin",
-      "Hämeen"
-    ],
-    "police_missing": [
+      "Hämeen",
       "Itä-Suomen",
       "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
-      "Länsi-Uudenmaan",
       "Oulun",
       "Pohjanmaan",
       "Sisä-Suomen"
+    ],
+    "police_missing": [
+      "Länsi-Uudenmaan"
     ],
     "rescue_active": [
       "Helsingin",
@@ -3139,7 +3119,7 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-12-03T12:58:34.344812+00:00",
+  "window_start": "2026-12-03T18:51:40.900988+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 8,
     "Poliisi – valtakunnallinen RSS": 0,
@@ -3149,10 +3129,10 @@
     "Kaakkois-Suomen poliisilaitos": 6,
     "Keskusrikospoliisi": 1,
     "Lapin poliisilaitos": 7,
-    "Lounais-Suomen poliisilaitos": 19,
+    "Lounais-Suomen poliisilaitos": 18,
     "Länsi-Uudenmaan poliisilaitos": 0,
-    "Oulun poliisilaitos": 19,
-    "Pohjanmaan poliisilaitos": 12,
+    "Oulun poliisilaitos": 20,
+    "Pohjanmaan poliisilaitos": 11,
     "Poliisihallitus": 1,
     "Sisä-Suomen poliisilaitos": 8,
     "Keski-Suomen pelastuslaitos": 62,
@@ -3161,6 +3141,6 @@
     "Pirkanmaan pelastuslaitos": 0,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 4,
-    "Ilta-Sanomat": 107
+    "Ilta-Sanomat": 106
   }
 }
