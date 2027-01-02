@@ -1,6 +1,26 @@
 {
-  "updated": "2027-01-02T05:57:56.344995+00:00",
+  "updated": "2027-01-02T12:58:34.344812+00:00",
   "items": [
+    {
+      "title": "Hämeen poliisi pyytää havaintoja väkivaltarikoksesta",
+      "link": "https://poliisi.fi/-/hameen-poliisi-pyytaa-havaintoja-vakivaltarikoksesta",
+      "source": "Hämeen poliisilaitos",
+      "date": "2027-01-02T12:57:00+00:00",
+      "region": "",
+      "description": "Hämeen poliisi pyytää havaintoja väkivaltarikoksesta",
+      "municipality": "",
+      "province": ""
+    },
+    {
+      "title": "Turisti­bussi onnettomuudessa Ranualla – kyydissä 57 matkustajaa",
+      "link": "https://www.is.fi/kotimaa/art-2000012514854.html",
+      "source": "Ilta-Sanomat",
+      "date": "2027-01-02T12:55:00+00:00",
+      "region": "Ranua",
+      "description": "",
+      "municipality": "Ranua",
+      "province": "Lappi"
+    },
     {
       "title": "Keski-Suomen pelastuslaitos onnettomuustiedote",
       "link": "https://www.sttinfo.fi/tiedote/72624758/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi",
@@ -2920,36 +2940,6 @@
       "description": "Autoilija törmäsi jalankulkijaan Raumalla",
       "municipality": "Rauma",
       "province": "Satakunta"
-    },
-    {
-      "title": "Timo Vornanen puolusti Ihkun edessä ampumista – yllättävä perustelu",
-      "link": "https://www.is.fi/politiikka/art-2000012453071.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-03T12:41:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Espanjalaiset törmäsivät bussiin Rukalla – vuokra-auto hajalle",
-      "link": "https://www.is.fi/kotimaa/art-2000012453957.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-03T09:10:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
-    },
-    {
-      "title": "Yksi sana Finnairin mustikkamehutölkissä sai aikaan somemyrskyn",
-      "link": "https://www.is.fi/kotimaa/art-2000012452284.html",
-      "source": "Ilta-Sanomat",
-      "date": "2026-12-03T06:00:00+00:00",
-      "region": "",
-      "description": "",
-      "municipality": "",
-      "province": ""
     }
   ],
   "sources": [
@@ -2975,7 +2965,7 @@
     "Traficom – kyberturvallisuus",
     "Ilta-Sanomat"
   ],
-  "newly_fetched": 1033,
+  "newly_fetched": 933,
   "monitoring": [
     {
       "source": "Helsingin poliisilaitos",
@@ -3003,9 +2993,9 @@
     },
     {
       "source": "Itä-Uudenmaan poliisilaitos",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Kaakkois-Suomen poliisilaitos",
@@ -3015,9 +3005,9 @@
     },
     {
       "source": "Keskusrikospoliisi",
-      "status": "virhe: HTTP Error 429: Too Many Requests",
-      "fetched": 0,
-      "feeds_checked": 0
+      "status": "toimii",
+      "fetched": 100,
+      "feeds_checked": 1
     },
     {
       "source": "Lapin poliisilaitos",
@@ -3051,9 +3041,9 @@
     },
     {
       "source": "Poliisihallitus",
-      "status": "toimii",
-      "fetched": 100,
-      "feeds_checked": 1
+      "status": "virhe: HTTP Error 429: Too Many Requests",
+      "fetched": 0,
+      "feeds_checked": 0
     },
     {
       "source": "Sisä-Suomen poliisilaitos",
@@ -3107,11 +3097,11 @@
   "coverage": {
     "police_active": [
       "Helsingin",
-      "Hämeen",
-      "Itä-Uudenmaan"
+      "Hämeen"
     ],
     "police_missing": [
       "Itä-Suomen",
+      "Itä-Uudenmaan",
       "Kaakkois-Suomen",
       "Lapin",
       "Lounais-Suomen",
@@ -3149,11 +3139,11 @@
     "aland_rescue_verified": false
   },
   "window_days": 30,
-  "window_start": "2026-12-03T05:57:56.344995+00:00",
+  "window_start": "2026-12-03T12:58:34.344812+00:00",
   "source_counts_30d": {
     "Helsingin poliisilaitos": 8,
     "Poliisi – valtakunnallinen RSS": 0,
-    "Hämeen poliisilaitos": 8,
+    "Hämeen poliisilaitos": 9,
     "Itä-Suomen poliisilaitos": 18,
     "Itä-Uudenmaan poliisilaitos": 7,
     "Kaakkois-Suomen poliisilaitos": 6,
@@ -3171,6 +3161,6 @@
     "Pirkanmaan pelastuslaitos": 0,
     "Traficom – tieliikenne": 1,
     "Traficom – kyberturvallisuus": 4,
-    "Ilta-Sanomat": 109
+    "Ilta-Sanomat": 107
   }
 }
